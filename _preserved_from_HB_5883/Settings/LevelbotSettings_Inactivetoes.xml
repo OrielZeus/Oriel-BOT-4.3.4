@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LevelbotSettings>
+  <GroundMountFarmingMode>False</GroundMountFarmingMode>
+  <FoodAmount>0</FoodAmount>
+  <DrinkAmount>0</DrinkAmount>
+  <FormLocationX>-32008</FormLocationX>
+  <FormLocationY>-32031</FormLocationY>
+  <SelectedBotIndex>2</SelectedBotIndex>
+  <UseFlightPaths>False</UseFlightPaths>
+  <FindMountAutomatically>True</FindMountAutomatically>
+  <UseRandomMount>True</UseRandomMount>
+  <MailRecipient></MailRecipient>
+  <FoodName>58262</FoodName>
+  <DrinkName>43523</DrinkName>
+  <MountName>23241</MountName>
+  <LootMobs>True</LootMobs>
+  <SkinMobs>False</SkinMobs>
+  <NinjaSkin>False</NinjaSkin>
+  <LootChests>True</LootChests>
+  <HarvestMinerals>False</HarvestMinerals>
+  <HarvestHerbs>False</HarvestHerbs>
+  <UseMount>True</UseMount>
+  <PullDistance>45</PullDistance>
+  <LootRadius>45</LootRadius>
+  <FindVendorsAutomatically>False</FindVendorsAutomatically>
+  <TrainNewSkills>False</TrainNewSkills>
+  <LearnFlightPaths>True</LearnFlightPaths>
+  <LastUsedPath>D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml</LastUsedPath>
+  <MountDistance>75</MountDistance>
+  <RessAtSpiritHealers>False</RessAtSpiritHealers>
+</LevelbotSettings>

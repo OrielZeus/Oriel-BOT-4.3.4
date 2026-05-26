@@ -1,0 +1,112 @@
+[0:07:42:071] Logging in...
+[0:07:43:160] Logged into CodeDeception local server
+[0:07:43:622] Attached to WoW with ID 20412
+[0:07:43:682] Honorbuddy v2.0.0.5883 started!
+[0:07:43:683] Using WoW with process ID 20412
+[0:07:43:683] Platform: Microsoft Windows NT 6.2.9200.0
+[0:07:43:683] Executable Path: D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[0:07:43:685] Character is a level 1 BloodElf Mage
+[0:07:43:686] Current zone is Bosque Canción Eterna
+[0:07:43:719] New bot added!: ArchaeologyBuddy
+[0:07:43:846] [Instancebuddy]: ----------------------------------------------------------------------
+[0:07:43:848] [Instancebuddy]: Currently supported tanking dungeons :
+[0:07:43:849] [Instancebuddy]: (This list will update itself automatically)
+[0:07:43:849] [Instancebuddy]: 
+[0:07:43:849] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[0:07:43:849] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[0:07:43:849] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[0:07:43:849] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[0:07:43:849] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[0:07:43:849] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[0:07:43:849] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[0:07:43:849] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[0:07:43:849] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[0:07:43:849] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[0:07:43:849] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[0:07:43:849] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[0:07:43:849] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[0:07:43:849] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[0:07:43:849] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[0:07:43:849] [Instancebuddy]: ----------------------------------------------------------------------
+[0:07:44:097] New bot added!: Instancebuddy
+[0:07:44:100] New bot added!: BGBuddy
+[0:07:44:121] New bot added!: Gatherbuddy2
+[0:07:44:123] New bot added!: Grind Bot
+[0:07:44:126] New bot added!: Questing
+[0:07:44:131] New bot added!: Mixed Mode
+[0:07:44:133] New bot added!: PartyBot
+[0:07:45:651] New bot added!: Combat Bot
+[0:07:45:651] New bot added!: ProfessionBuddy
+[0:07:45:663] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[0:07:45:663] KillBetweenHotspots: True
+[0:07:45:663] AdvancedSettingsMode: True
+[0:07:45:663] LogoutForInactivity: False
+[0:07:45:663] LogoutInactivityTimer: 10
+[0:07:45:663] LogoutInactivityUseForceQuit: False
+[0:07:45:663] ProfileDebuggingMode: False
+[0:07:45:663] FoodAmount: 0
+[0:07:45:663] DrinkAmount: 0
+[0:07:45:663] FormLocationX: -32008
+[0:07:45:663] FormLocationY: -32031
+[0:07:45:663] FormWidth: 825
+[0:07:45:663] FormHeight: 708
+[0:07:45:663] SelectedBotIndex: 9
+[0:07:45:663] UseFlightPaths: False
+[0:07:45:663] FindMountAutomatically: True
+[0:07:45:663] UseRandomMount: True
+[0:07:45:663] FoodName has no value yet!
+[0:07:45:663] DrinkName has no value yet!
+[0:07:45:663] MountName has no value yet!
+[0:07:45:663] FlyingMountName has no value yet!
+[0:07:45:663] LootMobs: True
+[0:07:45:663] SkinMobs: False
+[0:07:45:663] NinjaSkin: False
+[0:07:45:663] LootChests: True
+[0:07:45:663] HarvestMinerals: False
+[0:07:45:663] HarvestHerbs: False
+[0:07:45:663] UseMount: True
+[0:07:45:663] PullDistance: 45
+[0:07:45:663] LootRadius: 45
+[0:07:45:663] FindVendorsAutomatically: False
+[0:07:45:663] TrainNewSkills: False
+[0:07:45:663] LearnFlightPaths: True
+[0:07:45:663] LastUsedPath: D:\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[0:07:45:663] LastUsedPath: D:\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[0:07:45:663] MountDistance: 75
+[0:07:45:663] RessAtSpiritHealers: False
+[0:07:45:663] GroundMountFarmingMode: False
+[0:07:45:663] FoodAmount: 0
+[0:07:45:663] DrinkAmount: 0
+[0:07:45:663] FormLocationX: -32008
+[0:07:45:663] FormLocationY: -32031
+[0:07:45:663] SelectedBotIndex: 9
+[0:07:45:663] UseFlightPaths: False
+[0:07:45:663] FindMountAutomatically: True
+[0:07:45:663] UseRandomMount: True
+[0:07:45:663] FoodName has no value yet!
+[0:07:45:663] DrinkName has no value yet!
+[0:07:45:663] MountName has no value yet!
+[0:07:45:663] LootMobs: True
+[0:07:45:663] SkinMobs: False
+[0:07:45:663] NinjaSkin: False
+[0:07:45:663] LootChests: True
+[0:07:45:663] HarvestMinerals: False
+[0:07:45:663] HarvestHerbs: False
+[0:07:45:663] UseMount: True
+[0:07:45:663] PullDistance: 45
+[0:07:45:663] LootRadius: 45
+[0:07:45:663] FindVendorsAutomatically: False
+[0:07:45:663] TrainNewSkills: False
+[0:07:45:663] LearnFlightPaths: True
+[0:07:45:663] LastUsedPath: D:\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[0:07:45:663] MountDistance: 75
+[0:07:45:663] RessAtSpiritHealers: False
+[0:07:45:663] Please wait a few seconds while Honorbuddy initializes.
+[0:07:45:664] Activity: Initializing.
+[0:07:45:665] Activity: Loading memory management & tables
+[0:07:45:678] Activity: Loading Spells
+[0:07:45:718] Activity: Initializing Spell Manager
+[0:07:45:732] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[0:07:45:732] V: 2.0.0.5883
+[0:07:45:736] Activity: Initializing Plugins
+[0:07:45:740] 

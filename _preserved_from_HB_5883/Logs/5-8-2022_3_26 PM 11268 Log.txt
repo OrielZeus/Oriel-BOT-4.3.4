@@ -1,0 +1,3212 @@
+[3:26:59 PM:602] Logging in...
+[3:27:01 PM:336] Logged into CodeDeception local server
+[3:27:01 PM:906] Attached to WoW with ID 11824
+[3:27:02 PM:170] Honorbuddy v2.0.0.5883 started!
+[3:27:02 PM:170] Using WoW with process ID 11824
+[3:27:02 PM:170] Platform: Microsoft Windows NT 6.2.9200.0
+[3:27:02 PM:170] Executable Path: E:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[3:27:02 PM:179] New bot added!: ArchaeologyBuddy
+[3:27:02 PM:198] Character is a level 85 Troll Mage
+[3:27:02 PM:199] Current zone is Orgrimmar
+[3:27:02 PM:319] [Instancebuddy]: ----------------------------------------------------------------------
+[3:27:02 PM:324] [Instancebuddy]: Currently supported tanking dungeons :
+[3:27:02 PM:324] [Instancebuddy]: (This list will update itself automatically)
+[3:27:02 PM:324] [Instancebuddy]: 
+[3:27:02 PM:324] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[3:27:02 PM:324] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[3:27:02 PM:324] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[3:27:02 PM:324] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[3:27:02 PM:324] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[3:27:02 PM:324] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[3:27:02 PM:324] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[3:27:02 PM:324] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[3:27:02 PM:324] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[3:27:02 PM:324] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[3:27:02 PM:324] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[3:27:02 PM:324] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[3:27:02 PM:324] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[3:27:02 PM:324] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[3:27:02 PM:324] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[3:27:02 PM:324] [Instancebuddy]: ----------------------------------------------------------------------
+[3:27:02 PM:662] New bot added!: Instancebuddy
+[3:27:02 PM:664] New bot added!: BGBuddy
+[3:27:02 PM:684] New bot added!: Gatherbuddy2
+[3:27:02 PM:686] New bot added!: Grind Bot
+[3:27:02 PM:688] New bot added!: Questing
+[3:27:02 PM:691] New bot added!: Mixed Mode
+[3:27:02 PM:698] New bot added!: PartyBot
+[3:27:05 PM:027] New bot added!: Combat Bot
+[3:27:05 PM:027] New bot added!: ProfessionBuddy
+[3:27:05 PM:040] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[3:27:05 PM:040] KillBetweenHotspots: True
+[3:27:05 PM:040] AdvancedSettingsMode: True
+[3:27:05 PM:040] LogoutForInactivity: True
+[3:27:05 PM:040] LogoutInactivityTimer: 10
+[3:27:05 PM:040] LogoutInactivityUseForceQuit: False
+[3:27:05 PM:040] ProfileDebuggingMode: False
+[3:27:05 PM:040] FoodAmount: 0
+[3:27:05 PM:040] DrinkAmount: 0
+[3:27:05 PM:040] FormLocationX: -32008
+[3:27:05 PM:040] FormLocationY: -32031
+[3:27:05 PM:040] FormWidth: 396
+[3:27:05 PM:040] FormHeight: 302
+[3:27:05 PM:040] SelectedBotIndex: 1
+[3:27:05 PM:040] UseFlightPaths: False
+[3:27:05 PM:040] FindMountAutomatically: True
+[3:27:05 PM:040] UseRandomMount: True
+[3:27:05 PM:040] FoodName: 65499
+[3:27:05 PM:040] DrinkName: 65499
+[3:27:05 PM:040] MountName: 10796
+[3:27:05 PM:040] FlyingMountName has no value yet!
+[3:27:05 PM:040] LootMobs: True
+[3:27:05 PM:040] SkinMobs: False
+[3:27:05 PM:040] NinjaSkin: False
+[3:27:05 PM:040] LootChests: True
+[3:27:05 PM:040] HarvestMinerals: False
+[3:27:05 PM:040] HarvestHerbs: False
+[3:27:05 PM:040] UseMount: True
+[3:27:05 PM:040] PullDistance: 45
+[3:27:05 PM:040] LootRadius: 45
+[3:27:05 PM:040] FindVendorsAutomatically: False
+[3:27:05 PM:040] TrainNewSkills: False
+[3:27:05 PM:040] LearnFlightPaths: True
+[3:27:05 PM:040] LastUsedPath has no value yet!
+[3:27:05 PM:040] MountDistance: 75
+[3:27:05 PM:040] RessAtSpiritHealers: False
+[3:27:05 PM:040] GroundMountFarmingMode: False
+[3:27:05 PM:040] FoodAmount: 0
+[3:27:05 PM:040] DrinkAmount: 0
+[3:27:05 PM:040] FormLocationX: -32008
+[3:27:05 PM:040] FormLocationY: -32031
+[3:27:05 PM:040] SelectedBotIndex: 1
+[3:27:05 PM:040] UseFlightPaths: False
+[3:27:05 PM:040] FindMountAutomatically: True
+[3:27:05 PM:040] UseRandomMount: True
+[3:27:05 PM:040] FoodName: 65499
+[3:27:05 PM:040] DrinkName: 65499
+[3:27:05 PM:040] MountName: 10796
+[3:27:05 PM:040] LootMobs: True
+[3:27:05 PM:040] SkinMobs: False
+[3:27:05 PM:040] NinjaSkin: False
+[3:27:05 PM:040] LootChests: True
+[3:27:05 PM:040] HarvestMinerals: False
+[3:27:05 PM:040] HarvestHerbs: False
+[3:27:05 PM:040] UseMount: True
+[3:27:05 PM:040] PullDistance: 45
+[3:27:05 PM:040] LootRadius: 45
+[3:27:05 PM:040] FindVendorsAutomatically: False
+[3:27:05 PM:040] TrainNewSkills: False
+[3:27:05 PM:040] LearnFlightPaths: True
+[3:27:05 PM:040] LastUsedPath has no value yet!
+[3:27:05 PM:040] MountDistance: 75
+[3:27:05 PM:040] RessAtSpiritHealers: False
+[3:27:05 PM:041] Please wait a few seconds while Honorbuddy initializes.
+[3:27:05 PM:042] Activity: Initializing.
+[3:27:05 PM:043] Activity: Loading memory management & tables
+[3:27:05 PM:057] Activity: Loading Spells
+[3:27:05 PM:115] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[3:27:05 PM:115] V: 2.0.0.5883
+[3:27:05 PM:117] Activity: Initializing Spell Manager
+[3:27:05 PM:131] Activity: Initializing Plugins
+[3:27:05 PM:152] 
+[3:27:06 PM:597] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[3:27:06 PM:597] Ignore this exception
+[3:27:07 PM:925] [WeigtSet] Selected weight set: Mage-Frost
+[3:27:09 PM:359] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[3:27:09 PM:360] Root element is missing.
+[3:27:09 PM:360] ItemForAura: Continuing with Default Config Values
+[3:27:09 PM:361] ItemForAura - Questhelper - Version 2.0 Loaded.
+[3:27:09 PM:361] Root element is missing.
+[3:27:09 PM:361] ItemForAura: Continuing with Default Config Values
+[3:27:09 PM:965] Activity: Initializing Navigator
+[3:27:10 PM:062] Activity: Initializing Blackspot Manager
+[3:27:10 PM:065] Activity: Initializing Battlegrounds
+[3:27:10 PM:065] Activity: Initializing Flight Paths
+[3:27:10 PM:111] Activity: Initializing Routines
+[3:27:10 PM:114] Building spell book
+[3:27:10 PM:120] Spell book built
+[3:27:10 PM:120] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[3:27:11 PM:581] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[3:27:12 PM:744] Activity: Initialization complete
+[3:27:12 PM:744] Initialization complete.
+[3:27:12 PM:745] Activity: Honorbuddy Startup Complete
+[3:27:12 PM:760] Starting the bot!
+[3:27:12 PM:816] Downloaded tilemap Kalimdor
+[3:27:12 PM:819] Changed tilemap to Kalimdor, Tiled: True
+[3:27:12 PM:834] Changing current profile to Empty Profile
+[3:27:12 PM:860] Chose Singular v2 $Revision: 605 $ as your combat class!
+[3:27:12 PM:861] [Singular] Starting Singular v2.0.0.0
+[3:27:12 PM:861] [Singular] Determining talent spec.
+[3:27:13 PM:002] [Singular-DEBUG] [Talents] Best Tree: 31
+[3:27:13 PM:002] [Singular] Current spec is  Frost Mage
+[3:27:13 PM:004] [Singular-DEBUG] Creating Combat behavior.
+[3:27:13 PM:008] [Singular] Building method list
+[3:27:13 PM:011] [Singular] Added 377 methods
+[3:27:13 PM:016] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[3:27:13 PM:016] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[3:27:13 PM:035] [Singular-DEBUG] Creating Pull behavior.
+[3:27:13 PM:038] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[3:27:13 PM:038] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[3:27:13 PM:041] [Singular-DEBUG] Creating Rest behavior.
+[3:27:13 PM:045] [Singular] Using default rest behavior.
+[3:27:13 PM:046] [Singular-DEBUG] Creating CombatBuffs behavior.
+[3:27:13 PM:049] [Singular-DEBUG] Creating Heal behavior.
+[3:27:13 PM:052] [Singular-DEBUG] Creating PullBuffs behavior.
+[3:27:13 PM:064] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[3:27:13 PM:066] [Singular-DEBUG] CreateMageBuffs is a match!
+[3:27:13 PM:066] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[3:27:13 PM:069] [Singular] Behaviors created!
+[3:27:13 PM:091] [Singular-DEBUG] Attached combat log
+[3:27:13 PM:176] Cleared POI
+[3:27:13 PM:177] Cleared POI - Reason Starting up
+[3:27:13 PM:177] Cleared POI
+[3:27:15 PM:321] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:27:15 PM:321] Cleared POI - Reason Exception in Root.Tick()
+[3:27:15 PM:321] Cleared POI
+[3:27:15 PM:527] Activity: Loading Tile/s
+[3:27:15 PM:528] Loading Kalimdor_39_28
+[3:27:15 PM:781] Updating repair cost for current equipped items. New value: [0g61s83c]
+[3:27:15 PM:787] Loading Kalimdor_39_29
+[3:27:15 PM:914] [BGBuddy]: Queueing up for RandomBattleground
+[3:29:07 PM:342] [BGBuddy]: Accepting battleground join in 9 seconds.
+[3:29:26 PM:608] Downloaded tilemap Gilneas_BG_2
+[3:29:26 PM:612] Changed tilemap to Gilneas_BG_2, Tiled: True
+[3:29:26 PM:613] [Singular-DEBUG] Detached combat log
+[3:29:26 PM:620] [Singular] Context changed. New context: Battlegrounds. Rebuilding behaviors.
+[3:29:26 PM:620] [Singular-DEBUG] Creating Combat behavior.
+[3:29:26 PM:622] [Singular-DEBUG] CreateFrostMagePvPPullAndCombat is a match!
+[3:29:26 PM:622] [Singular]  Using CreateFrostMagePvPPullAndCombat for Frost Mage - Combat (Priority: 0)
+[3:29:26 PM:624] [Singular-DEBUG] Creating Pull behavior.
+[3:29:26 PM:626] [Singular-DEBUG] CreateFrostMagePvPPullAndCombat is a match!
+[3:29:26 PM:626] [Singular]  Using CreateFrostMagePvPPullAndCombat for Frost Mage - Pull (Priority: 0)
+[3:29:26 PM:627] [Singular-DEBUG] Creating Rest behavior.
+[3:29:26 PM:630] [Singular] Using default rest behavior.
+[3:29:26 PM:630] [Singular-DEBUG] Creating CombatBuffs behavior.
+[3:29:26 PM:633] [Singular-DEBUG] Creating Heal behavior.
+[3:29:26 PM:635] [Singular-DEBUG] Creating PullBuffs behavior.
+[3:29:26 PM:638] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[3:29:26 PM:640] [Singular-DEBUG] CreateMageBuffs is a match!
+[3:29:26 PM:640] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[3:29:26 PM:648] [BGBuddy]: Starting Battle for Gilneas
+[3:29:26 PM:674] Loading Gilneas_BG_2_30_29
+[3:29:26 PM:830] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:29:26 PM:830] Cleared POI - Reason Exception in Root.Tick()
+[3:29:26 PM:830] Cleared POI
+[3:29:27 PM:022] [Singular] Casting Mage Ward on Myself
+[3:29:27 PM:027] Spell_C::CastSpell(543, 0, 0x353A14, 0) [1]
+[3:29:29 PM:442] Path randomized
+[3:29:29 PM:553] [Singular] Casting Mana Shield on Myself
+[3:29:29 PM:556] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [2]
+[3:29:30 PM:586] [Singular] Casting Ice Barrier on Myself
+[3:29:30 PM:589] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [3]
+[3:29:30 PM:726] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [4]
+[3:29:30 PM:873] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [5]
+[3:29:31 PM:158] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [6]
+[3:29:36 PM:641] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:29:37 PM:123] Mounting: Raptor de turquesa
+[3:29:37 PM:356] Spell_C::CastSpell(10796, 0, 0x0, 0) [7]
+[3:29:46 PM:656] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:30:08 PM:335] Loading Gilneas_BG_2_29_29
+[3:30:08 PM:392] Changed POI to:Type: Hotspot, Loc: <1244.573, 959.0256, 6.150634>
+[3:30:08 PM:392] [BGBuddy]: Moving to Mines [Reason: Start of game]
+[3:30:08 PM:421] Path randomized
+[3:30:18 PM:391] [BGBuddy]: Moving to interact with flag
+[3:30:18 PM:393] Loading Gilneas_BG_2_30_30
+[3:30:18 PM:491] Loading Gilneas_BG_2_29_30
+[3:30:18 PM:587] Loading Gilneas_BG_2_30_28
+[3:30:18 PM:593] Successfully generated path from {1271.417, 944.94, 5.544583} to {1251.01, 958.3939, 5.68} in 200 milliseconds
+[3:30:18 PM:593] Path randomized
+[3:30:20 PM:028] InteractDebug:469105840
+[3:30:20 PM:033] Interact Done:469105840
+[3:30:27 PM:407] [Singular] Casting Mage Ward on Myself
+[3:30:27 PM:411] Spell_C::CastSpell(543, 0, 0x353A14, 0) [8]
+[3:30:29 PM:842] [Singular] Casting Mana Shield on Myself
+[3:30:29 PM:846] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [9]
+[3:30:31 PM:549] [Singular] Casting Ice Barrier on Myself
+[3:30:31 PM:553] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [10]
+[3:30:48 PM:844] Changed POI to:Type: Hotspot, Loc: <1002.314, 964.1426, 10.96469>
+[3:30:48 PM:844] [BGBuddy]: Moving to biggest fight
+[3:30:49 PM:050] Mounting: Raptor de turquesa
+[3:30:49 PM:291] Spell_C::CastSpell(10796, 0, 0x0, 0) [11]
+[3:31:17 PM:476] Changed POI to:Type: Kill, Name: Liräth
+[3:31:17 PM:749] [Singular-DEBUG] Switched targets!
+[3:31:17 PM:750] [Singular-DEBUG] Melee Distance: 3.5
+[3:31:17 PM:750] [Singular-DEBUG] Health: 173469
+[3:31:17 PM:750] [Singular-DEBUG] Level: 85
+[3:31:19 PM:884] [Singular] [Pet] Casting Attack
+[3:31:19 PM:944] [Singular] [Pet] Casting Freeze
+[3:31:20 PM:394] [Singular] [Pet] Casting Attack
+[3:31:20 PM:458] [Singular] [Pet] Casting Freeze
+[3:31:20 PM:938] [Singular] [Pet] Casting Attack
+[3:31:21 PM:012] [Singular] [Pet] Casting Freeze
+[3:31:21 PM:529] [Singular] [Pet] Casting Attack
+[3:31:21 PM:599] [Singular] [Pet] Casting Freeze
+[3:31:22 PM:034] [Singular] [Pet] Casting Attack
+[3:31:22 PM:094] [Singular] [Pet] Casting Freeze
+[3:31:22 PM:548] [Singular] [Pet] Casting Attack
+[3:31:22 PM:625] [Singular] [Pet] Casting Freeze
+[3:31:23 PM:158] [Singular] [Pet] Casting Attack
+[3:31:23 PM:228] [Singular] [Pet] Casting Freeze
+[3:31:23 PM:733] [Singular] [Pet] Casting Attack
+[3:31:23 PM:786] [Singular] [Pet] Casting Freeze
+[3:31:24 PM:261] [Singular] [Pet] Casting Attack
+[3:31:24 PM:301] [Singular] [Pet] Casting Freeze
+[3:31:24 PM:803] [Singular] [Pet] Casting Attack
+[3:31:24 PM:837] [Singular] [Pet] Casting Freeze
+[3:31:25 PM:315] [Singular] [Pet] Casting Attack
+[3:31:25 PM:339] [Singular] [Pet] Casting Freeze
+[3:31:25 PM:793] [Singular] [Pet] Casting Attack
+[3:31:25 PM:839] [Singular] [Pet] Casting Freeze
+[3:31:26 PM:264] [Singular] [Pet] Casting Attack
+[3:31:26 PM:343] [Singular] [Pet] Casting Freeze
+[3:31:26 PM:818] [Singular] [Pet] Casting Attack
+[3:31:26 PM:877] [Singular] [Pet] Casting Freeze
+[3:31:27 PM:375] [Singular] [Pet] Casting Attack
+[3:31:27 PM:444] [Singular] [Pet] Casting Freeze
+[3:31:27 PM:914] [Singular] [Pet] Casting Attack
+[3:31:27 PM:962] [Singular] [Pet] Casting Freeze
+[3:31:28 PM:425] [Singular] [Pet] Casting Attack
+[3:31:28 PM:543] [Singular] [Pet] Casting Freeze
+[3:31:29 PM:052] [Singular] [Pet] Casting Attack
+[3:31:29 PM:106] [Singular] [Pet] Casting Freeze
+[3:31:29 PM:683] [Singular] [Pet] Casting Attack
+[3:31:29 PM:748] [Singular] [Pet] Casting Freeze
+[3:31:30 PM:229] [Singular] [Pet] Casting Attack
+[3:31:30 PM:294] [Singular] [Pet] Casting Freeze
+[3:31:30 PM:769] [Singular] [Pet] Casting Attack
+[3:31:30 PM:836] [Singular] [Pet] Casting Freeze
+[3:31:31 PM:255] [Singular] [Pet] Casting Attack
+[3:31:31 PM:320] [Singular] [Pet] Casting Freeze
+[3:31:31 PM:821] [Singular] [Pet] Casting Attack
+[3:31:31 PM:891] [Singular] [Pet] Casting Freeze
+[3:31:32 PM:365] [Singular] [Pet] Casting Attack
+[3:31:32 PM:430] [Singular] [Pet] Casting Freeze
+[3:31:32 PM:903] [Singular] [Pet] Casting Attack
+[3:31:32 PM:919] [Singular] [Pet] Casting Freeze
+[3:31:33 PM:406] [Singular] [Pet] Casting Attack
+[3:31:33 PM:473] [Singular] [Pet] Casting Freeze
+[3:31:33 PM:968] [Singular] [Pet] Casting Attack
+[3:31:34 PM:025] [Singular] [Pet] Casting Freeze
+[3:31:34 PM:513] [Singular] [Pet] Casting Attack
+[3:31:34 PM:584] [Singular] [Pet] Casting Freeze
+[3:31:35 PM:040] [Singular] [Pet] Casting Attack
+[3:31:35 PM:118] [Singular] [Pet] Casting Freeze
+[3:31:35 PM:619] [Singular] [Pet] Casting Attack
+[3:31:35 PM:850] Stop and dismount... Reason: Casting spell
+[3:31:36 PM:547] [Singular] Casting Blink on Myself
+[3:31:36 PM:550] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [12]
+[3:31:36 PM:872] [Singular] [Pet] Casting Attack
+[3:31:36 PM:919] [Singular] [Pet] Casting Freeze
+[3:31:38 PM:194] [Singular] Casting Mirror Image on Myself
+[3:31:38 PM:197] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [13]
+[3:31:38 PM:509] [Singular] Casting Icy Veins on Myself
+[3:31:38 PM:512] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [14]
+[3:31:39 PM:365] [Singular] Casting Deep Freeze on Hunter
+[3:31:39 PM:368] Spell_C::CastSpell(44572, 0, 0x9645A, 0) [15]
+[3:31:39 PM:672] Spell_C::CastSpell(44572, 0, 0x9645A, 0) [16]
+[3:31:40 PM:541] [Singular] Casting Flame Orb on Myself
+[3:31:40 PM:544] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [17]
+[3:31:41 PM:859] [Singular] Casting Mana Shield on Myself
+[3:31:41 PM:862] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [18]
+[3:31:42 PM:720] [Singular] Casting Flame Orb on Myself
+[3:31:42 PM:724] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [19]
+[3:31:43 PM:080] [Singular] Casting Mage Ward on Myself
+[3:31:43 PM:083] Spell_C::CastSpell(543, 0, 0x353A14, 0) [20]
+[3:31:43 PM:914] Spell_C::CastSpell(543, 0, 0x353A14, 0) [21]
+[3:31:44 PM:777] [Singular] Casting Flame Orb on Myself
+[3:31:44 PM:781] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [22]
+[3:31:45 PM:964] [Singular] Casting Frostbolt on Hunter
+[3:31:45 PM:967] Spell_C::CastSpell(116, 0, 0x9645A, 0) [23]
+[3:31:47 PM:213] [Singular] Casting Flame Orb on Myself
+[3:31:47 PM:216] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [24]
+[3:31:48 PM:240] [Singular] Casting Ice Lance on Hunter
+[3:31:48 PM:243] Spell_C::CastSpell(30455, 0, 0x9645A, 0) [25]
+[3:31:48 PM:876] Spell_C::CastSpell(30455, 0, 0x9645A, 0) [26]
+[3:31:49 PM:855] [Singular] Casting Frostbolt on Hunter
+[3:31:49 PM:858] Spell_C::CastSpell(116, 0, 0x9645A, 0) [27]
+[3:31:50 PM:245] Changed POI to:Type: Kill, Name: Raulc
+[3:31:50 PM:626] [Singular-DEBUG] Switched targets!
+[3:31:50 PM:626] [Singular-DEBUG] Melee Distance: 3.5
+[3:31:50 PM:626] [Singular-DEBUG] Health: 151139
+[3:31:50 PM:626] [Singular-DEBUG] Level: 85
+[3:31:50 PM:801] [Singular] [Pet] Casting Attack
+[3:31:51 PM:102] [Singular] Casting Frostbolt on Hunter
+[3:31:51 PM:105] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [28]
+[3:31:52 PM:992] [Singular] Casting Ice Lance on Hunter
+[3:31:52 PM:996] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [29]
+[3:31:53 PM:963] [Singular] Casting Mana Shield on Myself
+[3:31:53 PM:966] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [30]
+[3:31:54 PM:516] [Singular] Casting Ice Lance on Hunter
+[3:31:54 PM:519] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [31]
+[3:31:55 PM:449] [Singular] Casting Mana Shield on Myself
+[3:31:55 PM:452] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [32]
+[3:31:55 PM:962] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [33]
+[3:31:56 PM:961] [Singular] Casting Ice Lance on Hunter
+[3:31:56 PM:965] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [34]
+[3:31:57 PM:400] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [35]
+[3:31:58 PM:104] [Singular] Using mana gem
+[3:31:58 PM:601] [Singular] Casting Ice Lance on Hunter
+[3:31:58 PM:605] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [36]
+[3:31:58 PM:928] [Singular] Casting Blink on Myself
+[3:31:58 PM:932] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [37]
+[3:32:00 PM:013] [Singular] Casting Ice Lance on Hunter
+[3:32:00 PM:017] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [38]
+[3:32:00 PM:577] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [39]
+[3:32:02 PM:047] [Singular] Casting Frostbolt on Hunter
+[3:32:02 PM:051] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [40]
+[3:32:02 PM:280] Changed POI to:Type: Kill, Name: Hegen
+[3:32:02 PM:624] [Singular-DEBUG] Switched targets!
+[3:32:02 PM:624] [Singular-DEBUG] Melee Distance: 3.5
+[3:32:02 PM:624] [Singular-DEBUG] Health: 176829
+[3:32:02 PM:624] [Singular-DEBUG] Level: 85
+[3:32:02 PM:797] [Singular] [Pet] Casting Attack
+[3:32:04 PM:882] [Singular] [Pet] Casting Freeze
+[3:32:05 PM:799] [Singular] Casting Frostfire Bolt on Warrior
+[3:32:05 PM:802] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [41]
+[3:32:06 PM:555] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [42]
+[3:32:07 PM:157] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [43]
+[3:32:07 PM:737] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [44]
+[3:32:08 PM:003] [Singular] Casting Mana Shield on Myself
+[3:32:08 PM:006] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [45]
+[3:32:08 PM:371] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [46]
+[3:32:08 PM:666] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [47]
+[3:32:10 PM:030] [Singular] Casting Deep Freeze on Warrior
+[3:32:10 PM:033] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [48]
+[3:32:10 PM:702] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [49]
+[3:32:11 PM:308] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [50]
+[3:32:11 PM:970] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [51]
+[3:32:12 PM:563] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [52]
+[3:32:12 PM:970] [Singular] Casting Ice Block on Myself
+[3:32:12 PM:973] Spell_C::CastSpell(45438, 0, 0x353A14, 0) [53]
+[3:32:13 PM:109] Cleared POI - Reason Player Died
+[3:32:13 PM:109] Cleared POI
+[3:32:14 PM:135] Cleared POI - Reason Died
+[3:32:14 PM:135] Cleared POI
+[3:32:15 PM:420] Cleared POI - Reason Died
+[3:32:15 PM:420] Cleared POI
+[3:32:40 PM:989] [Singular] Casting Arcane Brilliance on Myself
+[3:32:40 PM:992] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [54]
+[3:32:41 PM:442] Unloading tiles!
+[3:32:41 PM:446] Loading Gilneas_BG_2_30_29
+[3:32:41 PM:567] Loading Gilneas_BG_2_29_29
+[3:32:41 PM:658] Changed POI to:Type: Hotspot, Loc: <1257.175, 961.7982, 6.526891>
+[3:32:41 PM:658] [BGBuddy]: Moving to Mines [Reason: Nothing else to do. Defending]
+[3:32:41 PM:800] Mounting: Raptor de turquesa
+[3:32:42 PM:034] Spell_C::CastSpell(10796, 0, 0x0, 0) [55]
+[3:32:44 PM:109] Path randomized
+[3:32:45 PM:192] Loading Gilneas_BG_2_29_30
+[3:32:45 PM:266] Loading Gilneas_BG_2_30_30
+[3:32:52 PM:648] Changed POI to:Type: Hotspot, Loc: <1042.317, 1277.163, 3.392015>
+[3:32:52 PM:648] [BGBuddy]: Moving to biggest fight
+[3:32:52 PM:649] Path randomized
+[3:33:12 PM:892] Changed POI to:Type: Kill, Name: Linkarl
+[3:33:13 PM:171] [Singular-DEBUG] Switched targets!
+[3:33:13 PM:171] [Singular-DEBUG] Melee Distance: 3.5
+[3:33:13 PM:171] [Singular-DEBUG] Health: 147716
+[3:33:13 PM:171] [Singular-DEBUG] Level: 85
+[3:33:15 PM:193] [Singular] [Pet] Casting Attack
+[3:33:15 PM:219] [Singular] [Pet] Casting Freeze
+[3:33:15 PM:794] [Singular] [Pet] Casting Attack
+[3:33:15 PM:864] [Singular] [Pet] Casting Freeze
+[3:33:16 PM:396] [Singular] [Pet] Casting Attack
+[3:33:16 PM:469] [Singular] [Pet] Casting Freeze
+[3:33:16 PM:939] [Singular] [Pet] Casting Attack
+[3:33:16 PM:992] [Singular] [Pet] Casting Freeze
+[3:33:17 PM:474] [Singular] [Pet] Casting Attack
+[3:33:17 PM:568] [Singular] [Pet] Casting Freeze
+[3:33:18 PM:050] [Singular] [Pet] Casting Attack
+[3:33:18 PM:143] [Singular] [Pet] Casting Freeze
+[3:33:18 PM:694] [Singular] [Pet] Casting Attack
+[3:33:18 PM:711] [Singular] [Pet] Casting Freeze
+[3:33:19 PM:193] [Singular] [Pet] Casting Attack
+[3:33:19 PM:280] [Singular] [Pet] Casting Freeze
+[3:33:19 PM:714] [Singular] [Pet] Casting Attack
+[3:33:19 PM:779] [Singular] [Pet] Casting Freeze
+[3:33:20 PM:271] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[3:33:20 PM:273] Cleared POI - Reason Target being cleared.
+[3:33:20 PM:273] Cleared POI
+[3:33:20 PM:725] Changed POI to:Type: Kill, Name: Saratoz
+[3:33:21 PM:026] [Singular-DEBUG] Switched targets!
+[3:33:21 PM:026] [Singular-DEBUG] Melee Distance: 3.5
+[3:33:21 PM:026] [Singular-DEBUG] Health: 160331
+[3:33:21 PM:026] [Singular-DEBUG] Level: 85
+[3:33:21 PM:184] [Singular] [Pet] Casting Attack
+[3:33:21 PM:291] [Singular] [Pet] Casting Freeze
+[3:33:21 PM:739] [Singular] [Pet] Casting Attack
+[3:33:21 PM:804] [Singular] [Pet] Casting Freeze
+[3:33:22 PM:362] [Singular] [Pet] Casting Attack
+[3:33:22 PM:431] [Singular] [Pet] Casting Freeze
+[3:33:22 PM:867] [Singular] [Pet] Casting Attack
+[3:33:22 PM:966] [Singular] [Pet] Casting Freeze
+[3:33:23 PM:421] [Singular] [Pet] Casting Attack
+[3:33:23 PM:473] [Singular] [Pet] Casting Freeze
+[3:33:23 PM:930] [Singular] [Pet] Casting Attack
+[3:33:23 PM:996] [Singular] [Pet] Casting Freeze
+[3:33:24 PM:518] [Singular] [Pet] Casting Attack
+[3:33:24 PM:586] [Singular] [Pet] Casting Freeze
+[3:33:25 PM:079] [Singular] [Pet] Casting Attack
+[3:33:25 PM:136] [Singular] [Pet] Casting Freeze
+[3:33:25 PM:606] [Singular] [Pet] Casting Attack
+[3:33:25 PM:731] [Singular] [Pet] Casting Freeze
+[3:33:26 PM:141] [Singular] [Pet] Casting Attack
+[3:33:26 PM:173] [Singular] [Pet] Casting Freeze
+[3:33:26 PM:689] [Singular] [Pet] Casting Attack
+[3:33:26 PM:775] [Singular] [Pet] Casting Freeze
+[3:33:27 PM:284] [Singular] [Pet] Casting Attack
+[3:33:27 PM:363] [Singular] [Pet] Casting Freeze
+[3:33:27 PM:940] [Singular] [Pet] Casting Attack
+[3:33:28 PM:009] [Singular] [Pet] Casting Freeze
+[3:33:28 PM:484] [Singular] [Pet] Casting Attack
+[3:33:28 PM:559] [Singular] [Pet] Casting Freeze
+[3:33:29 PM:064] [Singular] [Pet] Casting Attack
+[3:33:29 PM:197] [Singular] [Pet] Casting Freeze
+[3:33:30 PM:665] [Singular] [Pet] Casting Attack
+[3:33:30 PM:725] [Singular] [Pet] Casting Freeze
+[3:33:31 PM:272] [Singular] [Pet] Casting Attack
+[3:33:31 PM:378] [Singular] [Pet] Casting Freeze
+[3:33:31 PM:835] [Singular] [Pet] Casting Attack
+[3:33:31 PM:928] [Singular] [Pet] Casting Freeze
+[3:33:32 PM:400] [Singular] [Pet] Casting Attack
+[3:33:32 PM:457] [Singular] [Pet] Casting Freeze
+[3:33:32 PM:915] [Singular] [Pet] Casting Attack
+[3:33:32 PM:969] [Singular] [Pet] Casting Freeze
+[3:33:33 PM:503] [Singular] [Pet] Casting Attack
+[3:33:33 PM:567] [Singular] [Pet] Casting Freeze
+[3:33:34 PM:084] [Singular] [Pet] Casting Attack
+[3:33:34 PM:144] [Singular] [Pet] Casting Freeze
+[3:33:34 PM:584] [Singular] [Pet] Casting Attack
+[3:33:34 PM:662] [Singular] [Pet] Casting Freeze
+[3:33:35 PM:189] [Singular] [Pet] Casting Attack
+[3:33:35 PM:271] [Singular] [Pet] Casting Freeze
+[3:33:35 PM:821] [Singular] [Pet] Casting Attack
+[3:33:35 PM:925] [Singular] [Pet] Casting Freeze
+[3:33:36 PM:435] [Singular] [Pet] Casting Attack
+[3:33:36 PM:500] [Singular] [Pet] Casting Freeze
+[3:33:37 PM:007] [Singular] [Pet] Casting Attack
+[3:33:37 PM:094] [Singular] [Pet] Casting Freeze
+[3:33:37 PM:538] Changed POI to:Type: Kill, Name: Linkarl
+[3:33:37 PM:864] [Singular-DEBUG] Switched targets!
+[3:33:37 PM:864] [Singular-DEBUG] Melee Distance: 3.5
+[3:33:37 PM:864] [Singular-DEBUG] Health: 149330
+[3:33:37 PM:864] [Singular-DEBUG] Level: 85
+[3:33:38 PM:930] [Singular] [Pet] Casting Attack
+[3:33:39 PM:002] [Singular] [Pet] Casting Freeze
+[3:33:39 PM:419] [Singular] [Pet] Casting Attack
+[3:33:39 PM:443] [Singular] [Pet] Casting Freeze
+[3:33:39 PM:973] [Singular] [Pet] Casting Attack
+[3:33:40 PM:044] [Singular] [Pet] Casting Freeze
+[3:33:40 PM:546] [Singular] [Pet] Casting Attack
+[3:33:40 PM:638] [Singular] [Pet] Casting Freeze
+[3:33:41 PM:115] [Singular] [Pet] Casting Attack
+[3:33:41 PM:176] [Singular] [Pet] Casting Freeze
+[3:33:41 PM:659] [Singular] [Pet] Casting Attack
+[3:33:41 PM:724] [Singular] [Pet] Casting Freeze
+[3:33:42 PM:247] [Singular] [Pet] Casting Attack
+[3:33:42 PM:312] [Singular] [Pet] Casting Freeze
+[3:33:42 PM:770] [Singular] [Pet] Casting Attack
+[3:33:42 PM:820] [Singular] [Pet] Casting Freeze
+[3:33:43 PM:325] [Singular] [Pet] Casting Attack
+[3:33:43 PM:400] [Singular] [Pet] Casting Freeze
+[3:33:43 PM:886] [Singular] [Pet] Casting Attack
+[3:33:43 PM:969] [Singular] [Pet] Casting Freeze
+[3:33:44 PM:507] [Singular] [Pet] Casting Attack
+[3:33:44 PM:563] [Singular] [Pet] Casting Freeze
+[3:33:44 PM:984] [Singular] [Pet] Casting Attack
+[3:33:45 PM:033] [Singular] [Pet] Casting Freeze
+[3:33:45 PM:519] [Singular] [Pet] Casting Attack
+[3:33:45 PM:658] Stop and dismount... Reason: Casting spell
+[3:33:46 PM:320] [Singular] Casting Blink on Myself
+[3:33:46 PM:323] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [56]
+[3:33:46 PM:579] [Singular] [Pet] Casting Attack
+[3:33:46 PM:636] [Singular] [Pet] Casting Freeze
+[3:33:47 PM:828] [Singular] Casting Deep Freeze on Shaman
+[3:33:47 PM:831] Spell_C::CastSpell(44572, 0, 0x2FE872, 0) [57]
+[3:33:49 PM:235] [Singular] Casting Flame Orb on Myself
+[3:33:49 PM:238] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [58]
+[3:33:50 PM:601] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [59]
+[3:33:51 PM:798] [Singular] Casting Ice Lance on Shaman
+[3:33:51 PM:801] Spell_C::CastSpell(30455, 0, 0x2FE872, 0) [60]
+[3:33:52 PM:101] [Singular] [Pet] Casting Attack
+[3:33:52 PM:395] [Singular] Casting Ice Lance on Shaman
+[3:33:52 PM:398] Spell_C::CastSpell(30455, 0, 0x2FE872, 0) [61]
+[3:33:52 PM:635] [Singular] [Pet] Casting Attack
+[3:33:53 PM:637] [Singular] Casting Ice Lance on Shaman
+[3:33:53 PM:640] Spell_C::CastSpell(30455, 0, 0x2FE872, 0) [62]
+[3:33:54 PM:081] [Singular] Casting Mana Shield on Myself
+[3:33:54 PM:084] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [63]
+[3:33:54 PM:458] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [64]
+[3:33:54 PM:687] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [65]
+[3:33:55 PM:096] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [66]
+[3:33:55 PM:473] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [67]
+[3:33:56 PM:577] [Singular] Casting Mage Ward on Myself
+[3:33:56 PM:581] Spell_C::CastSpell(543, 0, 0x353A14, 0) [68]
+[3:33:57 PM:056] Spell_C::CastSpell(543, 0, 0x353A14, 0) [69]
+[3:33:58 PM:499] [Singular] Casting Frostfire Bolt on Shaman
+[3:33:58 PM:502] Spell_C::CastSpell(44614, 0, 0x2FE872, 0) [70]
+[3:33:59 PM:359] Spell_C::CastSpell(44614, 0, 0x2FE872, 0) [71]
+[3:34:00 PM:946] [Singular] Casting Ice Lance on Shaman
+[3:34:00 PM:949] Spell_C::CastSpell(30455, 0, 0x2FE872, 0) [72]
+[3:34:02 PM:188] [Singular] Casting Frostbolt on Shaman
+[3:34:02 PM:192] Spell_C::CastSpell(116, 0, 0x2FE872, 0) [73]
+[3:34:02 PM:967] Spell_C::CastSpell(116, 0, 0x2FE872, 0) [74]
+[3:34:05 PM:151] [Singular] Casting Frostfire Bolt on Shaman
+[3:34:05 PM:154] Spell_C::CastSpell(44614, 0, 0x2FE872, 0) [75]
+[3:34:06 PM:522] [Singular] Casting Frostbolt on Shaman
+[3:34:06 PM:525] Spell_C::CastSpell(116, 0, 0x2FE872, 0) [76]
+[3:34:07 PM:299] [Singular] Casting Ice Lance on Shaman
+[3:34:07 PM:302] Spell_C::CastSpell(30455, 0, 0x2FE872, 0) [77]
+[3:34:07 PM:674] [Singular] Casting Blink on Myself
+[3:34:07 PM:677] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [78]
+[3:34:08 PM:017] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [79]
+[3:34:08 PM:301] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [80]
+[3:34:08 PM:622] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [81]
+[3:34:08 PM:948] [Singular] Casting Mana Shield on Myself
+[3:34:08 PM:951] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [82]
+[3:34:09 PM:223] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [83]
+[3:34:09 PM:490] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [84]
+[3:34:09 PM:753] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [85]
+[3:34:10 PM:146] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [86]
+[3:34:10 PM:300] Cleared POI - Reason Player Died
+[3:34:10 PM:300] Cleared POI
+[3:34:12 PM:421] Cleared POI - Reason Died
+[3:34:12 PM:421] Cleared POI
+[3:34:14 PM:744] Cleared POI - Reason Died
+[3:34:14 PM:744] Cleared POI
+[3:34:27 PM:112] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:34:42 PM:632] Cleared POI - Reason Died
+[3:34:42 PM:632] Cleared POI
+[3:34:42 PM:851] [Singular] Casting Arcane Brilliance on Myself
+[3:34:42 PM:855] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [87]
+[3:34:43 PM:228] Changed POI to:Type: Hotspot, Loc: <1064.101, 1269.093, 4.5538>
+[3:34:43 PM:228] [BGBuddy]: Moving to biggest fight
+[3:34:43 PM:381] Mounting: Raptor de turquesa
+[3:34:43 PM:621] Spell_C::CastSpell(10796, 0, 0x0, 0) [88]
+[3:35:16 PM:770] Changed POI to:Type: Kill, Name: Saratoz
+[3:35:16 PM:987] [Singular-DEBUG] Switched targets!
+[3:35:16 PM:987] [Singular-DEBUG] Melee Distance: 3.5
+[3:35:16 PM:987] [Singular-DEBUG] Health: 151441
+[3:35:16 PM:987] [Singular-DEBUG] Level: 85
+[3:35:18 PM:838] [Singular] [Pet] Casting Attack
+[3:35:18 PM:942] [Singular] [Pet] Casting Freeze
+[3:35:19 PM:469] [Singular] [Pet] Casting Attack
+[3:35:19 PM:551] [Singular] [Pet] Casting Freeze
+[3:35:20 PM:172] [Singular] [Pet] Casting Attack
+[3:35:20 PM:276] [Singular] [Pet] Casting Freeze
+[3:35:20 PM:799] [Singular] [Pet] Casting Attack
+[3:35:20 PM:865] [Singular] [Pet] Casting Freeze
+[3:35:21 PM:452] [Singular] [Pet] Casting Attack
+[3:35:21 PM:511] [Singular] [Pet] Casting Freeze
+[3:35:22 PM:167] [Singular] [Pet] Casting Attack
+[3:35:22 PM:257] [Singular] [Pet] Casting Freeze
+[3:35:22 PM:942] [Singular] [Pet] Casting Attack
+[3:35:23 PM:041] [Singular] [Pet] Casting Freeze
+[3:35:23 PM:838] [Singular] Casting Mirror Image on Myself
+[3:35:23 PM:841] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [89]
+[3:35:24 PM:301] [Singular] Casting Icy Veins on Myself
+[3:35:24 PM:304] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [90]
+[3:35:24 PM:968] [Singular] Casting Ice Lance on Druid
+[3:35:24 PM:971] Spell_C::CastSpell(30455, 0, 0x34BF47, 0) [91]
+[3:35:25 PM:306] [Singular] Casting Mana Shield on Myself
+[3:35:25 PM:309] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [92]
+[3:35:26 PM:394] [Singular] Casting Mage Ward on Myself
+[3:35:26 PM:397] Spell_C::CastSpell(543, 0, 0x353A14, 0) [93]
+[3:35:26 PM:787] Spell_C::CastSpell(543, 0, 0x353A14, 0) [94]
+[3:35:27 PM:687] [Singular] Casting Ice Lance on Druid
+[3:35:27 PM:691] Spell_C::CastSpell(30455, 0, 0x34BF47, 0) [95]
+[3:35:28 PM:097] [Singular] Casting Deep Freeze on Druid
+[3:35:28 PM:100] Spell_C::CastSpell(44572, 0, 0x34BF47, 0) [96]
+[3:35:29 PM:015] [Singular] Casting Flame Orb on Myself
+[3:35:29 PM:018] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [97]
+[3:35:30 PM:450] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [98]
+[3:35:31 PM:453] [Singular] Casting Ice Lance on Druid
+[3:35:31 PM:456] Spell_C::CastSpell(30455, 0, 0x34BF47, 0) [99]
+[3:35:32 PM:167] Spell_C::CastSpell(30455, 0, 0x34BF47, 0) [100]
+[3:35:33 PM:337] Spell_C::CastSpell(30455, 0, 0x34BF47, 0) [101]
+[3:35:33 PM:956] Spell_C::CastSpell(30455, 0, 0x34BF47, 0) [102]
+[3:35:35 PM:156] [Singular] Casting Frostfire Bolt on Druid
+[3:35:35 PM:159] Spell_C::CastSpell(44614, 0, 0x34BF47, 0) [103]
+[3:35:36 PM:174] Spell_C::CastSpell(44614, 0, 0x34BF47, 0) [104]
+[3:35:36 PM:609] Spell_C::CastSpell(44614, 0, 0x34BF47, 0) [105]
+[3:35:37 PM:687] [Singular] Casting Frostbolt on Druid
+[3:35:37 PM:691] Spell_C::CastSpell(116, 0, 0x34BF47, 0) [106]
+[3:35:38 PM:173] Spell_C::CastSpell(116, 0, 0x34BF47, 0) [107]
+[3:35:39 PM:240] [Singular] Casting Ice Block on Myself
+[3:35:39 PM:243] Spell_C::CastSpell(45438, 0, 0x353A14, 0) [108]
+[3:35:39 PM:790] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Mage.Frost.<CreateFrostMagePvPPullAndCombat>b__30(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Mage\Frost.cs:line 149
+   at Singular.Helpers.Pet.<>c__DisplayClass1e.<CreateCastPetActionOnLocation>b__1b(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 119
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:35:39 PM:790] Cleared POI - Reason Exception in Root.Tick()
+[3:35:39 PM:790] Cleared POI
+[3:35:39 PM:914] Cleared POI - Reason Player Died
+[3:35:39 PM:914] Cleared POI
+[3:35:42 PM:048] Cleared POI - Reason Died
+[3:35:42 PM:048] Cleared POI
+[3:35:43 PM:289] Cleared POI - Reason Died
+[3:35:43 PM:289] Cleared POI
+[3:36:12 PM:555] [Singular] Casting Arcane Brilliance on Myself
+[3:36:12 PM:559] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [109]
+[3:36:12 PM:896] Changed POI to:Type: Hotspot, Loc: <1249.563, 959.337, 6.26048>
+[3:36:12 PM:896] [BGBuddy]: Moving to Mines [Reason: Nothing else to do. Defending]
+[3:36:13 PM:046] Mounting: Raptor de turquesa
+[3:36:13 PM:278] Spell_C::CastSpell(10796, 0, 0x0, 0) [110]
+[3:37:37 PM:077] Changed POI to:Type: Hotspot, Loc: <1058.821, 1273.256, 3.943282>
+[3:37:37 PM:077] [BGBuddy]: Moving to biggest fight
+[3:37:41 PM:606] Unloading tiles!
+[3:37:41 PM:608] Loading Gilneas_BG_2_30_29
+[3:37:41 PM:733] Loading Gilneas_BG_2_29_30
+[3:37:41 PM:829] Loading Gilneas_BG_2_29_29
+[3:37:41 PM:887] Loading Gilneas_BG_2_30_30
+[3:37:59 PM:056] Changed POI to:Type: Kill, Name: Wrblack
+[3:37:59 PM:356] [Singular-DEBUG] Switched targets!
+[3:37:59 PM:356] [Singular-DEBUG] Melee Distance: 3.5
+[3:37:59 PM:356] [Singular-DEBUG] Health: 145555
+[3:37:59 PM:356] [Singular-DEBUG] Level: 85
+[3:37:59 PM:471] Path randomized
+[3:38:00 PM:592] [Singular] [Pet] Casting Attack
+[3:38:00 PM:651] [Singular] [Pet] Casting Freeze
+[3:38:01 PM:089] [Singular] [Pet] Casting Attack
+[3:38:01 PM:166] [Singular] [Pet] Casting Freeze
+[3:38:01 PM:677] [Singular] [Pet] Casting Attack
+[3:38:01 PM:749] [Singular] [Pet] Casting Freeze
+[3:38:02 PM:258] [Singular] [Pet] Casting Attack
+[3:38:02 PM:341] [Singular] [Pet] Casting Freeze
+[3:38:02 PM:886] [Singular] [Pet] Casting Attack
+[3:38:02 PM:964] [Singular] [Pet] Casting Freeze
+[3:38:03 PM:463] [Singular] [Pet] Casting Attack
+[3:38:03 PM:535] [Singular] [Pet] Casting Freeze
+[3:38:04 PM:071] [Singular] [Pet] Casting Attack
+[3:38:04 PM:161] [Singular] [Pet] Casting Freeze
+[3:38:04 PM:661] [Singular] [Pet] Casting Attack
+[3:38:04 PM:773] [Singular] [Pet] Casting Freeze
+[3:38:05 PM:346] [Singular] [Pet] Casting Attack
+[3:38:05 PM:419] [Singular] [Pet] Casting Freeze
+[3:38:05 PM:866] Changed POI to:Type: Kill, Name: Hypnoos
+[3:38:06 PM:135] [Singular-DEBUG] Switched targets!
+[3:38:06 PM:135] [Singular-DEBUG] Melee Distance: 3.5
+[3:38:06 PM:135] [Singular-DEBUG] Health: 140997
+[3:38:06 PM:136] [Singular-DEBUG] Level: 85
+[3:38:06 PM:367] [Singular] [Pet] Casting Attack
+[3:38:06 PM:454] [Singular] [Pet] Casting Freeze
+[3:38:07 PM:014] [Singular] [Pet] Casting Attack
+[3:38:07 PM:079] [Singular] [Pet] Casting Freeze
+[3:38:07 PM:619] [Singular] [Pet] Casting Attack
+[3:38:07 PM:717] [Singular] [Pet] Casting Freeze
+[3:38:08 PM:231] [Singular] [Pet] Casting Attack
+[3:38:08 PM:267] [Singular] [Pet] Casting Freeze
+[3:38:08 PM:772] [Singular] [Pet] Casting Attack
+[3:38:08 PM:814] [Singular] [Pet] Casting Freeze
+[3:38:09 PM:671] [Singular] [Pet] Casting Attack
+[3:38:09 PM:746] [Singular] [Pet] Casting Freeze
+[3:38:10 PM:379] [Singular] [Pet] Casting Attack
+[3:38:10 PM:463] [Singular] [Pet] Casting Freeze
+[3:38:11 PM:015] [Singular] [Pet] Casting Attack
+[3:38:11 PM:103] [Singular] [Pet] Casting Freeze
+[3:38:11 PM:687] [Singular] [Pet] Casting Attack
+[3:38:11 PM:801] [Singular] [Pet] Casting Freeze
+[3:38:12 PM:404] [Singular] [Pet] Casting Attack
+[3:38:12 PM:497] [Singular] [Pet] Casting Freeze
+[3:38:13 PM:037] [Singular] [Pet] Casting Attack
+[3:38:13 PM:116] [Singular] [Pet] Casting Freeze
+[3:38:13 PM:714] [Singular] [Pet] Casting Attack
+[3:38:13 PM:827] [Singular] [Pet] Casting Freeze
+[3:38:14 PM:363] [Singular] [Pet] Casting Attack
+[3:38:14 PM:475] [Singular] [Pet] Casting Freeze
+[3:38:15 PM:106] [Singular] [Pet] Casting Attack
+[3:38:15 PM:160] [Singular] [Pet] Casting Freeze
+[3:38:15 PM:697] [Singular] [Pet] Casting Attack
+[3:38:15 PM:796] [Singular] [Pet] Casting Freeze
+[3:38:16 PM:413] [Singular] [Pet] Casting Attack
+[3:38:16 PM:590] Stop and dismount... Reason: Casting spell
+[3:38:17 PM:266] [Singular] Casting Mana Shield on Myself
+[3:38:17 PM:270] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [111]
+[3:38:17 PM:642] [Singular] [Pet] Casting Attack
+[3:38:17 PM:742] [Singular] [Pet] Casting Freeze
+[3:38:19 PM:103] [Singular] Casting Mage Ward on Myself
+[3:38:19 PM:107] Spell_C::CastSpell(543, 0, 0x353A14, 0) [112]
+[3:38:21 PM:018] [Singular] Casting Deep Freeze on Priest
+[3:38:21 PM:022] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [113]
+[3:38:21 PM:552] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [114]
+[3:38:22 PM:082] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [115]
+[3:38:22 PM:630] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [116]
+[3:38:23 PM:866] [Singular] Casting Flame Orb on Myself
+[3:38:23 PM:869] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [117]
+[3:38:24 PM:424] [Singular] Casting Icy Veins on Myself
+[3:38:24 PM:428] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [118]
+[3:38:25 PM:008] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [119]
+[3:38:25 PM:481] [Singular] Casting Mirror Image on Myself
+[3:38:25 PM:484] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [120]
+[3:38:26 PM:442] [Singular] [Pet] Casting Freeze
+[3:38:26 PM:747] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.Helpers.Pet.<CreateCastPetActionOnLocation>b__17(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 94
+   at Singular.Helpers.Pet.<>c__DisplayClass1e.<CreateCastPetActionOnLocation>b__1d(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 123
+   at TreeSharp.Action.RunAction(Object context)
+   at TreeSharp.Action.Class90.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Sequence.Class193.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:38:26 PM:747] Cleared POI - Reason Exception in Root.Tick()
+[3:38:26 PM:747] Cleared POI
+[3:38:26 PM:866] Cleared POI - Reason Player Died
+[3:38:26 PM:866] Cleared POI
+[3:38:27 PM:881] Cleared POI - Reason Died
+[3:38:27 PM:881] Cleared POI
+[3:38:29 PM:299] Cleared POI - Reason Died
+[3:38:29 PM:299] Cleared POI
+[3:38:43 PM:582] [Singular] Casting Arcane Brilliance on Myself
+[3:38:43 PM:585] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [121]
+[3:38:44 PM:039] Changed POI to:Type: Hotspot, Loc: <1249.563, 959.337, 6.26048>
+[3:38:44 PM:039] [BGBuddy]: Moving to Mines [Reason: Nothing else to do. Defending]
+[3:38:44 PM:271] Mounting: Raptor de turquesa
+[3:38:44 PM:490] Spell_C::CastSpell(10796, 0, 0x0, 0) [122]
+[3:38:53 PM:539] Changed POI to:Type: Kill, Name: Liräth
+[3:38:53 PM:820] [Singular-DEBUG] Switched targets!
+[3:38:53 PM:820] [Singular-DEBUG] Melee Distance: 3.5
+[3:38:53 PM:820] [Singular-DEBUG] Health: 166414
+[3:38:53 PM:820] [Singular-DEBUG] Level: 85
+[3:38:55 PM:782] Cleared POI - Reason Target being cleared.
+[3:38:55 PM:782] Cleared POI
+[3:38:55 PM:794] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[3:38:55 PM:794] Cleared POI
+[3:38:56 PM:267] Changed POI to:Type: Hotspot, Loc: <1248.379, 956.5804, 6.204981>
+[3:38:56 PM:267] [BGBuddy]: Moving to Mines [Reason: Nothing else to do. Defending]
+[3:38:58 PM:109] Changed POI to:Type: Kill, Name: Liräth
+[3:38:58 PM:383] [Singular-DEBUG] Switched targets!
+[3:38:58 PM:383] [Singular-DEBUG] Melee Distance: 3.5
+[3:38:58 PM:383] [Singular-DEBUG] Health: 166414
+[3:38:58 PM:383] [Singular-DEBUG] Level: 85
+[3:38:59 PM:386] Cleared POI - Reason Target being cleared.
+[3:38:59 PM:386] Cleared POI
+[3:38:59 PM:400] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[3:38:59 PM:400] Cleared POI
+[3:38:59 PM:962] Changed POI to:Type: Hotspot, Loc: <1155.212, 1134.9, 30.21251>
+[3:38:59 PM:962] [BGBuddy]: Moving to biggest fight
+[3:39:12 PM:320] Changed POI to:Type: Kill, Name: Hegen
+[3:39:12 PM:625] [Singular-DEBUG] Switched targets!
+[3:39:12 PM:626] [Singular-DEBUG] Melee Distance: 3.5
+[3:39:12 PM:626] [Singular-DEBUG] Health: 153764
+[3:39:12 PM:626] [Singular-DEBUG] Level: 85
+[3:39:13 PM:163] [Singular] [Pet] Casting Attack
+[3:39:13 PM:232] [Singular] [Pet] Casting Freeze
+[3:39:13 PM:673] [Singular] [Pet] Casting Attack
+[3:39:13 PM:714] [Singular] [Pet] Casting Freeze
+[3:39:14 PM:261] [Singular] [Pet] Casting Attack
+[3:39:14 PM:310] [Singular] [Pet] Casting Freeze
+[3:39:14 PM:739] [Singular] [Pet] Casting Attack
+[3:39:14 PM:769] [Singular] [Pet] Casting Freeze
+[3:39:15 PM:194] [Singular] [Pet] Casting Attack
+[3:39:15 PM:261] [Singular] [Pet] Casting Freeze
+[3:39:15 PM:726] [Singular] [Pet] Casting Attack
+[3:39:15 PM:795] [Singular] [Pet] Casting Freeze
+[3:39:16 PM:339] [Singular] [Pet] Casting Attack
+[3:39:16 PM:379] [Singular] [Pet] Casting Freeze
+[3:39:16 PM:811] [Singular] [Pet] Casting Attack
+[3:39:16 PM:872] [Singular] [Pet] Casting Freeze
+[3:39:17 PM:996] [Singular] Casting Deep Freeze on Warrior
+[3:39:17 PM:999] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [123]
+[3:39:18 PM:301] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [124]
+[3:39:18 PM:581] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [125]
+[3:39:18 PM:931] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [126]
+[3:39:19 PM:231] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [127]
+[3:39:19 PM:563] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [128]
+[3:39:19 PM:899] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [129]
+[3:39:20 PM:251] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [130]
+[3:39:20 PM:651] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [131]
+[3:39:20 PM:934] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [132]
+[3:39:21 PM:219] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [133]
+[3:39:21 PM:421] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [134]
+[3:39:22 PM:879] [Singular] Casting Flame Orb on Myself
+[3:39:22 PM:883] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [135]
+[3:39:24 PM:044] [Singular] Casting Ice Lance on Warrior
+[3:39:24 PM:047] Spell_C::CastSpell(30455, 0, 0x2E4037, 0) [136]
+[3:39:24 PM:414] [Singular] Casting Mage Ward on Myself
+[3:39:24 PM:417] Spell_C::CastSpell(543, 0, 0x353A14, 0) [137]
+[3:39:25 PM:529] [Singular] Casting Mana Shield on Myself
+[3:39:25 PM:532] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [138]
+[3:39:25 PM:758] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [139]
+[3:39:26 PM:161] [Singular] Casting Frostfire Bolt on Warrior
+[3:39:26 PM:164] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [140]
+[3:39:27 PM:276] [Singular] Casting Mana Shield on Myself
+[3:39:27 PM:280] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [141]
+[3:39:27 PM:503] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [142]
+[3:39:27 PM:964] [Singular] Casting Ice Lance on Warrior
+[3:39:27 PM:968] Spell_C::CastSpell(30455, 0, 0x2E4037, 0) [143]
+[3:39:29 PM:138] [Singular] Casting Mana Shield on Myself
+[3:39:29 PM:141] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [144]
+[3:39:29 PM:349] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [145]
+[3:39:29 PM:742] [Singular] Casting Frostbolt on Warrior
+[3:39:29 PM:746] Spell_C::CastSpell(116, 0, 0x2E4037, 0) [146]
+[3:39:31 PM:043] [Singular] Casting Mana Shield on Myself
+[3:39:31 PM:046] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [147]
+[3:39:31 PM:185] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[3:39:31 PM:185] Cleared POI - Reason Target being cleared.
+[3:39:31 PM:185] Cleared POI
+[3:39:31 PM:628] Changed POI to:Type: Kill, Name: Hegen
+[3:39:31 PM:836] [Singular-DEBUG] Switched targets!
+[3:39:31 PM:836] [Singular-DEBUG] Melee Distance: 3.5
+[3:39:31 PM:836] [Singular-DEBUG] Health: 153647
+[3:39:31 PM:836] [Singular-DEBUG] Level: 85
+[3:39:31 PM:928] [Singular-DEBUG] Switched targets!
+[3:39:31 PM:928] [Singular-DEBUG] Melee Distance: 3.5
+[3:39:31 PM:928] [Singular-DEBUG] Health: 182738
+[3:39:31 PM:928] [Singular-DEBUG] Level: 85
+[3:39:32 PM:143] [Singular] Casting Mana Shield on Myself
+[3:39:32 PM:146] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [148]
+[3:39:32 PM:577] [Singular] Casting Frostfire Bolt on Warrior
+[3:39:32 PM:580] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [149]
+[3:39:32 PM:828] [Singular] Casting Blink on Myself
+[3:39:32 PM:831] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [150]
+[3:39:34 PM:039] [Singular] Casting Mana Shield on Myself
+[3:39:34 PM:043] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [151]
+[3:39:34 PM:232] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [152]
+[3:39:34 PM:609] [Singular] Casting Frostfire Bolt on Warrior
+[3:39:34 PM:612] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [153]
+[3:39:35 PM:710] [Singular] Casting Mana Shield on Myself
+[3:39:35 PM:713] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [154]
+[3:39:35 PM:962] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [155]
+[3:39:36 PM:379] [Singular] Casting Ice Lance on Warrior
+[3:39:36 PM:382] Spell_C::CastSpell(30455, 0, 0x2E4037, 0) [156]
+[3:39:36 PM:786] Spell_C::CastSpell(30455, 0, 0x2E4037, 0) [157]
+[3:39:36 PM:999] [Singular] Casting Mana Shield on Myself
+[3:39:37 PM:002] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [158]
+[3:39:37 PM:264] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [159]
+[3:39:37 PM:468] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [160]
+[3:39:37 PM:697] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [161]
+[3:39:38 PM:016] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [162]
+[3:39:38 PM:317] [Singular] [Pet] Casting Freeze
+[3:39:38 PM:671] Cleared POI - Reason Player Died
+[3:39:38 PM:671] Cleared POI
+[3:39:38 PM:671] [Singular-DEBUG] Switched targets!
+[3:39:38 PM:671] [Singular-DEBUG] Melee Distance: 3.5
+[3:39:38 PM:672] [Singular-DEBUG] Health: 153647
+[3:39:38 PM:672] [Singular-DEBUG] Level: 85
+[3:39:40 PM:767] Cleared POI - Reason Died
+[3:39:40 PM:767] Cleared POI
+[3:39:43 PM:020] Cleared POI - Reason Died
+[3:39:43 PM:020] Cleared POI
+[3:39:44 PM:029] [Singular] Casting Arcane Brilliance on Myself
+[3:39:44 PM:032] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [163]
+[3:39:44 PM:393] Changed POI to:Type: Hotspot, Loc: <1202.534, 1070.62, 8.575521>
+[3:39:44 PM:393] [BGBuddy]: Moving to biggest fight
+[3:39:44 PM:466] Mounting: Raptor de turquesa
+[3:39:44 PM:682] Spell_C::CastSpell(10796, 0, 0x0, 0) [164]
+[3:40:00 PM:554] Changed POI to:Type: Kill, Name: Hypnoos
+[3:40:00 PM:847] [Singular-DEBUG] Switched targets!
+[3:40:00 PM:847] [Singular-DEBUG] Melee Distance: 3.5
+[3:40:00 PM:847] [Singular-DEBUG] Health: 140997
+[3:40:00 PM:847] [Singular-DEBUG] Level: 85
+[3:40:03 PM:611] [Singular] [Pet] Casting Attack
+[3:40:03 PM:652] [Singular] [Pet] Casting Freeze
+[3:40:04 PM:046] [Singular] [Pet] Casting Attack
+[3:40:04 PM:078] [Singular] [Pet] Casting Freeze
+[3:40:04 PM:526] [Singular] [Pet] Casting Attack
+[3:40:04 PM:560] [Singular] [Pet] Casting Freeze
+[3:40:05 PM:014] [Singular] [Pet] Casting Attack
+[3:40:05 PM:048] [Singular] [Pet] Casting Freeze
+[3:40:05 PM:577] [Singular] [Pet] Casting Attack
+[3:40:05 PM:644] [Singular] [Pet] Casting Freeze
+[3:40:06 PM:109] [Singular] [Pet] Casting Attack
+[3:40:06 PM:160] [Singular] [Pet] Casting Freeze
+[3:40:06 PM:599] [Singular] [Pet] Casting Attack
+[3:40:06 PM:625] [Singular] [Pet] Casting Freeze
+[3:40:07 PM:761] [Singular] Casting Deep Freeze on Priest
+[3:40:07 PM:764] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [165]
+[3:40:08 PM:928] [Singular] Casting Ice Lance on Priest
+[3:40:08 PM:931] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [166]
+[3:40:09 PM:364] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [167]
+[3:40:10 PM:544] [Singular] Casting Frostbolt on Priest
+[3:40:10 PM:547] Spell_C::CastSpell(116, 0, 0x1A2F62, 0) [168]
+[3:40:10 PM:896] Spell_C::CastSpell(116, 0, 0x1A2F62, 0) [169]
+[3:40:12 PM:854] Spell_C::CastSpell(116, 0, 0x1A2F62, 0) [170]
+[3:40:17 PM:566] [Singular] Casting Ice Lance on Priest
+[3:40:17 PM:569] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [171]
+[3:40:18 PM:122] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [172]
+[3:40:19 PM:283] [Singular] Casting Mage Ward on Myself
+[3:40:19 PM:287] Spell_C::CastSpell(543, 0, 0x353A14, 0) [173]
+[3:40:19 PM:489] [Singular] Casting Mana Shield on Myself
+[3:40:19 PM:492] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [174]
+[3:40:19 PM:739] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [175]
+[3:40:19 PM:979] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [176]
+[3:40:20 PM:181] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [177]
+[3:40:20 PM:455] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [178]
+[3:40:20 PM:653] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [179]
+[3:40:20 PM:879] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [180]
+[3:40:21 PM:101] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [181]
+[3:40:21 PM:305] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [182]
+[3:40:21 PM:499] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [183]
+[3:40:21 PM:766] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [184]
+[3:40:21 PM:949] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [185]
+[3:40:22 PM:169] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [186]
+[3:40:23 PM:294] [Singular] Casting Mage Ward on Myself
+[3:40:23 PM:297] Spell_C::CastSpell(543, 0, 0x353A14, 0) [187]
+[3:40:23 PM:599] Spell_C::CastSpell(543, 0, 0x353A14, 0) [188]
+[3:40:23 PM:914] [Singular] Casting Flame Orb on Myself
+[3:40:23 PM:917] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [189]
+[3:40:25 PM:078] [Singular] Casting Mage Ward on Myself
+[3:40:25 PM:081] Spell_C::CastSpell(543, 0, 0x353A14, 0) [190]
+[3:40:25 PM:435] Spell_C::CastSpell(543, 0, 0x353A14, 0) [191]
+[3:40:25 PM:630] Changed POI to:Type: Kill, Name: Angellux
+[3:40:26 PM:029] [Singular-DEBUG] Switched targets!
+[3:40:26 PM:029] [Singular-DEBUG] Melee Distance: 3.5
+[3:40:26 PM:029] [Singular-DEBUG] Health: 142705
+[3:40:26 PM:029] [Singular-DEBUG] Level: 85
+[3:40:26 PM:156] [Singular] [Pet] Casting Attack
+[3:40:26 PM:795] [Singular] Casting Frostbolt on Paladin
+[3:40:26 PM:798] Spell_C::CastSpell(116, 0, 0x177B95, 0) [192]
+[3:40:26 PM:945] [Singular] [Pet] Casting Attack
+[3:40:27 PM:228] [Singular] Casting Frostfire Bolt on Paladin
+[3:40:27 PM:231] Spell_C::CastSpell(44614, 0, 0x177B95, 0) [193]
+[3:40:27 PM:413] [Singular] [Pet] Casting Attack
+[3:40:28 PM:328] [Singular] Casting Frostbolt on Paladin
+[3:40:28 PM:332] Spell_C::CastSpell(116, 0, 0x177B95, 0) [194]
+[3:40:28 PM:560] [Singular] [Pet] Casting Attack
+[3:40:28 PM:812] [Singular] Casting Frostbolt on Paladin
+[3:40:28 PM:815] Spell_C::CastSpell(116, 0, 0x177B95, 0) [195]
+[3:40:28 PM:983] [Singular] [Pet] Casting Attack
+[3:40:30 PM:381] [Singular] Casting Frostfire Bolt on Paladin
+[3:40:30 PM:384] Spell_C::CastSpell(44614, 0, 0x177B95, 0) [196]
+[3:40:30 PM:568] Changed POI to:Type: Kill, Name: Hypnoos
+[3:40:30 PM:778] [Singular-DEBUG] Switched targets!
+[3:40:30 PM:778] [Singular-DEBUG] Melee Distance: 3.5
+[3:40:30 PM:778] [Singular-DEBUG] Health: 153647
+[3:40:30 PM:778] [Singular-DEBUG] Level: 85
+[3:40:30 PM:872] [Singular-DEBUG] Switched targets!
+[3:40:30 PM:872] [Singular-DEBUG] Melee Distance: 3.5
+[3:40:30 PM:872] [Singular-DEBUG] Health: 140997
+[3:40:30 PM:873] [Singular-DEBUG] Level: 85
+[3:40:31 PM:002] [Singular] [Pet] Casting Attack
+[3:40:31 PM:348] [Singular] Casting Frostfire Bolt on Priest
+[3:40:31 PM:351] Spell_C::CastSpell(44614, 0, 0x1A2F62, 0) [197]
+[3:40:31 PM:747] Spell_C::CastSpell(44614, 0, 0x1A2F62, 0) [198]
+[3:40:32 PM:147] Spell_C::CastSpell(44614, 0, 0x1A2F62, 0) [199]
+[3:40:32 PM:912] [Singular] [Pet] Casting Freeze
+[3:40:33 PM:627] [Singular] Casting Ice Lance on Priest
+[3:40:33 PM:630] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [200]
+[3:40:34 PM:067] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [201]
+[3:40:35 PM:261] [Singular] Casting Mana Shield on Myself
+[3:40:35 PM:264] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [202]
+[3:40:35 PM:390] Cleared POI - Reason Target being cleared.
+[3:40:35 PM:390] Cleared POI
+[3:40:35 PM:668] Changed POI to:Type: Kill, Name: Hegen
+[3:40:35 PM:983] [Singular-DEBUG] Switched targets!
+[3:40:35 PM:983] [Singular-DEBUG] Melee Distance: 3.5
+[3:40:35 PM:983] [Singular-DEBUG] Health: 153764
+[3:40:35 PM:983] [Singular-DEBUG] Level: 85
+[3:40:36 PM:128] [Singular] [Pet] Casting Attack
+[3:40:36 PM:214] [Singular] Casting Mana Shield on Myself
+[3:40:36 PM:217] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [203]
+[3:40:36 PM:377] [Singular] [Pet] Casting Attack
+[3:40:37 PM:610] [Singular] Casting Frostfire Bolt on Warrior
+[3:40:37 PM:613] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [204]
+[3:40:38 PM:108] [Singular] Casting Deep Freeze on Warrior
+[3:40:38 PM:112] Spell_C::CastSpell(44572, 0, 0x2E4037, 0) [205]
+[3:40:39 PM:448] [Singular] Casting Ice Block on Myself
+[3:40:39 PM:451] Spell_C::CastSpell(45438, 0, 0x353A14, 0) [206]
+[3:40:39 PM:978] [Singular] Casting Frostfire Bolt on Warrior
+[3:40:39 PM:981] Spell_C::CastSpell(44614, 0, 0x2E4037, 0) [207]
+[3:40:40 PM:741] [Singular] [Pet] Casting Freeze
+[3:40:41 PM:032] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.Helpers.Pet.<CreateCastPetActionOnLocation>b__17(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 94
+   at Singular.Helpers.Pet.<>c__DisplayClass1e.<CreateCastPetActionOnLocation>b__1d(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 123
+   at TreeSharp.Action.RunAction(Object context)
+   at TreeSharp.Action.Class90.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Sequence.Class193.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:40:41 PM:032] Cleared POI - Reason Exception in Root.Tick()
+[3:40:41 PM:032] Cleared POI
+[3:40:41 PM:208] Cleared POI - Reason Player Died
+[3:40:41 PM:208] Cleared POI
+[3:40:43 PM:234] Cleared POI - Reason Died
+[3:40:43 PM:234] Cleared POI
+[3:40:45 PM:425] Cleared POI - Reason Died
+[3:40:45 PM:425] Cleared POI
+[3:40:57 PM:655] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:41:14 PM:795] [Singular] Casting Arcane Brilliance on Myself
+[3:41:14 PM:798] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [208]
+[3:41:15 PM:177] Changed POI to:Type: Hotspot, Loc: <1255.209, 961.3672, 6.466216>
+[3:41:15 PM:177] [BGBuddy]: Moving to Mines [Reason: Nothing else to do. Defending]
+[3:41:15 PM:334] Mounting: Raptor de turquesa
+[3:41:15 PM:557] Spell_C::CastSpell(10796, 0, 0x0, 0) [209]
+[3:42:22 PM:119] Changed POI to:Type: Hotspot, Loc: <1059.783, 1272.812, 3.970132>
+[3:42:22 PM:119] [BGBuddy]: Moving to biggest fight
+[3:42:41 PM:806] Unloading tiles!
+[3:42:41 PM:808] Loading Gilneas_BG_2_29_29
+[3:42:41 PM:864] Loading Gilneas_BG_2_29_30
+[3:42:47 PM:862] Changed POI to:Type: Kill, Name: Ozley
+[3:42:48 PM:199] [Singular-DEBUG] Switched targets!
+[3:42:48 PM:199] [Singular-DEBUG] Melee Distance: 3.5
+[3:42:48 PM:199] [Singular-DEBUG] Health: 144239
+[3:42:48 PM:199] [Singular-DEBUG] Level: 85
+[3:42:48 PM:333] Path randomized
+[3:42:49 PM:297] [Singular] [Pet] Casting Attack
+[3:42:49 PM:352] [Singular] [Pet] Casting Freeze
+[3:42:49 PM:926] [Singular] [Pet] Casting Attack
+[3:42:49 PM:962] [Singular] [Pet] Casting Freeze
+[3:42:50 PM:458] [Singular] [Pet] Casting Attack
+[3:42:50 PM:538] [Singular] [Pet] Casting Freeze
+[3:42:51 PM:009] [Singular] [Pet] Casting Attack
+[3:42:51 PM:107] [Singular] [Pet] Casting Freeze
+[3:42:51 PM:607] [Singular] [Pet] Casting Attack
+[3:42:51 PM:671] [Singular] [Pet] Casting Freeze
+[3:42:52 PM:666] Changed POI to:Type: Kill, Name: Hypnoos
+[3:42:53 PM:056] [Singular-DEBUG] Switched targets!
+[3:42:53 PM:056] [Singular-DEBUG] Melee Distance: 3.5
+[3:42:53 PM:056] [Singular-DEBUG] Health: 136321
+[3:42:53 PM:056] [Singular-DEBUG] Level: 85
+[3:42:53 PM:239] [Singular] [Pet] Casting Attack
+[3:42:53 PM:306] [Singular] [Pet] Casting Freeze
+[3:42:53 PM:790] [Singular] [Pet] Casting Attack
+[3:42:53 PM:838] [Singular] [Pet] Casting Freeze
+[3:42:54 PM:409] [Singular] [Pet] Casting Attack
+[3:42:54 PM:488] [Singular] [Pet] Casting Freeze
+[3:42:54 PM:949] [Singular] [Pet] Casting Attack
+[3:42:54 PM:978] [Singular] [Pet] Casting Freeze
+[3:42:56 PM:044] [Singular] [Pet] Casting Attack
+[3:42:56 PM:098] [Singular] [Pet] Casting Freeze
+[3:42:56 PM:671] [Singular] [Pet] Casting Attack
+[3:42:56 PM:722] [Singular] [Pet] Casting Freeze
+[3:42:57 PM:222] [Singular] [Pet] Casting Attack
+[3:42:57 PM:278] [Singular] [Pet] Casting Freeze
+[3:42:57 PM:858] [Singular] [Pet] Casting Attack
+[3:42:57 PM:904] [Singular] [Pet] Casting Freeze
+[3:42:58 PM:475] [Singular] [Pet] Casting Attack
+[3:42:58 PM:562] [Singular] [Pet] Casting Freeze
+[3:42:59 PM:089] [Singular] [Pet] Casting Attack
+[3:42:59 PM:171] [Singular] [Pet] Casting Freeze
+[3:42:59 PM:687] [Singular] [Pet] Casting Attack
+[3:42:59 PM:789] [Singular] [Pet] Casting Freeze
+[3:43:00 PM:345] [Singular] [Pet] Casting Attack
+[3:43:00 PM:389] [Singular] [Pet] Casting Freeze
+[3:43:00 PM:955] [Singular] [Pet] Casting Attack
+[3:43:01 PM:017] [Singular] [Pet] Casting Freeze
+[3:43:01 PM:568] [Singular] [Pet] Casting Attack
+[3:43:01 PM:674] [Singular] [Pet] Casting Freeze
+[3:43:02 PM:214] [Singular] [Pet] Casting Attack
+[3:43:02 PM:280] [Singular] [Pet] Casting Freeze
+[3:43:02 PM:839] [Singular] [Pet] Casting Attack
+[3:43:02 PM:972] [Singular] [Pet] Casting Freeze
+[3:43:03 PM:528] [Singular] [Pet] Casting Attack
+[3:43:03 PM:562] [Singular] [Pet] Casting Freeze
+[3:43:04 PM:068] [Singular] [Pet] Casting Attack
+[3:43:04 PM:152] [Singular] [Pet] Casting Freeze
+[3:43:04 PM:674] [Singular] [Pet] Casting Attack
+[3:43:04 PM:736] [Singular] [Pet] Casting Freeze
+[3:43:05 PM:190] [Singular] [Pet] Casting Attack
+[3:43:05 PM:244] [Singular] [Pet] Casting Freeze
+[3:43:05 PM:978] [Singular] [Pet] Casting Attack
+[3:43:06 PM:052] [Singular] [Pet] Casting Freeze
+[3:43:06 PM:490] [Singular] [Pet] Casting Attack
+[3:43:06 PM:544] [Singular] [Pet] Casting Freeze
+[3:43:07 PM:058] [Singular] [Pet] Casting Attack
+[3:43:07 PM:144] [Singular] [Pet] Casting Freeze
+[3:43:07 PM:761] [Singular] [Pet] Casting Attack
+[3:43:07 PM:842] [Singular] [Pet] Casting Freeze
+[3:43:08 PM:399] [Singular] [Pet] Casting Attack
+[3:43:08 PM:472] [Singular] [Pet] Casting Freeze
+[3:43:09 PM:046] [Singular] [Pet] Casting Attack
+[3:43:09 PM:071] [Singular] [Pet] Casting Freeze
+[3:43:09 PM:597] [Singular] [Pet] Casting Attack
+[3:43:09 PM:693] [Singular] [Pet] Casting Freeze
+[3:43:10 PM:275] [Singular] [Pet] Casting Attack
+[3:43:10 PM:394] Stop and dismount... Reason: Casting spell
+[3:43:11 PM:084] [Singular] Casting Mana Shield on Myself
+[3:43:11 PM:087] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [210]
+[3:43:11 PM:466] [Singular] [Pet] Casting Attack
+[3:43:11 PM:556] [Singular] Casting Mana Shield on Myself
+[3:43:11 PM:559] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [211]
+[3:43:11 PM:866] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [212]
+[3:43:12 PM:152] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [213]
+[3:43:12 PM:476] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [214]
+[3:43:12 PM:708] [Singular] [Pet] Casting Freeze
+[3:43:13 PM:926] [Singular] Casting Mirror Image on Myself
+[3:43:13 PM:929] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [215]
+[3:43:14 PM:339] [Singular] Casting Icy Veins on Myself
+[3:43:14 PM:343] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [216]
+[3:43:15 PM:070] [Singular] Casting Frostbolt on Priest
+[3:43:15 PM:073] Spell_C::CastSpell(116, 0, 0x1A2F62, 0) [217]
+[3:43:15 PM:565] [Singular] Casting Mage Ward on Myself
+[3:43:15 PM:569] Spell_C::CastSpell(543, 0, 0x353A14, 0) [218]
+[3:43:16 PM:530] [Singular] Casting Deep Freeze on Priest
+[3:43:16 PM:533] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [219]
+[3:43:16 PM:960] Spell_C::CastSpell(44572, 0, 0x1A2F62, 0) [220]
+[3:43:18 PM:197] [Singular] Casting Flame Orb on Myself
+[3:43:18 PM:200] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [221]
+[3:43:19 PM:174] [Singular] Casting Ice Lance on Priest
+[3:43:19 PM:178] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [222]
+[3:43:19 PM:618] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [223]
+[3:43:20 PM:649] Spell_C::CastSpell(30455, 0, 0x1A2F62, 0) [224]
+[3:43:21 PM:049] [Singular] Casting Frostbolt on Priest
+[3:43:21 PM:052] Spell_C::CastSpell(116, 0, 0x1A2F62, 0) [225]
+[3:43:21 PM:203] Cleared POI - Reason Player Died
+[3:43:21 PM:203] Cleared POI
+[3:43:22 PM:302] Cleared POI - Reason Died
+[3:43:22 PM:302] Cleared POI
+[3:43:24 PM:475] Cleared POI - Reason Died
+[3:43:24 PM:475] Cleared POI
+[3:43:47 PM:392] Cleared POI - Reason Died
+[3:43:47 PM:392] Cleared POI
+[3:43:47 PM:669] [Singular] Casting Frost Armor on Myself
+[3:43:47 PM:672] Spell_C::CastSpell(7302, 0, 0x353A14, 0) [226]
+[3:43:48 PM:032] Loading Gilneas_BG_2_30_29
+[3:43:48 PM:121] Loading Gilneas_BG_2_30_30
+[3:43:48 PM:206] Changed POI to:Type: Hotspot, Loc: <1254.252, 963.0806, 6.55549>
+[3:43:48 PM:206] [BGBuddy]: Moving to Mines [Reason: Nothing else to do. Defending]
+[3:43:48 PM:323] Mounting: Raptor de turquesa
+[3:43:48 PM:552] Spell_C::CastSpell(10796, 0, 0x0, 0) [227]
+[3:43:50 PM:684] Path randomized
+[3:45:14 PM:669] Changed POI to:Type: Kill, Name: Raulc
+[3:45:14 PM:944] [Singular-DEBUG] Switched targets!
+[3:45:14 PM:944] [Singular-DEBUG] Melee Distance: 3.5
+[3:45:14 PM:944] [Singular-DEBUG] Health: 150483
+[3:45:14 PM:944] [Singular-DEBUG] Level: 85
+[3:45:17 PM:948] [Singular] [Pet] Casting Attack
+[3:45:17 PM:981] [Singular] [Pet] Casting Freeze
+[3:45:18 PM:420] [Singular] [Pet] Casting Attack
+[3:45:18 PM:492] [Singular] [Pet] Casting Freeze
+[3:45:18 PM:968] [Singular] [Pet] Casting Attack
+[3:45:19 PM:063] [Singular] [Pet] Casting Freeze
+[3:45:19 PM:520] [Singular] [Pet] Casting Attack
+[3:45:19 PM:587] [Singular] [Pet] Casting Freeze
+[3:45:20 PM:019] [Singular] [Pet] Casting Attack
+[3:45:20 PM:038] [Singular] [Pet] Casting Freeze
+[3:45:20 PM:524] [Singular] [Pet] Casting Attack
+[3:45:20 PM:594] [Singular] [Pet] Casting Freeze
+[3:45:21 PM:024] [Singular] [Pet] Casting Attack
+[3:45:21 PM:095] [Singular] [Pet] Casting Freeze
+[3:45:21 PM:547] [Singular] [Pet] Casting Attack
+[3:45:21 PM:615] [Singular] [Pet] Casting Freeze
+[3:45:22 PM:048] [Singular] [Pet] Casting Attack
+[3:45:22 PM:094] [Singular] [Pet] Casting Freeze
+[3:45:22 PM:591] [Singular] [Pet] Casting Attack
+[3:45:22 PM:627] [Singular] [Pet] Casting Freeze
+[3:45:23 PM:068] [Singular] [Pet] Casting Attack
+[3:45:23 PM:101] [Singular] [Pet] Casting Freeze
+[3:45:23 PM:586] [Singular] [Pet] Casting Attack
+[3:45:23 PM:676] [Singular] [Pet] Casting Freeze
+[3:45:24 PM:210] [Singular] [Pet] Casting Attack
+[3:45:24 PM:242] [Singular] [Pet] Casting Freeze
+[3:45:24 PM:783] [Singular] [Pet] Casting Attack
+[3:45:24 PM:909] Stop and dismount... Reason: Casting spell
+[3:45:25 PM:562] [Singular] Casting Blink on Myself
+[3:45:25 PM:566] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [228]
+[3:45:25 PM:732] [Singular] [Pet] Casting Attack
+[3:45:25 PM:844] [Singular] [Pet] Casting Freeze
+[3:45:26 PM:287] [Singular] [Pet] Casting Attack
+[3:45:26 PM:303] [Singular] [Pet] Casting Freeze
+[3:45:26 PM:920] [Singular] Casting Deep Freeze on Hunter
+[3:45:26 PM:923] Spell_C::CastSpell(44572, 0, 0x2310DA, 0) [229]
+[3:45:27 PM:276] Spell_C::CastSpell(44572, 0, 0x2310DA, 0) [230]
+[3:45:28 PM:380] [Singular] Casting Frostbolt on Hunter
+[3:45:28 PM:383] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [231]
+[3:45:28 PM:714] [Singular] Casting Flame Orb on Myself
+[3:45:28 PM:718] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [232]
+[3:45:29 PM:944] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [233]
+[3:45:31 PM:182] [Singular] Casting Ice Lance on Hunter
+[3:45:31 PM:185] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [234]
+[3:45:31 PM:590] Spell_C::CastSpell(30455, 0, 0x2310DA, 0) [235]
+[3:45:32 PM:813] [Singular] Casting Frostbolt on Hunter
+[3:45:32 PM:816] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [236]
+[3:45:33 PM:277] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [237]
+[3:45:35 PM:200] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [238]
+[3:45:37 PM:248] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [239]
+[3:45:37 PM:678] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [240]
+[3:45:39 PM:727] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [241]
+[3:45:41 PM:862] [Singular] Casting Frostfire Bolt on Hunter
+[3:45:41 PM:865] Spell_C::CastSpell(44614, 0, 0x2310DA, 0) [242]
+[3:45:43 PM:084] Spell_C::CastSpell(44614, 0, 0x2310DA, 0) [243]
+[3:45:43 PM:625] Spell_C::CastSpell(44614, 0, 0x2310DA, 0) [244]
+[3:45:44 PM:928] [Singular] Casting Frostbolt on Hunter
+[3:45:44 PM:932] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [245]
+[3:45:45 PM:297] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [246]
+[3:45:47 PM:382] Spell_C::CastSpell(116, 0, 0x2310DA, 0) [247]
+[3:45:49 PM:864] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[3:45:49 PM:864] Cleared POI - Reason Target being cleared.
+[3:45:49 PM:864] Cleared POI
+[3:45:50 PM:268] Changed POI to:Type: Kill, Name: Hypnoos
+[3:45:50 PM:626] [Singular-DEBUG] Switched targets!
+[3:45:50 PM:626] [Singular-DEBUG] Melee Distance: 3.5
+[3:45:50 PM:626] [Singular-DEBUG] Health: 136321
+[3:45:50 PM:626] [Singular-DEBUG] Level: 85
+[3:45:50 PM:860] [Singular] [Pet] Casting Attack
+[3:45:51 PM:136] [Singular] Casting Frostbolt on Priest
+[3:45:51 PM:140] Spell_C::CastSpell(116, 0, 0x1A2F62, 0) [248]
+[3:45:51 PM:316] [Singular] [Pet] Casting Attack
+[3:45:52 PM:384] [Singular] [Pet] Casting Freeze
+[3:45:52 PM:822] [Singular] [Pet] Casting Attack
+[3:45:52 PM:851] [Singular] [Pet] Casting Freeze
+[3:45:53 PM:318] Changed POI to:Type: Kill, Name: Angellux
+[3:45:53 PM:692] [Singular-DEBUG] Switched targets!
+[3:45:53 PM:692] [Singular-DEBUG] Melee Distance: 3.5
+[3:45:53 PM:692] [Singular-DEBUG] Health: 150881
+[3:45:53 PM:692] [Singular-DEBUG] Level: 85
+[3:45:53 PM:900] [Singular] [Pet] Casting Attack
+[3:45:54 PM:165] [Singular] Casting Ice Lance on Paladin
+[3:45:54 PM:168] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [249]
+[3:45:54 PM:601] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [250]
+[3:45:55 PM:047] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [251]
+[3:45:56 PM:289] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [252]
+[3:45:56 PM:787] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [253]
+[3:45:58 PM:014] [Singular] Casting Frostbolt on Paladin
+[3:45:58 PM:017] Spell_C::CastSpell(116, 0, 0x177B95, 0) [254]
+[3:45:58 PM:531] Spell_C::CastSpell(116, 0, 0x177B95, 0) [255]
+[3:46:00 PM:367] [Singular] Casting Mana Shield on Myself
+[3:46:00 PM:370] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [256]
+[3:46:00 PM:606] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [257]
+[3:46:02 PM:004] [Singular] Casting Mage Ward on Myself
+[3:46:02 PM:007] Spell_C::CastSpell(543, 0, 0x353A14, 0) [258]
+[3:46:02 PM:393] Spell_C::CastSpell(543, 0, 0x353A14, 0) [259]
+[3:46:03 PM:796] [Singular] Casting Deep Freeze on Paladin
+[3:46:03 PM:800] Spell_C::CastSpell(44572, 0, 0x177B95, 0) [260]
+[3:46:04 PM:401] Spell_C::CastSpell(44572, 0, 0x177B95, 0) [261]
+[3:46:04 PM:742] [Singular] Using mana gem
+[3:46:05 PM:797] [Singular] Casting Frostbolt on Paladin
+[3:46:05 PM:800] Spell_C::CastSpell(116, 0, 0x177B95, 0) [262]
+[3:46:08 PM:811] Spell_C::CastSpell(116, 0, 0x177B95, 0) [263]
+[3:46:10 PM:948] Spell_C::CastSpell(116, 0, 0x177B95, 0) [264]
+[3:46:13 PM:883] [Singular] Casting Mana Shield on Myself
+[3:46:13 PM:886] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [265]
+[3:46:14 PM:225] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [266]
+[3:46:14 PM:652] [Singular] Casting Icy Veins on Myself
+[3:46:14 PM:655] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [267]
+[3:46:15 PM:587] [Singular] Casting Mirror Image on Myself
+[3:46:15 PM:591] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [268]
+[3:46:16 PM:046] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [269]
+[3:46:16 PM:991] [Singular] Casting Ice Lance on Paladin
+[3:46:16 PM:994] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [270]
+[3:46:17 PM:559] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [271]
+[3:46:18 PM:475] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [272]
+[3:46:18 PM:806] [Singular] [Pet] Casting Freeze
+[3:46:19 PM:673] [Singular] Casting Ice Lance on Paladin
+[3:46:19 PM:676] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [273]
+[3:46:20 PM:591] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [274]
+[3:46:21 PM:067] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [275]
+[3:46:21 PM:913] [Singular] Casting Frostbolt on Paladin
+[3:46:21 PM:916] Spell_C::CastSpell(116, 0, 0x177B95, 0) [276]
+[3:46:22 PM:327] Spell_C::CastSpell(116, 0, 0x177B95, 0) [277]
+[3:46:24 PM:163] Spell_C::CastSpell(116, 0, 0x177B95, 0) [278]
+[3:46:26 PM:142] Spell_C::CastSpell(116, 0, 0x177B95, 0) [279]
+[3:46:27 PM:757] [Singular] Casting Mana Shield on Myself
+[3:46:27 PM:760] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [280]
+[3:46:27 PM:983] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [281]
+[3:46:29 PM:125] [Singular] Casting Frostbolt on Paladin
+[3:46:29 PM:129] Spell_C::CastSpell(116, 0, 0x177B95, 0) [282]
+[3:46:29 PM:494] Spell_C::CastSpell(116, 0, 0x177B95, 0) [283]
+[3:46:31 PM:293] [Singular] Casting Flame Orb on Myself
+[3:46:31 PM:296] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [284]
+[3:46:32 PM:346] [Singular] Casting Frostbolt on Paladin
+[3:46:32 PM:349] Spell_C::CastSpell(116, 0, 0x177B95, 0) [285]
+[3:46:32 PM:678] [Singular] Casting Mage Ward on Myself
+[3:46:32 PM:681] Spell_C::CastSpell(543, 0, 0x353A14, 0) [286]
+[3:46:33 PM:618] [Singular] Casting Frostfire Bolt on Paladin
+[3:46:33 PM:621] Spell_C::CastSpell(44614, 0, 0x177B95, 0) [287]
+[3:46:34 PM:035] Spell_C::CastSpell(44614, 0, 0x177B95, 0) [288]
+[3:46:34 PM:855] [Singular] Casting Ice Lance on Paladin
+[3:46:34 PM:858] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [289]
+[3:46:35 PM:300] [Singular] Casting Deep Freeze on Paladin
+[3:46:35 PM:304] Spell_C::CastSpell(44572, 0, 0x177B95, 0) [290]
+[3:46:36 PM:472] [Singular] Casting Frostbolt on Paladin
+[3:46:36 PM:475] Spell_C::CastSpell(116, 0, 0x177B95, 0) [291]
+[3:46:36 PM:883] Spell_C::CastSpell(116, 0, 0x177B95, 0) [292]
+[3:46:38 PM:854] Spell_C::CastSpell(116, 0, 0x177B95, 0) [293]
+[3:46:40 PM:855] [Singular] Casting Ice Lance on Paladin
+[3:46:40 PM:858] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [294]
+[3:46:42 PM:120] [Singular] Casting Frostbolt on Paladin
+[3:46:42 PM:123] Spell_C::CastSpell(116, 0, 0x177B95, 0) [295]
+[3:46:42 PM:423] [Singular] Casting Mana Shield on Myself
+[3:46:42 PM:426] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [296]
+[3:46:43 PM:910] [Singular] Casting Frostfire Bolt on Paladin
+[3:46:43 PM:913] Spell_C::CastSpell(44614, 0, 0x177B95, 0) [297]
+[3:46:44 PM:593] [Singular] [Pet] Casting Freeze
+[3:46:45 PM:307] [Singular] Casting Ice Lance on Paladin
+[3:46:45 PM:311] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [298]
+[3:46:46 PM:697] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [299]
+[3:46:47 PM:232] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [300]
+[3:46:48 PM:659] [Singular] Casting Frostbolt on Paladin
+[3:46:48 PM:662] Spell_C::CastSpell(116, 0, 0x177B95, 0) [301]
+[3:46:50 PM:732] Spell_C::CastSpell(116, 0, 0x177B95, 0) [302]
+[3:46:52 PM:685] Spell_C::CastSpell(116, 0, 0x177B95, 0) [303]
+[3:46:53 PM:102] Spell_C::CastSpell(116, 0, 0x177B95, 0) [304]
+[3:46:53 PM:572] Spell_C::CastSpell(116, 0, 0x177B95, 0) [305]
+[3:46:54 PM:021] Spell_C::CastSpell(116, 0, 0x177B95, 0) [306]
+[3:46:58 PM:436] [Singular] Casting Ice Lance on Paladin
+[3:46:58 PM:440] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [307]
+[3:46:59 PM:071] [Singular] Casting Frostbolt on Paladin
+[3:46:59 PM:074] Spell_C::CastSpell(116, 0, 0x177B95, 0) [308]
+[3:47:00 PM:607] Spell_C::CastSpell(116, 0, 0x177B95, 0) [309]
+[3:47:01 PM:109] Spell_C::CastSpell(116, 0, 0x177B95, 0) [310]
+[3:47:01 PM:636] Spell_C::CastSpell(116, 0, 0x177B95, 0) [311]
+[3:47:02 PM:107] Spell_C::CastSpell(116, 0, 0x177B95, 0) [312]
+[3:47:02 PM:642] Spell_C::CastSpell(116, 0, 0x177B95, 0) [313]
+[3:47:02 PM:973] [Singular] Casting Mage Ward on Myself
+[3:47:02 PM:976] Spell_C::CastSpell(543, 0, 0x353A14, 0) [314]
+[3:47:04 PM:133] [Singular] Casting Frostbolt on Paladin
+[3:47:04 PM:136] Spell_C::CastSpell(116, 0, 0x177B95, 0) [315]
+[3:47:04 PM:665] Spell_C::CastSpell(116, 0, 0x177B95, 0) [316]
+[3:47:05 PM:112] Spell_C::CastSpell(116, 0, 0x177B95, 0) [317]
+[3:47:05 PM:589] Spell_C::CastSpell(116, 0, 0x177B95, 0) [318]
+[3:47:06 PM:063] Spell_C::CastSpell(116, 0, 0x177B95, 0) [319]
+[3:47:06 PM:513] Spell_C::CastSpell(116, 0, 0x177B95, 0) [320]
+[3:47:07 PM:036] Spell_C::CastSpell(116, 0, 0x177B95, 0) [321]
+[3:47:07 PM:309] [Singular] Casting Blink on Myself
+[3:47:07 PM:312] Spell_C::CastSpell(1953, 0, 0x353A14, 0) [322]
+[3:47:08 PM:523] [Singular] Casting Frostbolt on Paladin
+[3:47:08 PM:527] Spell_C::CastSpell(116, 0, 0x177B95, 0) [323]
+[3:47:08 PM:931] [Singular] Casting Deep Freeze on Paladin
+[3:47:08 PM:934] Spell_C::CastSpell(44572, 0, 0x177B95, 0) [324]
+[3:47:09 PM:446] Spell_C::CastSpell(44572, 0, 0x177B95, 0) [325]
+[3:47:10 PM:180] [Singular] [Pet] Casting Freeze
+[3:47:10 PM:754] [Singular] Casting Mana Shield on Myself
+[3:47:10 PM:757] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [326]
+[3:47:11 PM:360] [Singular] Casting Ice Lance on Paladin
+[3:47:11 PM:363] Spell_C::CastSpell(30455, 0, 0x177B95, 0) [327]
+[3:47:12 PM:115] Cleared POI - Reason Player Died
+[3:47:12 PM:115] Cleared POI
+[3:47:14 PM:122] Cleared POI - Reason Died
+[3:47:14 PM:122] Cleared POI
+[3:47:15 PM:371] Cleared POI - Reason Died
+[3:47:15 PM:371] Cleared POI
+[3:47:18 PM:171] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:47:18 PM:534] [Singular] Casting Arcane Brilliance on Myself
+[3:47:18 PM:537] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [328]
+[3:47:18 PM:917] Loading Gilneas_BG_2_30_28
+[3:47:18 PM:922] Changed POI to:Type: Hotspot, Loc: <1256.33, 980.582, 7.489802>
+[3:47:18 PM:922] [BGBuddy]: Moving to biggest fight
+[3:47:19 PM:002] Path randomized
+[3:47:23 PM:944] [Singular] Casting Frost Armor on Myself
+[3:47:23 PM:948] Spell_C::CastSpell(7302, 0, 0x353A14, 0) [329]
+[3:47:25 PM:199] [Singular] Casting Mana Shield on Myself
+[3:47:25 PM:202] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [330]
+[3:47:25 PM:660] Mounting: Raptor de turquesa
+[3:47:25 PM:894] Spell_C::CastSpell(10796, 0, 0x0, 0) [331]
+[3:47:31 PM:663] Changed POI to:Type: Kill, Name: Linkarl
+[3:47:31 PM:970] [Singular-DEBUG] Switched targets!
+[3:47:31 PM:970] [Singular-DEBUG] Melee Distance: 3.5
+[3:47:31 PM:970] [Singular-DEBUG] Health: 161842
+[3:47:31 PM:970] [Singular-DEBUG] Level: 85
+[3:47:32 PM:884] [Singular] [Pet] Casting Attack
+[3:47:32 PM:947] [Singular] [Pet] Casting Freeze
+[3:47:33 PM:489] [Singular] [Pet] Casting Attack
+[3:47:33 PM:580] [Singular] [Pet] Casting Freeze
+[3:47:34 PM:085] [Singular] [Pet] Casting Attack
+[3:47:34 PM:197] [Singular] [Pet] Casting Freeze
+[3:47:34 PM:805] [Singular] [Pet] Casting Attack
+[3:47:34 PM:887] [Singular] [Pet] Casting Freeze
+[3:47:35 PM:440] [Singular] [Pet] Casting Attack
+[3:47:35 PM:532] [Singular] [Pet] Casting Freeze
+[3:47:36 PM:085] [Singular] [Pet] Casting Attack
+[3:47:36 PM:206] [Singular] [Pet] Casting Freeze
+[3:47:36 PM:732] Changed POI to:Type: Kill, Name: Angelita
+[3:47:37 PM:034] [Singular-DEBUG] Switched targets!
+[3:47:37 PM:034] [Singular-DEBUG] Melee Distance: 3.5
+[3:47:37 PM:034] [Singular-DEBUG] Health: 130664
+[3:47:37 PM:034] [Singular-DEBUG] Level: 85
+[3:47:37 PM:234] [Singular] [Pet] Casting Attack
+[3:47:37 PM:337] [Singular] [Pet] Casting Freeze
+[3:47:37 PM:912] [Singular] [Pet] Casting Attack
+[3:47:38 PM:022] [Singular] [Pet] Casting Freeze
+[3:47:38 PM:590] [Singular] [Pet] Casting Attack
+[3:47:38 PM:652] [Singular] [Pet] Casting Freeze
+[3:47:39 PM:310] [Singular] [Pet] Casting Attack
+[3:47:39 PM:355] [Singular] [Pet] Casting Freeze
+[3:47:39 PM:914] [Singular] [Pet] Casting Attack
+[3:47:40 PM:008] [Singular] [Pet] Casting Freeze
+[3:47:40 PM:558] [Singular] [Pet] Casting Attack
+[3:47:40 PM:630] [Singular] [Pet] Casting Freeze
+[3:47:41 PM:118] [Singular] [Pet] Casting Attack
+[3:47:41 PM:207] [Singular] [Pet] Casting Freeze
+[3:47:41 PM:816] [Singular] [Pet] Casting Attack
+[3:47:41 PM:961] [Singular] [Pet] Casting Freeze
+[3:47:42 PM:422] [Singular] [Pet] Casting Attack
+[3:47:42 PM:497] [Singular] [Pet] Casting Freeze
+[3:47:43 PM:024] [Singular] [Pet] Casting Attack
+[3:47:43 PM:082] [Singular] [Pet] Casting Freeze
+[3:47:43 PM:710] [Singular] [Pet] Casting Attack
+[3:47:43 PM:765] [Singular] [Pet] Casting Freeze
+[3:47:44 PM:358] [Singular] [Pet] Casting Attack
+[3:47:44 PM:463] [Singular] [Pet] Casting Freeze
+[3:47:45 PM:060] [Singular] [Pet] Casting Attack
+[3:47:45 PM:128] [Singular] [Pet] Casting Freeze
+[3:47:45 PM:872] [Singular] [Pet] Casting Attack
+[3:47:45 PM:962] [Singular] [Pet] Casting Freeze
+[3:47:46 PM:568] [Singular] [Pet] Casting Attack
+[3:47:46 PM:667] [Singular] [Pet] Casting Freeze
+[3:47:47 PM:173] [Singular] [Pet] Casting Attack
+[3:47:47 PM:247] [Singular] [Pet] Casting Freeze
+[3:47:47 PM:780] [Singular] [Pet] Casting Attack
+[3:47:47 PM:857] [Singular] [Pet] Casting Freeze
+[3:47:48 PM:343] [Singular] [Pet] Casting Attack
+[3:47:48 PM:413] [Singular] [Pet] Casting Freeze
+[3:47:48 PM:995] [Singular] [Pet] Casting Attack
+[3:47:49 PM:076] [Singular] [Pet] Casting Freeze
+[3:47:49 PM:614] [Singular] [Pet] Casting Attack
+[3:47:49 PM:680] [Singular] [Pet] Casting Freeze
+[3:47:50 PM:176] [Singular] [Pet] Casting Attack
+[3:47:50 PM:266] [Singular] [Pet] Casting Freeze
+[3:47:50 PM:781] [Singular] [Pet] Casting Attack
+[3:47:50 PM:858] [Singular] [Pet] Casting Freeze
+[3:47:51 PM:526] [Singular] [Pet] Casting Attack
+[3:47:51 PM:602] [Singular] [Pet] Casting Freeze
+[3:47:52 PM:125] [Singular] [Pet] Casting Attack
+[3:47:52 PM:203] [Singular] [Pet] Casting Freeze
+[3:47:52 PM:740] [Singular] [Pet] Casting Attack
+[3:47:52 PM:757] [Singular] [Pet] Casting Freeze
+[3:47:53 PM:240] [Singular] [Pet] Casting Attack
+[3:47:53 PM:325] [Singular] [Pet] Casting Freeze
+[3:47:53 PM:902] [Singular] [Pet] Casting Attack
+[3:47:54 PM:032] [Singular] [Pet] Casting Freeze
+[3:47:54 PM:628] [Singular] [Pet] Casting Attack
+[3:47:54 PM:725] [Singular] [Pet] Casting Freeze
+[3:47:55 PM:241] [Singular] [Pet] Casting Attack
+[3:47:55 PM:338] [Singular] [Pet] Casting Freeze
+[3:47:55 PM:891] [Singular] [Pet] Casting Attack
+[3:47:55 PM:994] [Singular] [Pet] Casting Freeze
+[3:47:56 PM:546] [Singular] [Pet] Casting Attack
+[3:47:56 PM:620] [Singular] [Pet] Casting Freeze
+[3:47:57 PM:090] [Singular] [Pet] Casting Attack
+[3:47:57 PM:216] [Singular] [Pet] Casting Freeze
+[3:47:57 PM:648] [Singular] [Pet] Casting Attack
+[3:47:57 PM:750] [Singular] [Pet] Casting Freeze
+[3:47:58 PM:307] [Singular] [Pet] Casting Attack
+[3:47:58 PM:391] [Singular] [Pet] Casting Freeze
+[3:47:58 PM:919] [Singular] [Pet] Casting Attack
+[3:47:58 PM:953] [Singular] [Pet] Casting Freeze
+[3:47:59 PM:490] [Singular] [Pet] Casting Attack
+[3:47:59 PM:510] [Singular] [Pet] Casting Freeze
+[3:48:00 PM:036] [Singular] [Pet] Casting Attack
+[3:48:00 PM:126] [Singular] [Pet] Casting Freeze
+[3:48:00 PM:765] [Singular] [Pet] Casting Attack
+[3:48:00 PM:840] [Singular] [Pet] Casting Freeze
+[3:48:01 PM:347] [Singular] [Pet] Casting Attack
+[3:48:01 PM:366] [Singular] [Pet] Casting Freeze
+[3:48:01 PM:889] [Singular] [Pet] Casting Attack
+[3:48:01 PM:972] [Singular] [Pet] Casting Freeze
+[3:48:02 PM:538] [Singular] Casting Mage Ward on Myself
+[3:48:02 PM:541] Spell_C::CastSpell(543, 0, 0x353A14, 0) [332]
+[3:48:02 PM:896] [Singular] [Pet] Casting Attack
+[3:48:03 PM:006] [Singular] [Pet] Casting Freeze
+[3:48:03 PM:764] [Singular] Casting Deep Freeze on Paladin
+[3:48:03 PM:767] Spell_C::CastSpell(44572, 0, 0x30440A, 0) [333]
+[3:48:04 PM:278] Spell_C::CastSpell(44572, 0, 0x30440A, 0) [334]
+[3:48:05 PM:437] [Singular] Casting Flame Orb on Myself
+[3:48:05 PM:441] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [335]
+[3:48:06 PM:307] Unloading tiles!
+[3:48:06 PM:311] Loading Gilneas_BG_2_30_29
+[3:48:06 PM:460] Loading Gilneas_BG_2_29_29
+[3:48:06 PM:608] Changed POI to:Type: Kill, Name: Angellux
+[3:48:07 PM:015] [Singular-DEBUG] Switched targets!
+[3:48:07 PM:015] [Singular-DEBUG] Melee Distance: 3.5
+[3:48:07 PM:015] [Singular-DEBUG] Health: 150867
+[3:48:07 PM:015] [Singular-DEBUG] Level: 85
+[3:48:07 PM:208] [BGBuddy]: Battleground ended. We lost :(
+[3:48:10 PM:278] [BGBuddy]: Leaving battleground.
+[3:48:20 PM:601] Changed tilemap to Kalimdor, Tiled: True
+[3:48:20 PM:618] [Singular] ERROR: Could not add combat log event filter! - Performance may be horrible, and things may not work properly!
+[3:48:20 PM:618] [Singular-DEBUG] Attached combat log
+[3:48:20 PM:618] [Singular] Context changed. New context: Normal. Rebuilding behaviors.
+[3:48:20 PM:618] [Singular-DEBUG] Creating Combat behavior.
+[3:48:20 PM:620] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[3:48:20 PM:620] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[3:48:20 PM:621] [Singular-DEBUG] Creating Pull behavior.
+[3:48:20 PM:624] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[3:48:20 PM:624] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[3:48:20 PM:625] [Singular-DEBUG] Creating Rest behavior.
+[3:48:20 PM:630] [Singular] Using default rest behavior.
+[3:48:20 PM:630] [Singular-DEBUG] Creating CombatBuffs behavior.
+[3:48:20 PM:633] [Singular-DEBUG] Creating Heal behavior.
+[3:48:20 PM:636] [Singular-DEBUG] Creating PullBuffs behavior.
+[3:48:20 PM:640] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[3:48:20 PM:642] [Singular-DEBUG] CreateMageBuffs is a match!
+[3:48:20 PM:642] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[3:48:20 PM:686] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:48:20 PM:686] Cleared POI - Reason Exception in Root.Tick()
+[3:48:20 PM:686] Cleared POI
+[3:48:22 PM:619] Updating repair cost for current equipped items. New value: [0g98s50c]
+[3:48:22 PM:667] [Singular] Casting Ice Barrier on Myself
+[3:48:22 PM:672] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [336]
+[3:48:22 PM:952] [BGBuddy]: Queueing up for RandomBattleground
+[3:48:23 PM:867] [Singular] Casting Molten Armor on Myself
+[3:48:23 PM:870] Spell_C::CastSpell(30482, 0, 0x353A14, 0) [337]
+[3:48:24 PM:057] Spell_C::CastSpell(30482, 0, 0x353A14, 0) [338]
+[3:48:24 PM:488] Spell_C::CastSpell(30482, 0, 0x353A14, 0) [339]
+[3:49:23 PM:116] [Singular] Casting Ice Barrier on Myself
+[3:49:23 PM:120] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [340]
+[3:50:23 PM:518] Spell_C::CastSpell(11426, 0, 0x353A14, 0) [341]
+[3:50:58 PM:469] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:51:03 PM:066] [BGBuddy]: Accepting battleground join in 7 seconds.
+[3:51:20 PM:705] Downloaded tilemap NetherstormBG
+[3:51:20 PM:706] Changed tilemap to NetherstormBG, Tiled: True
+[3:51:20 PM:707] [Singular-DEBUG] Detached combat log
+[3:51:20 PM:743] [Singular] Context changed. New context: Battlegrounds. Rebuilding behaviors.
+[3:51:20 PM:743] [Singular-DEBUG] Creating Combat behavior.
+[3:51:20 PM:747] [Singular-DEBUG] CreateFrostMagePvPPullAndCombat is a match!
+[3:51:20 PM:747] [Singular]  Using CreateFrostMagePvPPullAndCombat for Frost Mage - Combat (Priority: 0)
+[3:51:20 PM:748] [Singular-DEBUG] Creating Pull behavior.
+[3:51:20 PM:750] [Singular-DEBUG] CreateFrostMagePvPPullAndCombat is a match!
+[3:51:20 PM:751] [Singular]  Using CreateFrostMagePvPPullAndCombat for Frost Mage - Pull (Priority: 0)
+[3:51:20 PM:752] [Singular-DEBUG] Creating Rest behavior.
+[3:51:20 PM:755] [Singular] Using default rest behavior.
+[3:51:20 PM:755] [Singular-DEBUG] Creating CombatBuffs behavior.
+[3:51:20 PM:758] [Singular-DEBUG] Creating Heal behavior.
+[3:51:20 PM:762] [Singular-DEBUG] Creating PullBuffs behavior.
+[3:51:20 PM:767] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[3:51:20 PM:769] [Singular-DEBUG] CreateMageBuffs is a match!
+[3:51:20 PM:769] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[3:51:20 PM:773] [BGBuddy]: Starting Eye of the Storm
+[3:51:20 PM:800] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:51:20 PM:800] Cleared POI - Reason Exception in Root.Tick()
+[3:51:20 PM:800] Cleared POI
+[3:51:20 PM:990] [Singular] Casting Frost Armor on Myself
+[3:51:20 PM:993] Spell_C::CastSpell(7302, 0, 0x353A14, 0) [342]
+[3:51:21 PM:537] Mounting: Raptor de turquesa
+[3:51:21 PM:763] Spell_C::CastSpell(10796, 0, 0x0, 0) [343]
+[3:52:07 PM:423] Loading NetherstormBG_29_28
+[3:52:07 PM:527] Changed POI to:Type: Hotspot, Loc: <2057.162, 1394.835, 1194.98>
+[3:52:07 PM:527] [BGBuddy]: Moving to BloodElfTower [Reason: Start of game]
+[3:52:07 PM:528] Path randomized
+[3:52:07 PM:662] Loading NetherstormBG_28_28
+[3:52:07 PM:904] Successfully generated path from {1807.736, 1539.416, 1267.624} to {2057.162, 1394.835, 1194.98} in 243 milliseconds
+[3:52:07 PM:904] Path randomized
+[3:52:18 PM:620] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[3:52:41 PM:622] Loading NetherstormBG_28_27
+[3:52:41 PM:701] Loading NetherstormBG_29_27
+[3:52:41 PM:825] Changed POI to:Type: Hotspot, Loc: <2125.081, 1739.085, 1166.789>
+[3:52:41 PM:825] [BGBuddy]: Moving to biggest fight
+[3:52:41 PM:826] Path randomized
+[3:53:07 PM:155] Unloading tiles!
+[3:53:07 PM:159] Loading NetherstormBG_28_28
+[3:53:07 PM:235] Loading NetherstormBG_28_27
+[3:53:08 PM:532] Changed POI to:Type: Hotspot, Loc: <2172.322, 1752.286, 1159.09>
+[3:53:08 PM:532] Path randomized
+[3:53:08 PM:722] Changed POI to:Type: Kill, Name: Witzilopotli
+[3:53:09 PM:036] [Singular-DEBUG] Switched targets!
+[3:53:09 PM:036] [Singular-DEBUG] Melee Distance: 3.5
+[3:53:09 PM:036] [Singular-DEBUG] Health: 143685
+[3:53:09 PM:036] [Singular-DEBUG] Level: 85
+[3:53:09 PM:165] Cleared POI - Reason Target being cleared.
+[3:53:09 PM:165] Cleared POI
+[3:53:09 PM:509] Changed POI to:Type: Kill, Name: Olaaf
+[3:53:09 PM:833] [Singular-DEBUG] Switched targets!
+[3:53:09 PM:833] [Singular-DEBUG] Melee Distance: 3.5
+[3:53:09 PM:833] [Singular-DEBUG] Health: 155705
+[3:53:09 PM:833] [Singular-DEBUG] Level: 85
+[3:53:11 PM:565] Cleared POI - Reason Target being cleared.
+[3:53:11 PM:565] Cleared POI
+[3:53:12 PM:027] Loading NetherstormBG_29_28
+[3:53:12 PM:169] Changed POI to:Type: Hotspot, Loc: <2055.332, 1396.054, 1194.85>
+[3:53:12 PM:169] [BGBuddy]: Moving to BloodElfTower [Reason: Battle]
+[3:53:12 PM:170] Path randomized
+[3:53:23 PM:746] Loading NetherstormBG_29_27
+[3:53:36 PM:781] Changed POI to:Type: Kill, Name: Sántana
+[3:53:36 PM:891] [Singular-DEBUG] Switched targets!
+[3:53:36 PM:891] [Singular-DEBUG] Melee Distance: 3.5
+[3:53:36 PM:891] [Singular-DEBUG] Health: 172589
+[3:53:36 PM:891] [Singular-DEBUG] Level: 85
+[3:53:37 PM:026] Path randomized
+[3:53:37 PM:812] [Singular] [Pet] Casting Attack
+[3:53:37 PM:880] [Singular] [Pet] Casting Freeze
+[3:53:38 PM:345] [Singular] [Pet] Casting Attack
+[3:53:38 PM:413] [Singular] [Pet] Casting Freeze
+[3:53:38 PM:861] [Singular] [Pet] Casting Attack
+[3:53:38 PM:913] [Singular] [Pet] Casting Freeze
+[3:53:39 PM:415] [Singular] [Pet] Casting Attack
+[3:53:39 PM:468] [Singular] [Pet] Casting Freeze
+[3:53:40 PM:066] [Singular] [Pet] Casting Attack
+[3:53:40 PM:147] [Singular] [Pet] Casting Freeze
+[3:53:40 PM:600] [Singular] [Pet] Casting Attack
+[3:53:40 PM:654] [Singular] [Pet] Casting Freeze
+[3:53:41 PM:758] [Singular] Casting Mirror Image on Myself
+[3:53:41 PM:762] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [344]
+[3:53:42 PM:086] [Singular] Casting Mana Shield on Myself
+[3:53:42 PM:090] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [345]
+[3:53:42 PM:378] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [346]
+[3:53:42 PM:609] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [347]
+[3:53:42 PM:829] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [348]
+[3:53:43 PM:165] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [349]
+[3:53:43 PM:429] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [350]
+[3:53:43 PM:690] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [351]
+[3:53:44 PM:302] [Singular] Casting Icy Veins on Myself
+[3:53:44 PM:306] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [352]
+[3:53:44 PM:838] [Singular] Casting Deep Freeze on Hunter
+[3:53:44 PM:842] Spell_C::CastSpell(44572, 0, 0x3978FF, 0) [353]
+[3:53:45 PM:241] [Singular] Casting Mirror Image on Myself
+[3:53:45 PM:244] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [354]
+[3:53:46 PM:136] [Singular] Casting Deep Freeze on Hunter
+[3:53:46 PM:140] Spell_C::CastSpell(44572, 0, 0x3978FF, 0) [355]
+[3:53:46 PM:670] [Singular] Casting Mage Ward on Myself
+[3:53:46 PM:673] Spell_C::CastSpell(543, 0, 0x353A14, 0) [356]
+[3:53:47 PM:072] Spell_C::CastSpell(543, 0, 0x353A14, 0) [357]
+[3:53:47 PM:931] [Singular] Casting Deep Freeze on Hunter
+[3:53:47 PM:935] Spell_C::CastSpell(44572, 0, 0x3978FF, 0) [358]
+[3:53:48 PM:464] Spell_C::CastSpell(44572, 0, 0x3978FF, 0) [359]
+[3:53:49 PM:446] [Singular] Casting Flame Orb on Myself
+[3:53:49 PM:450] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [360]
+[3:53:50 PM:627] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [361]
+[3:53:51 PM:661] [Singular] Casting Ice Lance on Hunter
+[3:53:51 PM:665] Spell_C::CastSpell(30455, 0, 0x3978FF, 0) [362]
+[3:53:52 PM:498] Cleared POI - Reason Player Died
+[3:53:52 PM:498] Cleared POI
+[3:53:53 PM:615] Cleared POI - Reason Died
+[3:53:53 PM:615] Cleared POI
+[3:53:54 PM:963] Cleared POI - Reason Died
+[3:53:54 PM:963] Cleared POI
+[3:54:09 PM:784] [Singular] Casting Arcane Brilliance on Myself
+[3:54:09 PM:788] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [363]
+[3:54:10 PM:052] Changed POI to:Type: Hotspot, Loc: <2322.911, 1623.988, 1168.046>
+[3:54:10 PM:052] [BGBuddy]: Moving to biggest fight
+[3:54:10 PM:179] Mounting: Raptor de turquesa
+[3:54:10 PM:417] Spell_C::CastSpell(10796, 0, 0x0, 0) [364]
+[3:54:40 PM:348] Changed POI to:Type: Hotspot, Loc: <2043.786, 1730.842, 1189.897>
+[3:54:40 PM:348] [BGBuddy]: Moving to FelReaverRuins [Reason: Battle]
+[3:55:01 PM:390] Changed POI to:Type: Kill, Name: Liräth
+[3:55:01 PM:782] [Singular-DEBUG] Switched targets!
+[3:55:01 PM:782] [Singular-DEBUG] Melee Distance: 3.5
+[3:55:01 PM:782] [Singular-DEBUG] Health: 166583
+[3:55:01 PM:782] [Singular-DEBUG] Level: 85
+[3:55:02 PM:218] Changed POI to:Type: Kill, Name: Damato
+[3:55:02 PM:670] [Singular-DEBUG] Switched targets!
+[3:55:02 PM:670] [Singular-DEBUG] Melee Distance: 3.5
+[3:55:02 PM:670] [Singular-DEBUG] Health: 151942
+[3:55:02 PM:670] [Singular-DEBUG] Level: 85
+[3:55:04 PM:032] [Singular] [Pet] Casting Attack
+[3:55:04 PM:095] [Singular] [Pet] Casting Freeze
+[3:55:04 PM:569] [Singular] [Pet] Casting Attack
+[3:55:04 PM:636] [Singular] [Pet] Casting Freeze
+[3:55:05 PM:174] [Singular] [Pet] Casting Attack
+[3:55:05 PM:241] [Singular] [Pet] Casting Freeze
+[3:55:05 PM:686] [Singular] [Pet] Casting Attack
+[3:55:05 PM:769] [Singular] [Pet] Casting Freeze
+[3:55:06 PM:336] [Singular] [Pet] Casting Attack
+[3:55:06 PM:407] [Singular] [Pet] Casting Freeze
+[3:55:06 PM:830] [Singular] [Pet] Casting Attack
+[3:55:06 PM:895] [Singular] [Pet] Casting Freeze
+[3:55:07 PM:398] [Singular] [Pet] Casting Attack
+[3:55:07 PM:432] [Singular] [Pet] Casting Freeze
+[3:55:07 PM:896] [Singular] [Pet] Casting Attack
+[3:55:07 PM:945] [Singular] [Pet] Casting Freeze
+[3:55:08 PM:608] [Singular] [Pet] Casting Attack
+[3:55:08 PM:673] [Singular] [Pet] Casting Freeze
+[3:55:09 PM:169] [Singular] [Pet] Casting Attack
+[3:55:09 PM:237] [Singular] [Pet] Casting Freeze
+[3:55:09 PM:750] [Singular] [Pet] Casting Attack
+[3:55:09 PM:810] [Singular] [Pet] Casting Freeze
+[3:55:10 PM:276] [Singular] [Pet] Casting Attack
+[3:55:10 PM:352] [Singular] [Pet] Casting Freeze
+[3:55:10 PM:904] [Singular] [Pet] Casting Attack
+[3:55:10 PM:935] [Singular] [Pet] Casting Freeze
+[3:55:11 PM:451] [Singular] [Pet] Casting Attack
+[3:55:11 PM:484] [Singular] [Pet] Casting Freeze
+[3:55:11 PM:984] [Singular] [Pet] Casting Attack
+[3:55:12 PM:051] [Singular] [Pet] Casting Freeze
+[3:55:12 PM:547] [Singular] [Pet] Casting Attack
+[3:55:12 PM:608] [Singular] [Pet] Casting Freeze
+[3:55:13 PM:191] [Singular] [Pet] Casting Attack
+[3:55:13 PM:243] [Singular] [Pet] Casting Freeze
+[3:55:13 PM:686] [Singular] [Pet] Casting Attack
+[3:55:13 PM:764] [Singular] [Pet] Casting Freeze
+[3:55:14 PM:267] [Singular] [Pet] Casting Attack
+[3:55:14 PM:317] [Singular] [Pet] Casting Freeze
+[3:55:14 PM:781] [Singular] [Pet] Casting Attack
+[3:55:14 PM:849] [Singular] [Pet] Casting Freeze
+[3:55:15 PM:451] [Singular] [Pet] Casting Attack
+[3:55:15 PM:524] [Singular] [Pet] Casting Freeze
+[3:55:16 PM:052] [Singular] [Pet] Casting Attack
+[3:55:16 PM:095] [Singular] [Pet] Casting Freeze
+[3:55:16 PM:615] [Singular] [Pet] Casting Attack
+[3:55:16 PM:683] [Singular] [Pet] Casting Freeze
+[3:55:17 PM:189] [Singular] [Pet] Casting Attack
+[3:55:17 PM:243] [Singular] [Pet] Casting Freeze
+[3:55:17 PM:804] [Singular] [Pet] Casting Attack
+[3:55:17 PM:860] [Singular] [Pet] Casting Freeze
+[3:55:18 PM:401] [Singular] [Pet] Casting Attack
+[3:55:18 PM:459] [Singular] [Pet] Casting Freeze
+[3:55:18 PM:999] [Singular] [Pet] Casting Attack
+[3:55:19 PM:073] [Singular] [Pet] Casting Freeze
+[3:55:19 PM:550] [Singular] [Pet] Casting Attack
+[3:55:19 PM:607] [Singular] [Pet] Casting Freeze
+[3:55:20 PM:132] [Singular] [Pet] Casting Attack
+[3:55:20 PM:183] [Singular] [Pet] Casting Freeze
+[3:55:20 PM:631] [Singular] [Pet] Casting Attack
+[3:55:20 PM:688] [Singular] [Pet] Casting Freeze
+[3:55:21 PM:166] [Singular] [Pet] Casting Attack
+[3:55:21 PM:192] [Singular] [Pet] Casting Freeze
+[3:55:21 PM:716] [Singular] [Pet] Casting Attack
+[3:55:21 PM:781] [Singular] [Pet] Casting Freeze
+[3:55:22 PM:312] [Singular] [Pet] Casting Attack
+[3:55:22 PM:366] [Singular] [Pet] Casting Freeze
+[3:55:22 PM:925] [Singular] [Pet] Casting Attack
+[3:55:22 PM:979] [Singular] [Pet] Casting Freeze
+[3:55:23 PM:493] [Singular] [Pet] Casting Attack
+[3:55:23 PM:634] Stop and dismount... Reason: Casting spell
+[3:55:24 PM:295] [Singular] Casting Mana Shield on Myself
+[3:55:24 PM:298] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [365]
+[3:55:24 PM:597] [Singular] [Pet] Casting Attack
+[3:55:24 PM:699] [Singular] Casting Mana Shield on Myself
+[3:55:24 PM:702] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [366]
+[3:55:24 PM:965] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [367]
+[3:55:25 PM:248] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [368]
+[3:55:25 PM:454] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [369]
+[3:55:25 PM:716] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [370]
+[3:55:25 PM:982] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [371]
+[3:55:26 PM:213] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [372]
+[3:55:26 PM:449] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [373]
+[3:55:26 PM:752] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [374]
+[3:55:26 PM:998] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [375]
+[3:55:27 PM:254] [Singular] [Pet] Casting Freeze
+[3:55:28 PM:460] [Singular] Casting Mage Ward on Myself
+[3:55:28 PM:463] Spell_C::CastSpell(543, 0, 0x353A14, 0) [376]
+[3:55:29 PM:795] [Singular] Casting Deep Freeze on Mage
+[3:55:29 PM:799] Spell_C::CastSpell(44572, 0, 0x1CBE5A, 0) [377]
+[3:55:30 PM:216] Spell_C::CastSpell(44572, 0, 0x1CBE5A, 0) [378]
+[3:55:30 PM:530] [Singular] [Pet] Casting Freeze
+[3:55:30 PM:824] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.Helpers.Pet.<CreateCastPetActionOnLocation>b__17(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 94
+   at Singular.Helpers.Pet.<>c__DisplayClass1e.<CreateCastPetActionOnLocation>b__1d(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 123
+   at TreeSharp.Action.RunAction(Object context)
+   at TreeSharp.Action.Class90.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Sequence.Class193.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:55:30 PM:824] Cleared POI - Reason Exception in Root.Tick()
+[3:55:30 PM:824] Cleared POI
+[3:55:31 PM:010] Cleared POI - Reason Player Died
+[3:55:31 PM:010] Cleared POI
+[3:55:32 PM:102] Cleared POI - Reason Died
+[3:55:32 PM:102] Cleared POI
+[3:55:33 PM:308] Cleared POI - Reason Died
+[3:55:33 PM:308] Cleared POI
+[3:55:41 PM:049] [Singular] Casting Arcane Brilliance on Myself
+[3:55:41 PM:052] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [379]
+[3:55:41 PM:395] Changed POI to:Type: Hotspot, Loc: <2048.266, 1397.732, 1194.437>
+[3:55:41 PM:395] [BGBuddy]: Moving to BloodElfTower [Reason: Nothing else to do. Defending]
+[3:55:41 PM:529] Mounting: Raptor de turquesa
+[3:55:41 PM:759] Spell_C::CastSpell(10796, 0, 0x0, 0) [380]
+[3:55:48 PM:238] Changed POI to:Type: Hotspot, Loc: <2044.416, 1706.665, 1185.847>
+[3:55:48 PM:238] [BGBuddy]: Moving to biggest fight
+[3:56:02 PM:445] Changed POI to:Type: Kill, Name: Bandit
+[3:56:02 PM:847] [Singular-DEBUG] Switched targets!
+[3:56:02 PM:847] [Singular-DEBUG] Melee Distance: 3.5
+[3:56:02 PM:847] [Singular-DEBUG] Health: 149189
+[3:56:02 PM:847] [Singular-DEBUG] Level: 85
+[3:56:04 PM:684] Changed POI to:Type: Kill, Name: Linkarl
+[3:56:04 PM:994] [Singular-DEBUG] Switched targets!
+[3:56:04 PM:994] [Singular-DEBUG] Melee Distance: 3.5
+[3:56:04 PM:994] [Singular-DEBUG] Health: 147702
+[3:56:04 PM:994] [Singular-DEBUG] Level: 85
+[3:56:05 PM:260] [Singular] [Pet] Casting Attack
+[3:56:05 PM:312] [Singular] [Pet] Casting Freeze
+[3:56:05 PM:781] [Singular] [Pet] Casting Attack
+[3:56:05 PM:811] [Singular] [Pet] Casting Freeze
+[3:56:06 PM:335] [Singular] [Pet] Casting Attack
+[3:56:06 PM:361] [Singular] [Pet] Casting Freeze
+[3:56:06 PM:876] [Singular] [Pet] Casting Attack
+[3:56:06 PM:909] [Singular] [Pet] Casting Freeze
+[3:56:07 PM:428] [Singular] [Pet] Casting Attack
+[3:56:07 PM:473] [Singular] [Pet] Casting Freeze
+[3:56:07 PM:878] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[3:56:07 PM:878] Cleared POI - Reason Target being cleared.
+[3:56:07 PM:878] Cleared POI
+[3:56:08 PM:368] Changed POI to:Type: Kill, Name: Angelita
+[3:56:08 PM:680] [Singular-DEBUG] Switched targets!
+[3:56:08 PM:680] [Singular-DEBUG] Melee Distance: 3.5
+[3:56:08 PM:680] [Singular-DEBUG] Health: 134654
+[3:56:08 PM:681] [Singular-DEBUG] Level: 85
+[3:56:10 PM:541] [Singular] [Pet] Casting Attack
+[3:56:10 PM:637] [Singular] [Pet] Casting Freeze
+[3:56:11 PM:144] [Singular] [Pet] Casting Attack
+[3:56:11 PM:230] [Singular] [Pet] Casting Freeze
+[3:56:11 PM:760] [Singular] [Pet] Casting Attack
+[3:56:11 PM:832] [Singular] [Pet] Casting Freeze
+[3:56:12 PM:296] [Singular] [Pet] Casting Attack
+[3:56:12 PM:368] [Singular] [Pet] Casting Freeze
+[3:56:12 PM:809] [Singular] [Pet] Casting Attack
+[3:56:12 PM:842] [Singular] [Pet] Casting Freeze
+[3:56:13 PM:360] [Singular] [Pet] Casting Attack
+[3:56:13 PM:429] [Singular] [Pet] Casting Freeze
+[3:56:13 PM:893] [Singular] [Pet] Casting Attack
+[3:56:13 PM:959] [Singular] [Pet] Casting Freeze
+[3:56:14 PM:443] [Singular] [Pet] Casting Attack
+[3:56:14 PM:509] [Singular] [Pet] Casting Freeze
+[3:56:14 PM:971] [Singular] [Pet] Casting Attack
+[3:56:15 PM:023] [Singular] [Pet] Casting Freeze
+[3:56:15 PM:563] [Singular] [Pet] Casting Attack
+[3:56:15 PM:610] [Singular] [Pet] Casting Freeze
+[3:56:16 PM:109] [Singular] [Pet] Casting Attack
+[3:56:16 PM:159] [Singular] [Pet] Casting Freeze
+[3:56:16 PM:612] [Singular] [Pet] Casting Attack
+[3:56:16 PM:663] [Singular] [Pet] Casting Freeze
+[3:56:17 PM:111] [Singular] [Pet] Casting Attack
+[3:56:17 PM:182] [Singular] [Pet] Casting Freeze
+[3:56:17 PM:696] [Singular] [Pet] Casting Attack
+[3:56:17 PM:773] [Singular] [Pet] Casting Freeze
+[3:56:18 PM:269] [Singular] [Pet] Casting Attack
+[3:56:18 PM:323] [Singular] [Pet] Casting Freeze
+[3:56:19 PM:127] Changed POI to:Type: Kill, Name: Bandit
+[3:56:19 PM:425] [Singular-DEBUG] Switched targets!
+[3:56:19 PM:425] [Singular-DEBUG] Melee Distance: 3.5
+[3:56:19 PM:425] [Singular-DEBUG] Health: 149189
+[3:56:19 PM:425] [Singular-DEBUG] Level: 85
+[3:56:19 PM:650] [Singular] [Pet] Casting Attack
+[3:56:19 PM:943] [Singular] Casting Flame Orb on Myself
+[3:56:19 PM:946] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [381]
+[3:56:20 PM:143] [Singular] [Pet] Casting Attack
+[3:56:23 PM:261] [Singular] Casting Frost Armor on Myself
+[3:56:23 PM:266] Spell_C::CastSpell(7302, 0, 0x353A14, 0) [382]
+[3:56:24 PM:375] [Singular] Casting Mana Shield on Myself
+[3:56:24 PM:379] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [383]
+[3:56:24 PM:576] [Singular] Casting Mage Ward on Myself
+[3:56:24 PM:579] Spell_C::CastSpell(543, 0, 0x353A14, 0) [384]
+[3:56:24 PM:925] Mounting: Raptor de turquesa
+[3:56:25 PM:148] Spell_C::CastSpell(10796, 0, 0x0, 0) [385]
+[3:56:27 PM:181] Cleared POI - Reason Target being cleared.
+[3:56:27 PM:181] Cleared POI
+[3:56:27 PM:210] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[3:56:27 PM:210] Cleared POI
+[3:56:27 PM:321] Changed POI to:Type: Hotspot, Loc: <2052.731, 1399.174, 1194.728>
+[3:56:27 PM:321] [BGBuddy]: Moving to BloodElfTower [Reason: Battle]
+[3:56:31 PM:728] Changed POI to:Type: Kill, Name: Bandit
+[3:56:32 PM:014] [Singular-DEBUG] Switched targets!
+[3:56:32 PM:014] [Singular-DEBUG] Melee Distance: 3.5
+[3:56:32 PM:014] [Singular-DEBUG] Health: 149189
+[3:56:32 PM:014] [Singular-DEBUG] Level: 85
+[3:56:33 PM:527] [Singular] [Pet] Casting Attack
+[3:56:33 PM:783] Stop and dismount... Reason: Casting spell
+[3:56:34 PM:389] [Singular] Casting Frostbolt on Rogue
+[3:56:34 PM:392] Spell_C::CastSpell(116, 0, 0x1E4615, 0) [386]
+[3:56:34 PM:622] [Singular] [Pet] Casting Attack
+[3:56:35 PM:045] [Singular] Casting Arcane Brilliance on Myself
+[3:56:35 PM:048] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [387]
+[3:56:36 PM:114] [Singular] Casting Frostbolt on Rogue
+[3:56:36 PM:118] Spell_C::CastSpell(116, 0, 0x1E4615, 0) [388]
+[3:56:36 PM:639] Spell_C::CastSpell(116, 0, 0x1E4615, 0) [389]
+[3:56:38 PM:064] Spell_C::CastSpell(116, 0, 0x1E4615, 0) [390]
+[3:56:40 PM:060] Spell_C::CastSpell(116, 0, 0x1E4615, 0) [391]
+[3:56:40 PM:186] Cleared POI - Reason Target being cleared.
+[3:56:40 PM:186] Cleared POI
+[3:56:40 PM:315] Changed POI to:Type: Hotspot, Loc: <2041.434, 1390.996, 1193.794>
+[3:56:40 PM:315] [BGBuddy]: Moving to BloodElfTower [Reason: Battle]
+[3:56:44 PM:362] [Singular] Casting Mage Ward on Myself
+[3:56:44 PM:365] Spell_C::CastSpell(543, 0, 0x353A14, 0) [392]
+[3:56:45 PM:091] Mounting: Raptor de turquesa
+[3:56:45 PM:339] Spell_C::CastSpell(10796, 0, 0x0, 0) [393]
+[3:56:48 PM:866] Changed POI to:Type: Kill, Name: Sántana
+[3:56:49 PM:147] [Singular-DEBUG] Switched targets!
+[3:56:49 PM:147] [Singular-DEBUG] Melee Distance: 3.5
+[3:56:49 PM:147] [Singular-DEBUG] Health: 182459
+[3:56:49 PM:147] [Singular-DEBUG] Level: 85
+[3:56:50 PM:828] [Singular] [Pet] Casting Attack
+[3:56:50 PM:876] [Singular] [Pet] Casting Freeze
+[3:56:51 PM:361] [Singular] [Pet] Casting Attack
+[3:56:51 PM:429] [Singular] [Pet] Casting Freeze
+[3:56:52 PM:001] [Singular] [Pet] Casting Attack
+[3:56:52 PM:063] [Singular] [Pet] Casting Freeze
+[3:56:52 PM:510] [Singular] [Pet] Casting Attack
+[3:56:52 PM:590] [Singular] [Pet] Casting Freeze
+[3:56:53 PM:046] [Singular] [Pet] Casting Attack
+[3:56:53 PM:132] [Singular] [Pet] Casting Freeze
+[3:56:53 PM:642] [Singular] [Pet] Casting Attack
+[3:56:53 PM:692] [Singular] [Pet] Casting Freeze
+[3:56:54 PM:228] [Singular] [Pet] Casting Attack
+[3:56:54 PM:253] [Singular] [Pet] Casting Freeze
+[3:56:54 PM:674] [Singular] [Pet] Casting Attack
+[3:56:54 PM:830] Stop and dismount... Reason: Casting spell
+[3:56:55 PM:473] [Singular] Casting Mana Shield on Myself
+[3:56:55 PM:476] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [394]
+[3:56:55 PM:663] [Singular] [Pet] Casting Attack
+[3:56:55 PM:781] [Singular] [Pet] Casting Freeze
+[3:56:56 PM:384] [Singular] [Pet] Casting Attack
+[3:56:56 PM:531] [Singular] Casting Mirror Image on Myself
+[3:56:56 PM:534] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [395]
+[3:56:56 PM:856] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [396]
+[3:56:57 PM:182] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [397]
+[3:56:57 PM:479] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [398]
+[3:56:57 PM:852] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [399]
+[3:56:58 PM:112] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [400]
+[3:56:58 PM:563] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [401]
+[3:56:58 PM:931] Spell_C::CastSpell(55342, 0, 0x353A14, 0) [402]
+[3:56:59 PM:300] [Singular] Casting Icy Veins on Myself
+[3:56:59 PM:303] Spell_C::CastSpell(12472, 0, 0x353A14, 0) [403]
+[3:57:01 PM:163] [Singular] Casting Ice Lance on Hunter
+[3:57:01 PM:166] Spell_C::CastSpell(30455, 0, 0x3978FF, 0) [404]
+[3:57:02 PM:000] [Singular] Casting Deep Freeze on Hunter
+[3:57:02 PM:004] Spell_C::CastSpell(44572, 0, 0x3978FF, 0) [405]
+[3:57:02 PM:374] Spell_C::CastSpell(44572, 0, 0x3978FF, 0) [406]
+[3:57:03 PM:174] [Singular] Casting Frostbolt on Hunter
+[3:57:03 PM:177] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [407]
+[3:57:03 PM:553] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [408]
+[3:57:04 PM:863] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [409]
+[3:57:06 PM:503] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [410]
+[3:57:07 PM:983] [Singular] Casting Mana Shield on Myself
+[3:57:07 PM:987] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [411]
+[3:57:08 PM:263] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [412]
+[3:57:08 PM:548] [Singular] Using mana gem
+[3:57:09 PM:323] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Mage.Frost.<CreateFrostMagePvPPullAndCombat>b__36(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Mage\Frost.cs:line 161
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[3:57:09 PM:323] Cleared POI - Reason Exception in Root.Tick()
+[3:57:09 PM:323] Cleared POI
+[3:57:09 PM:480] Changed POI to:Type: Kill, Name: Sántana
+[3:57:09 PM:776] [Singular-DEBUG] Switched targets!
+[3:57:09 PM:776] [Singular-DEBUG] Melee Distance: 3.5
+[3:57:09 PM:776] [Singular-DEBUG] Health: 182459
+[3:57:09 PM:776] [Singular-DEBUG] Level: 85
+[3:57:09 PM:900] [Singular] [Pet] Casting Attack
+[3:57:10 PM:076] [Singular] Casting Frostbolt on Hunter
+[3:57:10 PM:079] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [413]
+[3:57:11 PM:558] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [414]
+[3:57:11 PM:899] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [415]
+[3:57:13 PM:489] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [416]
+[3:57:15 PM:017] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [417]
+[3:57:15 PM:360] Spell_C::CastSpell(116, 0, 0x3978FF, 0) [418]
+[3:57:18 PM:318] [Singular] Casting Ice Lance on Hunter
+[3:57:18 PM:321] Spell_C::CastSpell(30455, 0, 0x3978FF, 0) [419]
+[3:57:19 PM:846] Changed POI to:Type: Kill, Name: Yhaniss
+[3:57:20 PM:164] [Singular-DEBUG] Switched targets!
+[3:57:20 PM:164] [Singular-DEBUG] Melee Distance: 3.5
+[3:57:20 PM:164] [Singular-DEBUG] Health: 154045
+[3:57:20 PM:164] [Singular-DEBUG] Level: 85
+[3:57:20 PM:326] [Singular] [Pet] Casting Attack
+[3:57:20 PM:492] [Singular] Casting Flame Orb on Myself
+[3:57:20 PM:495] Spell_C::CastSpell(82731, 0, 0x353A14, 0) [420]
+[3:57:21 PM:425] [Singular] [Pet] Casting Freeze
+[3:57:22 PM:613] [Singular] Casting Ice Lance on Warrior
+[3:57:22 PM:616] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [421]
+[3:57:22 PM:996] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [422]
+[3:57:23 PM:453] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [423]
+[3:57:23 PM:879] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [424]
+[3:57:24 PM:266] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [425]
+[3:57:24 PM:629] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [426]
+[3:57:25 PM:012] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [427]
+[3:57:25 PM:486] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [428]
+[3:57:25 PM:861] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [429]
+[3:57:26 PM:226] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [430]
+[3:57:26 PM:626] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [431]
+[3:57:27 PM:052] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [432]
+[3:57:27 PM:514] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [433]
+[3:57:27 PM:915] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [434]
+[3:57:28 PM:349] Spell_C::CastSpell(30455, 0, 0x326B1E, 0) [435]
+[3:57:28 PM:555] Changed POI to:Type: Kill, Name: Kaniurs
+[3:57:28 PM:802] [Singular-DEBUG] Switched targets!
+[3:57:28 PM:802] [Singular-DEBUG] Melee Distance: 3.5
+[3:57:28 PM:802] [Singular-DEBUG] Health: 134025
+[3:57:28 PM:802] [Singular-DEBUG] Level: 85
+[3:57:28 PM:973] [Singular] [Pet] Casting Attack
+[3:57:29 PM:536] [Singular] Casting Arcane Brilliance on Myself
+[3:57:29 PM:539] Spell_C::CastSpell(1459, 0, 0x353A14, 0) [436]
+[3:57:30 PM:780] [Singular] Casting Ice Lance on Warrior
+[3:57:30 PM:783] Spell_C::CastSpell(30455, 0, 0x2FAEFF, 0) [437]
+[3:57:31 PM:186] Spell_C::CastSpell(30455, 0, 0x2FAEFF, 0) [438]
+[3:57:32 PM:395] [Singular] Casting Deep Freeze on Warrior
+[3:57:32 PM:398] Spell_C::CastSpell(44572, 0, 0x2FAEFF, 0) [439]
+[3:57:32 PM:748] Spell_C::CastSpell(44572, 0, 0x2FAEFF, 0) [440]
+[3:57:33 PM:891] [Singular] Casting Frostbolt on Warrior
+[3:57:33 PM:895] Spell_C::CastSpell(116, 0, 0x2FAEFF, 0) [441]
+[3:57:34 PM:252] Spell_C::CastSpell(116, 0, 0x2FAEFF, 0) [442]
+[3:57:35 PM:578] Spell_C::CastSpell(116, 0, 0x2FAEFF, 0) [443]
+[3:57:37 PM:631] Spell_C::CastSpell(116, 0, 0x2FAEFF, 0) [444]
+[3:57:39 PM:662] Spell_C::CastSpell(116, 0, 0x2FAEFF, 0) [445]
+[3:57:42 PM:609] [Singular] Casting Frostfire Bolt on Warrior
+[3:57:42 PM:613] Spell_C::CastSpell(44614, 0, 0x2FAEFF, 0) [446]
+[3:57:43 PM:767] [Singular] Casting Mana Shield on Myself
+[3:57:43 PM:770] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [447]
+[3:57:44 PM:111] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [448]
+[3:57:45 PM:177] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [449]
+[3:57:46 PM:263] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [450]
+[3:57:47 PM:377] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [451]
+[3:57:47 PM:674] [Singular] [Pet] Casting Freeze
+[3:57:48 PM:842] [Singular] Casting Mana Shield on Myself
+[3:57:48 PM:845] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [452]
+[3:57:49 PM:106] [Singular] [Pet] Casting Freeze
+[3:57:50 PM:174] [Singular] Casting Mana Shield on Myself
+[3:57:50 PM:177] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [453]
+[3:57:50 PM:557] [Singular] [Pet] Casting Freeze
+[3:57:51 PM:640] [Singular] Casting Mana Shield on Myself
+[3:57:51 PM:643] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [454]
+[3:57:51 PM:926] [Singular] [Pet] Casting Freeze
+[3:57:53 PM:107] [Singular] Casting Mana Shield on Myself
+[3:57:53 PM:110] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [455]
+[3:57:53 PM:373] [Singular] [Pet] Casting Freeze
+[3:57:54 PM:508] [Singular] Casting Mana Shield on Myself
+[3:57:54 PM:512] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [456]
+[3:57:54 PM:774] [Singular] [Pet] Casting Freeze
+[3:57:55 PM:924] [Singular] Casting Mana Shield on Myself
+[3:57:55 PM:927] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [457]
+[3:57:56 PM:224] [Singular] [Pet] Casting Freeze
+[3:57:57 PM:440] [Singular] Casting Mana Shield on Myself
+[3:57:57 PM:443] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [458]
+[3:57:57 PM:673] [Singular] [Pet] Casting Freeze
+[3:57:58 PM:890] [Singular] Casting Mana Shield on Myself
+[3:57:58 PM:893] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [459]
+[3:57:59 PM:191] [Singular] [Pet] Casting Freeze
+[3:58:00 PM:292] [Singular] Casting Mana Shield on Myself
+[3:58:00 PM:295] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [460]
+[3:58:00 PM:577] [Singular] [Pet] Casting Freeze
+[3:58:01 PM:725] [Singular] Casting Mana Shield on Myself
+[3:58:01 PM:728] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [461]
+[3:58:02 PM:006] [Singular] [Pet] Casting Freeze
+[3:58:03 PM:207] [Singular] Casting Mana Shield on Myself
+[3:58:03 PM:210] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [462]
+[3:58:03 PM:473] [Singular] [Pet] Casting Freeze
+[3:58:04 PM:574] [Singular] Casting Mana Shield on Myself
+[3:58:04 PM:577] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [463]
+[3:58:04 PM:890] [Singular] [Pet] Casting Freeze
+[3:58:06 PM:090] [Singular] Casting Mana Shield on Myself
+[3:58:06 PM:093] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [464]
+[3:58:06 PM:339] [Singular] [Pet] Casting Freeze
+[3:58:07 PM:523] [Singular] Casting Mana Shield on Myself
+[3:58:07 PM:526] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [465]
+[3:58:07 PM:825] [Singular] [Pet] Casting Freeze
+[3:58:08 PM:990] [Singular] Casting Mana Shield on Myself
+[3:58:08 PM:993] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [466]
+[3:58:09 PM:239] [Singular] [Pet] Casting Freeze
+[3:58:10 PM:490] [Singular] Casting Mana Shield on Myself
+[3:58:10 PM:493] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [467]
+[3:58:10 PM:756] [Singular] [Pet] Casting Freeze
+[3:58:11 PM:858] [Singular] Casting Mana Shield on Myself
+[3:58:11 PM:861] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [468]
+[3:58:12 PM:141] [Singular] [Pet] Casting Freeze
+[3:58:13 PM:225] [Singular] Casting Mana Shield on Myself
+[3:58:13 PM:228] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [469]
+[3:58:13 PM:508] [Singular] [Pet] Casting Freeze
+[3:58:14 PM:657] [Singular] Casting Mana Shield on Myself
+[3:58:14 PM:660] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [470]
+[3:58:14 PM:956] [Singular] [Pet] Casting Freeze
+[3:58:16 PM:140] [Singular] Casting Mana Shield on Myself
+[3:58:16 PM:143] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [471]
+[3:58:16 PM:421] [Singular] [Pet] Casting Freeze
+[3:58:17 PM:475] [Singular] Casting Mana Shield on Myself
+[3:58:17 PM:478] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [472]
+[3:58:17 PM:773] [Singular] [Pet] Casting Freeze
+[3:58:18 PM:956] [Singular] Casting Mana Shield on Myself
+[3:58:18 PM:959] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [473]
+[3:58:19 PM:256] [Singular] [Pet] Casting Freeze
+[3:58:20 PM:508] [Singular] Casting Mana Shield on Myself
+[3:58:20 PM:511] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [474]
+[3:58:20 PM:789] [Singular] [Pet] Casting Freeze
+[3:58:21 PM:913] [Singular] Casting Mana Shield on Myself
+[3:58:21 PM:916] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [475]
+[3:58:22 PM:191] [Singular] [Pet] Casting Freeze
+[3:58:23 PM:356] [Singular] Casting Mana Shield on Myself
+[3:58:23 PM:360] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [476]
+[3:58:23 PM:609] [Singular] [Pet] Casting Freeze
+[3:58:24 PM:806] [Singular] Casting Mana Shield on Myself
+[3:58:24 PM:810] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [477]
+[3:58:25 PM:090] [Singular] [Pet] Casting Freeze
+[3:58:26 PM:257] [Singular] Casting Mana Shield on Myself
+[3:58:26 PM:260] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [478]
+[3:58:26 PM:562] [Singular] [Pet] Casting Freeze
+[3:58:27 PM:740] [Singular] Casting Mana Shield on Myself
+[3:58:27 PM:743] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [479]
+[3:58:28 PM:007] [Singular] [Pet] Casting Freeze
+[3:58:29 PM:156] [Singular] Casting Mana Shield on Myself
+[3:58:29 PM:159] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [480]
+[3:58:29 PM:473] [Singular] [Pet] Casting Freeze
+[3:58:30 PM:574] [Singular] Casting Mana Shield on Myself
+[3:58:30 PM:577] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [481]
+[3:58:30 PM:861] [Singular] [Pet] Casting Freeze
+[3:58:32 PM:073] [Singular] Casting Mana Shield on Myself
+[3:58:32 PM:076] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [482]
+[3:58:32 PM:322] [Singular] [Pet] Casting Freeze
+[3:58:33 PM:473] [Singular] Casting Mana Shield on Myself
+[3:58:33 PM:476] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [483]
+[3:58:33 PM:774] [Singular] [Pet] Casting Freeze
+[3:58:34 PM:913] [Singular] Casting Mana Shield on Myself
+[3:58:34 PM:916] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [484]
+[3:58:35 PM:157] [Singular] [Pet] Casting Freeze
+[3:58:36 PM:390] [Singular] Casting Mana Shield on Myself
+[3:58:36 PM:393] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [485]
+[3:58:36 PM:673] [Singular] [Pet] Casting Freeze
+[3:58:37 PM:907] [Singular] Casting Mana Shield on Myself
+[3:58:37 PM:910] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [486]
+[3:58:38 PM:175] [Singular] [Pet] Casting Freeze
+[3:58:39 PM:312] [Singular] Casting Mana Shield on Myself
+[3:58:39 PM:315] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [487]
+[3:58:39 PM:589] [Singular] [Pet] Casting Freeze
+[3:58:40 PM:772] [Singular] Casting Mana Shield on Myself
+[3:58:40 PM:776] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [488]
+[3:58:41 PM:074] [Singular] [Pet] Casting Freeze
+[3:58:42 PM:276] [Singular] Casting Mana Shield on Myself
+[3:58:42 PM:279] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [489]
+[3:58:42 PM:539] [Singular] [Pet] Casting Freeze
+[3:58:43 PM:690] [Singular] Casting Mana Shield on Myself
+[3:58:43 PM:693] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [490]
+[3:58:43 PM:990] [Singular] [Pet] Casting Freeze
+[3:58:45 PM:190] [Singular] Casting Mana Shield on Myself
+[3:58:45 PM:193] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [491]
+[3:58:45 PM:473] [Singular] [Pet] Casting Freeze
+[3:58:46 PM:689] [Singular] Casting Mana Shield on Myself
+[3:58:46 PM:692] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [492]
+[3:58:46 PM:956] [Singular] [Pet] Casting Freeze
+[3:58:48 PM:056] [Singular] Casting Mana Shield on Myself
+[3:58:48 PM:059] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [493]
+[3:58:48 PM:344] [Singular] [Pet] Casting Freeze
+[3:58:49 PM:539] [Singular] Casting Mana Shield on Myself
+[3:58:49 PM:542] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [494]
+[3:58:49 PM:775] [Singular] [Pet] Casting Freeze
+[3:58:50 PM:923] [Singular] Casting Mana Shield on Myself
+[3:58:50 PM:926] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [495]
+[3:58:51 PM:205] [Singular] [Pet] Casting Freeze
+[3:58:52 PM:372] [Singular] Casting Mana Shield on Myself
+[3:58:52 PM:375] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [496]
+[3:58:52 PM:639] [Singular] [Pet] Casting Freeze
+[3:58:53 PM:772] [Singular] Casting Mana Shield on Myself
+[3:58:53 PM:775] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [497]
+[3:58:54 PM:072] [Singular] [Pet] Casting Freeze
+[3:58:55 PM:144] [Singular] Casting Mana Shield on Myself
+[3:58:55 PM:148] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [498]
+[3:58:55 PM:512] [Singular] [Pet] Casting Freeze
+[3:58:56 PM:605] [Singular] Casting Mana Shield on Myself
+[3:58:56 PM:608] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [499]
+[3:58:56 PM:902] [Singular] [Pet] Casting Freeze
+[3:58:58 PM:155] [Singular] Casting Mana Shield on Myself
+[3:58:58 PM:159] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [500]
+[3:58:58 PM:505] [Singular] [Pet] Casting Freeze
+[3:58:59 PM:640] [Singular] Casting Mana Shield on Myself
+[3:58:59 PM:643] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [501]
+[3:58:59 PM:906] [Singular] [Pet] Casting Freeze
+[3:59:00 PM:971] [Singular] Casting Mana Shield on Myself
+[3:59:00 PM:975] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [502]
+[3:59:01 PM:255] [Singular] [Pet] Casting Freeze
+[3:59:02 PM:422] [Singular] Casting Mana Shield on Myself
+[3:59:02 PM:425] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [503]
+[3:59:02 PM:705] [Singular] [Pet] Casting Freeze
+[3:59:03 PM:889] [Singular] Casting Mana Shield on Myself
+[3:59:03 PM:892] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [504]
+[3:59:04 PM:188] [Singular] [Pet] Casting Freeze
+[3:59:05 PM:306] [Singular] Casting Mana Shield on Myself
+[3:59:05 PM:309] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [505]
+[3:59:05 PM:572] [Singular] [Pet] Casting Freeze
+[3:59:06 PM:772] [Singular] Casting Mana Shield on Myself
+[3:59:06 PM:776] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [506]
+[3:59:07 PM:038] [Singular] [Pet] Casting Freeze
+[3:59:08 PM:169] [Singular] Casting Mana Shield on Myself
+[3:59:08 PM:172] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [507]
+[3:59:08 PM:474] [Singular] [Pet] Casting Freeze
+[3:59:09 PM:639] [Singular] Casting Mana Shield on Myself
+[3:59:09 PM:642] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [508]
+[3:59:09 PM:913] [Singular] [Pet] Casting Freeze
+[3:59:11 PM:105] [Singular] Casting Mana Shield on Myself
+[3:59:11 PM:108] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [509]
+[3:59:11 PM:375] [Singular] [Pet] Casting Freeze
+[3:59:12 PM:572] [Singular] Casting Mana Shield on Myself
+[3:59:12 PM:575] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [510]
+[3:59:12 PM:839] [Singular] [Pet] Casting Freeze
+[3:59:13 PM:905] [Singular] Casting Mana Shield on Myself
+[3:59:13 PM:909] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [511]
+[3:59:14 PM:188] [Singular] [Pet] Casting Freeze
+[3:59:15 PM:372] [Singular] Casting Mana Shield on Myself
+[3:59:15 PM:375] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [512]
+[3:59:15 PM:635] [Singular] [Pet] Casting Freeze
+[3:59:16 PM:823] [Singular] Casting Mana Shield on Myself
+[3:59:16 PM:826] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [513]
+[3:59:17 PM:139] [Singular] [Pet] Casting Freeze
+[3:59:18 PM:221] [Singular] Casting Mana Shield on Myself
+[3:59:18 PM:225] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [514]
+[3:59:18 PM:524] [Singular] [Pet] Casting Freeze
+[3:59:19 PM:789] [Singular] Casting Mana Shield on Myself
+[3:59:19 PM:792] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [515]
+[3:59:20 PM:055] [Singular] [Pet] Casting Freeze
+[3:59:21 PM:272] [Singular] Casting Mana Shield on Myself
+[3:59:21 PM:275] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [516]
+[3:59:21 PM:512] [Singular] [Pet] Casting Freeze
+[3:59:22 PM:622] [Singular] Casting Mana Shield on Myself
+[3:59:22 PM:625] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [517]
+[3:59:22 PM:873] [Singular] [Pet] Casting Freeze
+[3:59:24 PM:022] [Singular] Casting Mana Shield on Myself
+[3:59:24 PM:025] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [518]
+[3:59:24 PM:305] [Singular] [Pet] Casting Freeze
+[3:59:25 PM:538] [Singular] Casting Mana Shield on Myself
+[3:59:25 PM:541] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [519]
+[3:59:25 PM:808] [Singular] [Pet] Casting Freeze
+[3:59:26 PM:872] [Singular] Casting Mana Shield on Myself
+[3:59:26 PM:875] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [520]
+[3:59:27 PM:138] [Singular] [Pet] Casting Freeze
+[3:59:28 PM:323] [Singular] Casting Mana Shield on Myself
+[3:59:28 PM:326] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [521]
+[3:59:28 PM:571] [Singular] [Pet] Casting Freeze
+[3:59:29 PM:788] [Singular] Casting Mana Shield on Myself
+[3:59:29 PM:791] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [522]
+[3:59:30 PM:088] [Singular] [Pet] Casting Freeze
+[3:59:31 PM:188] [Singular] Casting Mana Shield on Myself
+[3:59:31 PM:192] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [523]
+[3:59:31 PM:489] [Singular] [Pet] Casting Freeze
+[3:59:32 PM:662] [Singular] Casting Mana Shield on Myself
+[3:59:32 PM:665] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [524]
+[3:59:32 PM:956] [Singular] [Pet] Casting Freeze
+[3:59:34 PM:206] [Singular] Casting Mana Shield on Myself
+[3:59:34 PM:209] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [525]
+[3:59:34 PM:488] [Singular] [Pet] Casting Freeze
+[3:59:35 PM:624] [Singular] Casting Mana Shield on Myself
+[3:59:35 PM:627] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [526]
+[3:59:35 PM:872] [Singular] [Pet] Casting Freeze
+[3:59:37 PM:059] [Singular] Casting Mana Shield on Myself
+[3:59:37 PM:062] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [527]
+[3:59:37 PM:356] [Singular] [Pet] Casting Freeze
+[3:59:38 PM:474] [Singular] Casting Mana Shield on Myself
+[3:59:38 PM:477] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [528]
+[3:59:38 PM:754] [Singular] [Pet] Casting Freeze
+[3:59:39 PM:888] [Singular] Casting Mana Shield on Myself
+[3:59:39 PM:891] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [529]
+[3:59:40 PM:158] [Singular] [Pet] Casting Freeze
+[3:59:41 PM:355] [Singular] Casting Mana Shield on Myself
+[3:59:41 PM:358] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [530]
+[3:59:41 PM:592] [Singular] [Pet] Casting Freeze
+[3:59:42 PM:773] [Singular] Casting Mana Shield on Myself
+[3:59:42 PM:776] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [531]
+[3:59:43 PM:071] [Singular] [Pet] Casting Freeze
+[3:59:44 PM:190] [Singular] Casting Mana Shield on Myself
+[3:59:44 PM:193] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [532]
+[3:59:44 PM:472] [Singular] [Pet] Casting Freeze
+[3:59:45 PM:589] [Singular] Casting Mana Shield on Myself
+[3:59:45 PM:593] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [533]
+[3:59:45 PM:888] [Singular] [Pet] Casting Freeze
+[3:59:47 PM:139] [Singular] Casting Mana Shield on Myself
+[3:59:47 PM:142] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [534]
+[3:59:47 PM:443] [Singular] [Pet] Casting Freeze
+[3:59:48 PM:530] [Singular] Casting Mana Shield on Myself
+[3:59:48 PM:533] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [535]
+[3:59:48 PM:757] [Singular] [Pet] Casting Freeze
+[3:59:49 PM:890] [Singular] Casting Mana Shield on Myself
+[3:59:49 PM:893] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [536]
+[3:59:50 PM:156] [Singular] [Pet] Casting Freeze
+[3:59:51 PM:349] [Singular] Casting Mana Shield on Myself
+[3:59:51 PM:352] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [537]
+[3:59:51 PM:639] [Singular] [Pet] Casting Freeze
+[3:59:52 PM:806] [Singular] Casting Mana Shield on Myself
+[3:59:52 PM:809] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [538]
+[3:59:53 PM:072] [Singular] [Pet] Casting Freeze
+[3:59:54 PM:289] [Singular] Casting Mana Shield on Myself
+[3:59:54 PM:292] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [539]
+[3:59:54 PM:590] [Singular] [Pet] Casting Freeze
+[3:59:55 PM:772] [Singular] Casting Mana Shield on Myself
+[3:59:55 PM:776] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [540]
+[3:59:56 PM:071] [Singular] [Pet] Casting Freeze
+[3:59:57 PM:255] [Singular] Casting Mana Shield on Myself
+[3:59:57 PM:258] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [541]
+[3:59:57 PM:538] [Singular] [Pet] Casting Freeze
+[3:59:58 PM:721] [Singular] Casting Mana Shield on Myself
+[3:59:58 PM:725] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [542]
+[3:59:59 PM:005] [Singular] [Pet] Casting Freeze
+[4:00:00 PM:205] [Singular] Casting Mana Shield on Myself
+[4:00:00 PM:209] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [543]
+[4:00:00 PM:471] [Singular] [Pet] Casting Freeze
+[4:00:01 PM:540] [Singular] Casting Mana Shield on Myself
+[4:00:01 PM:543] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [544]
+[4:00:01 PM:874] [Singular] [Pet] Casting Freeze
+[4:00:03 PM:039] [Singular] Casting Mana Shield on Myself
+[4:00:03 PM:042] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [545]
+[4:00:03 PM:339] [Singular] [Pet] Casting Freeze
+[4:00:04 PM:505] [Singular] Casting Mana Shield on Myself
+[4:00:04 PM:508] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [546]
+[4:00:04 PM:791] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [547]
+[4:00:05 PM:024] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [548]
+[4:00:05 PM:258] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [549]
+[4:00:05 PM:515] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [550]
+[4:00:05 PM:758] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [551]
+[4:00:06 PM:058] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [552]
+[4:00:06 PM:358] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [553]
+[4:00:06 PM:708] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [554]
+[4:00:07 PM:010] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [555]
+[4:00:07 PM:335] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [556]
+[4:00:07 PM:591] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [557]
+[4:00:07 PM:857] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [558]
+[4:00:08 PM:110] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [559]
+[4:00:08 PM:412] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [560]
+[4:00:08 PM:758] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [561]
+[4:00:09 PM:026] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [562]
+[4:00:09 PM:308] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [563]
+[4:00:09 PM:608] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [564]
+[4:00:09 PM:908] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [565]
+[4:00:10 PM:175] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [566]
+[4:00:10 PM:474] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [567]
+[4:00:10 PM:807] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [568]
+[4:00:11 PM:091] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [569]
+[4:00:11 PM:358] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [570]
+[4:00:11 PM:625] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [571]
+[4:00:11 PM:908] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [572]
+[4:00:12 PM:208] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [573]
+[4:00:12 PM:508] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [574]
+[4:00:12 PM:875] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [575]
+[4:00:13 PM:175] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [576]
+[4:00:13 PM:474] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [577]
+[4:00:13 PM:759] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [578]
+[4:00:14 PM:041] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [579]
+[4:00:14 PM:325] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [580]
+[4:00:14 PM:591] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [581]
+[4:00:14 PM:927] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [582]
+[4:00:15 PM:208] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [583]
+[4:00:15 PM:508] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [584]
+[4:00:15 PM:809] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [585]
+[4:00:16 PM:108] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [586]
+[4:00:16 PM:376] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [587]
+[4:00:16 PM:659] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [588]
+[4:00:17 PM:025] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [589]
+[4:00:17 PM:330] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [590]
+[4:00:17 PM:578] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [591]
+[4:00:17 PM:792] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [592]
+[4:00:18 PM:057] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [593]
+[4:00:18 PM:341] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [594]
+[4:00:18 PM:574] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [595]
+[4:00:18 PM:825] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [596]
+[4:00:19 PM:196] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [597]
+[4:00:19 PM:300] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() in e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:line 161
+[4:00:19 PM:492] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [598]
+[4:00:19 PM:756] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [599]
+[4:00:20 PM:040] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [600]
+[4:00:20 PM:333] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [601]
+[4:00:20 PM:626] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [602]
+[4:00:20 PM:923] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [603]
+[4:00:21 PM:262] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [604]
+[4:00:21 PM:524] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [605]
+[4:00:21 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [606]
+[4:00:22 PM:090] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [607]
+[4:00:22 PM:391] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [608]
+[4:00:22 PM:691] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [609]
+[4:00:22 PM:957] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [610]
+[4:00:23 PM:290] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [611]
+[4:00:23 PM:557] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [612]
+[4:00:23 PM:858] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [613]
+[4:00:24 PM:157] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [614]
+[4:00:24 PM:424] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [615]
+[4:00:24 PM:690] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [616]
+[4:00:24 PM:991] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [617]
+[4:00:25 PM:357] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [618]
+[4:00:25 PM:657] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [619]
+[4:00:25 PM:924] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [620]
+[4:00:26 PM:192] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [621]
+[4:00:26 PM:473] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [622]
+[4:00:26 PM:757] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [623]
+[4:00:27 PM:040] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [624]
+[4:00:27 PM:440] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [625]
+[4:00:27 PM:694] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [626]
+[4:00:27 PM:940] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [627]
+[4:00:28 PM:241] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [628]
+[4:00:28 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [629]
+[4:00:28 PM:823] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [630]
+[4:00:29 PM:090] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [631]
+[4:00:29 PM:446] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [632]
+[4:00:29 PM:706] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [633]
+[4:00:29 PM:973] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [634]
+[4:00:30 PM:240] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [635]
+[4:00:30 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [636]
+[4:00:30 PM:810] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [637]
+[4:00:31 PM:056] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [638]
+[4:00:31 PM:390] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [639]
+[4:00:31 PM:691] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [640]
+[4:00:31 PM:990] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [641]
+[4:00:32 PM:291] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [642]
+[4:00:32 PM:589] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [643]
+[4:00:32 PM:891] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [644]
+[4:00:33 PM:189] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [645]
+[4:00:33 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [646]
+[4:00:33 PM:840] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [647]
+[4:00:34 PM:107] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [648]
+[4:00:34 PM:374] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [649]
+[4:00:34 PM:673] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [650]
+[4:00:34 PM:925] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [651]
+[4:00:35 PM:157] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [652]
+[4:00:35 PM:507] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [653]
+[4:00:35 PM:810] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [654]
+[4:00:36 PM:107] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [655]
+[4:00:36 PM:373] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [656]
+[4:00:36 PM:658] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [657]
+[4:00:36 PM:923] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [658]
+[4:00:37 PM:224] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [659]
+[4:00:37 PM:627] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [660]
+[4:00:37 PM:941] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [661]
+[4:00:38 PM:224] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [662]
+[4:00:38 PM:525] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [663]
+[4:00:38 PM:795] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [664]
+[4:00:39 PM:074] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [665]
+[4:00:39 PM:357] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [666]
+[4:00:39 PM:674] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [667]
+[4:00:39 PM:940] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [668]
+[4:00:40 PM:190] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [669]
+[4:00:40 PM:508] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [670]
+[4:00:40 PM:773] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [671]
+[4:00:41 PM:057] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [672]
+[4:00:41 PM:308] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [673]
+[4:00:41 PM:641] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [674]
+[4:00:41 PM:940] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [675]
+[4:00:42 PM:241] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [676]
+[4:00:42 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [677]
+[4:00:42 PM:791] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [678]
+[4:00:43 PM:091] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [679]
+[4:00:43 PM:374] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [680]
+[4:00:43 PM:709] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [681]
+[4:00:43 PM:974] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [682]
+[4:00:44 PM:275] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [683]
+[4:00:44 PM:510] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [684]
+[4:00:44 PM:807] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [685]
+[4:00:45 PM:108] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [686]
+[4:00:45 PM:409] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [687]
+[4:00:45 PM:773] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [688]
+[4:00:46 PM:040] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [689]
+[4:00:46 PM:290] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [690]
+[4:00:46 PM:590] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [691]
+[4:00:46 PM:878] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [692]
+[4:00:47 PM:141] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [693]
+[4:00:47 PM:424] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [694]
+[4:00:47 PM:758] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [695]
+[4:00:48 PM:040] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [696]
+[4:00:48 PM:334] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [697]
+[4:00:48 PM:606] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [698]
+[4:00:48 PM:856] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [699]
+[4:00:49 PM:156] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [700]
+[4:00:49 PM:458] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [701]
+[4:00:49 PM:824] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [702]
+[4:00:50 PM:124] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [703]
+[4:00:50 PM:393] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [704]
+[4:00:50 PM:659] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [705]
+[4:00:50 PM:957] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [706]
+[4:00:51 PM:291] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [707]
+[4:00:51 PM:574] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [708]
+[4:00:51 PM:943] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [709]
+[4:00:52 PM:242] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [710]
+[4:00:52 PM:507] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [711]
+[4:00:52 PM:757] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [712]
+[4:00:53 PM:040] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [713]
+[4:00:53 PM:332] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [714]
+[4:00:53 PM:590] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [715]
+[4:00:53 PM:926] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [716]
+[4:00:54 PM:193] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [717]
+[4:00:54 PM:523] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [718]
+[4:00:54 PM:792] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [719]
+[4:00:55 PM:056] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [720]
+[4:00:55 PM:326] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [721]
+[4:00:55 PM:623] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [722]
+[4:00:55 PM:973] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [723]
+[4:00:56 PM:240] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [724]
+[4:00:56 PM:526] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [725]
+[4:00:56 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [726]
+[4:00:57 PM:042] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [727]
+[4:00:57 PM:290] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [728]
+[4:00:57 PM:561] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [729]
+[4:00:57 PM:923] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [730]
+[4:00:58 PM:191] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [731]
+[4:00:58 PM:491] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [732]
+[4:00:58 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [733]
+[4:00:59 PM:091] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [734]
+[4:00:59 PM:342] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [735]
+[4:00:59 PM:607] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [736]
+[4:00:59 PM:974] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [737]
+[4:01:00 PM:273] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [738]
+[4:01:00 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [739]
+[4:01:00 PM:806] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [740]
+[4:01:01 PM:090] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [741]
+[4:01:01 PM:356] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [742]
+[4:01:01 PM:657] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [743]
+[4:01:01 PM:989] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [744]
+[4:01:02 PM:290] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [745]
+[4:01:02 PM:577] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [746]
+[4:01:02 PM:843] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [747]
+[4:01:03 PM:106] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [748]
+[4:01:03 PM:373] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [749]
+[4:01:03 PM:673] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [750]
+[4:01:04 PM:023] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [751]
+[4:01:04 PM:331] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [752]
+[4:01:04 PM:590] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [753]
+[4:01:04 PM:889] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [754]
+[4:01:05 PM:140] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [755]
+[4:01:05 PM:440] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [756]
+[4:01:05 PM:706] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [757]
+[4:01:06 PM:039] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [758]
+[4:01:06 PM:325] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [759]
+[4:01:06 PM:557] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [760]
+[4:01:06 PM:840] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [761]
+[4:01:07 PM:140] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [762]
+[4:01:07 PM:441] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [763]
+[4:01:07 PM:707] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [764]
+[4:01:08 PM:041] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [765]
+[4:01:08 PM:423] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [766]
+[4:01:08 PM:724] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [767]
+[4:01:09 PM:024] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [768]
+[4:01:09 PM:291] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [769]
+[4:01:09 PM:556] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [770]
+[4:01:09 PM:824] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [771]
+[4:01:10 PM:124] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [772]
+[4:01:10 PM:491] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [773]
+[4:01:10 PM:743] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [774]
+[4:01:11 PM:010] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [775]
+[4:01:11 PM:307] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [776]
+[4:01:11 PM:607] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [777]
+[4:01:11 PM:873] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [778]
+[4:01:12 PM:156] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [779]
+[4:01:12 PM:514] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [780]
+[4:01:12 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [781]
+[4:01:13 PM:090] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [782]
+[4:01:13 PM:357] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [783]
+[4:01:13 PM:608] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [784]
+[4:01:13 PM:907] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [785]
+[4:01:14 PM:207] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [786]
+[4:01:14 PM:573] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [787]
+[4:01:14 PM:840] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [788]
+[4:01:15 PM:106] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [789]
+[4:01:15 PM:343] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [790]
+[4:01:15 PM:640] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [791]
+[4:01:15 PM:873] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [792]
+[4:01:16 PM:142] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [793]
+[4:01:16 PM:390] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [794]
+[4:01:16 PM:723] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [795]
+[4:01:16 PM:991] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [796]
+[4:01:17 PM:256] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [797]
+[4:01:17 PM:524] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [798]
+[4:01:17 PM:791] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [799]
+[4:01:18 PM:074] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [800]
+[4:01:18 PM:340] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [801]
+[4:01:18 PM:690] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [802]
+[4:01:19 PM:022] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [803]
+[4:01:19 PM:306] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [804]
+[4:01:19 PM:592] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [805]
+[4:01:19 PM:890] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [806]
+[4:01:20 PM:124] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [807]
+[4:01:20 PM:424] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [808]
+[4:01:20 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [809]
+[4:01:21 PM:090] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [810]
+[4:01:21 PM:361] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [811]
+[4:01:21 PM:607] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [812]
+[4:01:21 PM:910] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [813]
+[4:01:22 PM:190] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [814]
+[4:01:22 PM:507] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [815]
+[4:01:22 PM:875] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [816]
+[4:01:23 PM:174] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [817]
+[4:01:23 PM:440] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [818]
+[4:01:23 PM:706] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [819]
+[4:01:24 PM:006] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [820]
+[4:01:24 PM:290] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [821]
+[4:01:24 PM:590] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [822]
+[4:01:24 PM:907] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [823]
+[4:01:25 PM:208] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [824]
+[4:01:25 PM:523] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [825]
+[4:01:25 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [826]
+[4:01:26 PM:056] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [827]
+[4:01:26 PM:324] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [828]
+[4:01:26 PM:623] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [829]
+[4:01:26 PM:956] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [830]
+[4:01:27 PM:274] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [831]
+[4:01:27 PM:575] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [832]
+[4:01:27 PM:841] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [833]
+[4:01:28 PM:173] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [834]
+[4:01:28 PM:423] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [835]
+[4:01:28 PM:707] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [836]
+[4:01:29 PM:056] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [837]
+[4:01:29 PM:377] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [838]
+[4:01:29 PM:672] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [839]
+[4:01:29 PM:956] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [840]
+[4:01:30 PM:206] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [841]
+[4:01:30 PM:491] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [842]
+[4:01:30 PM:759] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [843]
+[4:01:31 PM:091] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [844]
+[4:01:31 PM:390] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [845]
+[4:01:31 PM:708] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [846]
+[4:01:31 PM:957] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [847]
+[4:01:32 PM:206] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [848]
+[4:01:32 PM:508] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [849]
+[4:01:32 PM:773] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [850]
+[4:01:33 PM:140] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [851]
+[4:01:33 PM:406] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [852]
+[4:01:33 PM:708] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [853]
+[4:01:33 PM:973] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [854]
+[4:01:34 PM:243] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [855]
+[4:01:34 PM:539] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [856]
+[4:01:34 PM:806] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [857]
+[4:01:35 PM:139] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [858]
+[4:01:35 PM:424] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [859]
+[4:01:35 PM:673] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [860]
+[4:01:35 PM:973] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [861]
+[4:01:36 PM:242] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [862]
+[4:01:36 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [863]
+[4:01:36 PM:806] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [864]
+[4:01:37 PM:142] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [865]
+[4:01:37 PM:390] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [866]
+[4:01:37 PM:630] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [867]
+[4:01:37 PM:889] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [868]
+[4:01:38 PM:207] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [869]
+[4:01:38 PM:506] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [870]
+[4:01:38 PM:790] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [871]
+[4:01:39 PM:158] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [872]
+[4:01:39 PM:456] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [873]
+[4:01:39 PM:758] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [874]
+[4:01:40 PM:039] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [875]
+[4:01:40 PM:361] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [876]
+[4:01:40 PM:656] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [877]
+[4:01:40 PM:956] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [878]
+[4:01:41 PM:329] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [879]
+[4:01:41 PM:625] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [880]
+[4:01:41 PM:907] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [881]
+[4:01:42 PM:207] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [882]
+[4:01:42 PM:493] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [883]
+[4:01:42 PM:789] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [884]
+[4:01:43 PM:073] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [885]
+[4:01:43 PM:406] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [886]
+[4:01:43 PM:644] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [887]
+[4:01:43 PM:906] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [888]
+[4:01:44 PM:189] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [889]
+[4:01:44 PM:489] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [890]
+[4:01:44 PM:857] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [891]
+[4:01:45 PM:131] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [892]
+[4:01:45 PM:489] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [893]
+[4:01:45 PM:757] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [894]
+[4:01:46 PM:039] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [895]
+[4:01:46 PM:342] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [896]
+[4:01:46 PM:639] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [897]
+[4:01:46 PM:940] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [898]
+[4:01:47 PM:207] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [899]
+[4:01:47 PM:574] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [900]
+[4:01:47 PM:840] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [901]
+[4:01:48 PM:140] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [902]
+[4:01:48 PM:425] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [903]
+[4:01:48 PM:723] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [904]
+[4:01:49 PM:007] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [905]
+[4:01:49 PM:307] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [906]
+[4:01:49 PM:674] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [907]
+[4:01:49 PM:975] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [908]
+[4:01:50 PM:273] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [909]
+[4:01:50 PM:542] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [910]
+[4:01:50 PM:806] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [911]
+[4:01:51 PM:107] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [912]
+[4:01:51 PM:406] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [913]
+[4:01:51 PM:773] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [914]
+[4:01:52 PM:063] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [915]
+[4:01:52 PM:324] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [916]
+[4:01:52 PM:624] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [917]
+[4:01:52 PM:890] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [918]
+[4:01:53 PM:206] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [919]
+[4:01:53 PM:507] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [920]
+[4:01:53 PM:839] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [921]
+[4:01:54 PM:107] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [922]
+[4:01:54 PM:373] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [923]
+[4:01:54 PM:639] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [924]
+[4:01:54 PM:923] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [925]
+[4:01:55 PM:257] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [926]
+[4:01:55 PM:539] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [927]
+[4:01:55 PM:889] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [928]
+[4:01:56 PM:173] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [929]
+[4:01:56 PM:472] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [930]
+[4:01:56 PM:774] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [931]
+[4:01:57 PM:043] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [932]
+[4:01:57 PM:324] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [933]
+[4:01:57 PM:630] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [934]
+[4:01:57 PM:955] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [935]
+[4:01:58 PM:256] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [936]
+[4:01:58 PM:540] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [937]
+[4:01:58 PM:822] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [938]
+[4:01:59 PM:059] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [939]
+[4:01:59 PM:339] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [940]
+[4:01:59 PM:590] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [941]
+[4:01:59 PM:938] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [942]
+[4:02:00 PM:241] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [943]
+[4:02:00 PM:505] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [944]
+[4:02:00 PM:772] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [945]
+[4:02:01 PM:040] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [946]
+[4:02:01 PM:306] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [947]
+[4:02:01 PM:638] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [948]
+[4:02:02 PM:005] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [949]
+[4:02:02 PM:288] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [950]
+[4:02:02 PM:557] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [951]
+[4:02:02 PM:823] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [952]
+[4:02:03 PM:107] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [953]
+[4:02:03 PM:372] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [954]
+[4:02:03 PM:672] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [955]
+[4:02:04 PM:005] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [956]
+[4:02:04 PM:254] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [957]
+[4:02:04 PM:522] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [958]
+[4:02:04 PM:788] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [959]
+[4:02:05 PM:088] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [960]
+[4:02:05 PM:388] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [961]
+[4:02:05 PM:689] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [962]
+[4:02:06 PM:038] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [963]
+[4:02:06 PM:306] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [964]
+[4:02:06 PM:572] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [965]
+[4:02:06 PM:821] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [966]
+[4:02:07 PM:122] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [967]
+[4:02:07 PM:388] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [968]
+[4:02:07 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [969]
+[4:02:07 PM:988] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [970]
+[4:02:08 PM:271] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [971]
+[4:02:08 PM:555] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [972]
+[4:02:08 PM:856] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [973]
+[4:02:09 PM:122] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [974]
+[4:02:09 PM:408] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [975]
+[4:02:09 PM:638] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [976]
+[4:02:09 PM:988] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [977]
+[4:02:10 PM:256] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [978]
+[4:02:10 PM:588] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [979]
+[4:02:10 PM:873] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [980]
+[4:02:11 PM:138] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [981]
+[4:02:11 PM:410] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [982]
+[4:02:11 PM:705] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [983]
+[4:02:12 PM:038] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [984]
+[4:02:12 PM:313] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [985]
+[4:02:12 PM:572] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [986]
+[4:02:12 PM:841] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [987]
+[4:02:13 PM:138] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [988]
+[4:02:13 PM:439] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [989]
+[4:02:13 PM:705] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [990]
+[4:02:14 PM:038] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [991]
+[4:02:14 PM:321] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [992]
+[4:02:14 PM:589] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [993]
+[4:02:14 PM:888] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [994]
+[4:02:15 PM:155] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [995]
+[4:02:15 PM:398] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [996]
+[4:02:15 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [997]
+[4:02:15 PM:905] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [998]
+[4:02:16 PM:240] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [999]
+[4:02:16 PM:488] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1000]
+[4:02:16 PM:755] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1001]
+[4:02:17 PM:056] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1002]
+[4:02:17 PM:323] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1003]
+[4:02:17 PM:588] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1004]
+[4:02:17 PM:889] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1005]
+[4:02:18 PM:221] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1006]
+[4:02:18 PM:509] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1007]
+[4:02:18 PM:775] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1008]
+[4:02:19 PM:071] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1009]
+[4:02:19 PM:339] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1010]
+[4:02:19 PM:605] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1011]
+[4:02:19 PM:871] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1012]
+[4:02:20 PM:189] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1013]
+[4:02:20 PM:474] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1014]
+[4:02:20 PM:771] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1015]
+[4:02:21 PM:072] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1016]
+[4:02:21 PM:357] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1017]
+[4:02:21 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1018]
+[4:02:21 PM:875] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1019]
+[4:02:22 PM:240] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1020]
+[4:02:22 PM:488] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1021]
+[4:02:22 PM:774] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1022]
+[4:02:23 PM:072] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1023]
+[4:02:23 PM:339] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1024]
+[4:02:23 PM:638] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1025]
+[4:02:23 PM:906] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1026]
+[4:02:24 PM:239] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1027]
+[4:02:24 PM:488] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1028]
+[4:02:24 PM:740] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1029]
+[4:02:25 PM:005] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1030]
+[4:02:25 PM:288] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1031]
+[4:02:25 PM:572] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1032]
+[4:02:25 PM:871] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1033]
+[4:02:26 PM:138] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1034]
+[4:02:26 PM:505] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1035]
+[4:02:26 PM:772] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1036]
+[4:02:27 PM:071] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1037]
+[4:02:27 PM:338] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1038]
+[4:02:27 PM:605] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1039]
+[4:02:27 PM:922] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1040]
+[4:02:28 PM:221] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1041]
+[4:02:28 PM:571] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1042]
+[4:02:28 PM:888] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1043]
+[4:02:29 PM:154] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1044]
+[4:02:29 PM:445] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1045]
+[4:02:29 PM:738] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1046]
+[4:02:30 PM:022] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1047]
+[4:02:30 PM:289] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1048]
+[4:02:30 PM:654] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1049]
+[4:02:30 PM:938] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1050]
+[4:02:31 PM:172] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1051]
+[4:02:31 PM:426] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1052]
+[4:02:31 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1053]
+[4:02:31 PM:904] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1054]
+[4:02:32 PM:155] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1055]
+[4:02:32 PM:431] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1056]
+[4:02:32 PM:755] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1057]
+[4:02:33 PM:039] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1058]
+[4:02:33 PM:305] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1059]
+[4:02:33 PM:605] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1060]
+[4:02:33 PM:873] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1061]
+[4:02:34 PM:172] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1062]
+[4:02:34 PM:456] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1063]
+[4:02:34 PM:805] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1064]
+[4:02:35 PM:055] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1065]
+[4:02:35 PM:339] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1066]
+[4:02:35 PM:623] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1067]
+[4:02:35 PM:905] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1068]
+[4:02:36 PM:205] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1069]
+[4:02:36 PM:521] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1070]
+[4:02:36 PM:889] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1071]
+[4:02:37 PM:189] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1072]
+[4:02:37 PM:455] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1073]
+[4:02:37 PM:721] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1074]
+[4:02:37 PM:990] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1075]
+[4:02:38 PM:287] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1076]
+[4:02:38 PM:622] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1077]
+[4:02:38 PM:954] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1078]
+[4:02:39 PM:255] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1079]
+[4:02:39 PM:523] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1080]
+[4:02:39 PM:822] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1081]
+[4:02:40 PM:121] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1082]
+[4:02:40 PM:388] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1083]
+[4:02:40 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1084]
+[4:02:40 PM:971] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1085]
+[4:02:41 PM:256] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1086]
+[4:02:41 PM:522] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1087]
+[4:02:41 PM:804] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1088]
+[4:02:42 PM:088] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1089]
+[4:02:42 PM:355] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1090]
+[4:02:42 PM:654] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1091]
+[4:02:43 PM:023] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1092]
+[4:02:43 PM:322] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1093]
+[4:02:43 PM:629] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1094]
+[4:02:43 PM:872] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1095]
+[4:02:44 PM:122] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1096]
+[4:02:44 PM:388] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1097]
+[4:02:44 PM:688] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1098]
+[4:02:45 PM:038] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1099]
+[4:02:45 PM:305] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1100]
+[4:02:45 PM:589] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1101]
+[4:02:45 PM:838] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1102]
+[4:02:46 PM:105] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1103]
+[4:02:46 PM:405] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1104]
+[4:02:46 PM:688] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1105]
+[4:02:47 PM:088] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1106]
+[4:02:47 PM:389] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1107]
+[4:02:47 PM:654] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1108]
+[4:02:47 PM:922] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1109]
+[4:02:48 PM:174] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1110]
+[4:02:48 PM:438] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1111]
+[4:02:48 PM:738] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1112]
+[4:02:49 PM:157] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1113]
+[4:02:49 PM:438] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1114]
+[4:02:49 PM:739] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1115]
+[4:02:50 PM:005] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1116]
+[4:02:50 PM:304] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1117]
+[4:02:50 PM:588] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1118]
+[4:02:50 PM:839] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1119]
+[4:02:51 PM:205] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1120]
+[4:02:51 PM:505] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1121]
+[4:02:51 PM:787] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1122]
+[4:02:52 PM:055] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1123]
+[4:02:52 PM:321] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1124]
+[4:02:52 PM:623] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1125]
+[4:02:52 PM:888] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1126]
+[4:02:53 PM:254] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1127]
+[4:02:53 PM:555] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1128]
+[4:02:53 PM:821] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1129]
+[4:02:54 PM:088] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1130]
+[4:02:54 PM:355] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1131]
+[4:02:54 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1132]
+[4:02:54 PM:941] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1133]
+[4:02:55 PM:305] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1134]
+[4:02:55 PM:605] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1135]
+[4:02:55 PM:857] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1136]
+[4:02:56 PM:121] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1137]
+[4:02:56 PM:421] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1138]
+[4:02:56 PM:721] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1139]
+[4:02:56 PM:988] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1140]
+[4:02:57 PM:338] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1141]
+[4:02:57 PM:621] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1142]
+[4:02:57 PM:905] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1143]
+[4:02:58 PM:173] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1144]
+[4:02:58 PM:471] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1145]
+[4:02:58 PM:738] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1146]
+[4:02:59 PM:043] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1147]
+[4:02:59 PM:441] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1148]
+[4:02:59 PM:705] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1149]
+[4:03:00 PM:005] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1150]
+[4:03:00 PM:304] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1151]
+[4:03:00 PM:571] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1152]
+[4:03:00 PM:837] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1153]
+[4:03:01 PM:138] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1154]
+[4:03:01 PM:505] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1155]
+[4:03:01 PM:791] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1156]
+[4:03:02 PM:056] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1157]
+[4:03:02 PM:321] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1158]
+[4:03:02 PM:622] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1159]
+[4:03:02 PM:921] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1160]
+[4:03:03 PM:221] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1161]
+[4:03:03 PM:604] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1162]
+[4:03:03 PM:905] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1163]
+[4:03:04 PM:138] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1164]
+[4:03:04 PM:371] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1165]
+[4:03:04 PM:624] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1166]
+[4:03:04 PM:888] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1167]
+[4:03:05 PM:121] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1168]
+[4:03:05 PM:371] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1169]
+[4:03:05 PM:720] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1170]
+[4:03:06 PM:021] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1171]
+[4:03:06 PM:288] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1172]
+[4:03:06 PM:571] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1173]
+[4:03:06 PM:871] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1174]
+[4:03:07 PM:154] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1175]
+[4:03:07 PM:460] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1176]
+[4:03:07 PM:805] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1177]
+[4:03:08 PM:072] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1178]
+[4:03:08 PM:355] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1179]
+[4:03:08 PM:658] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1180]
+[4:03:08 PM:923] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1181]
+[4:03:09 PM:154] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1182]
+[4:03:09 PM:491] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1183]
+[4:03:09 PM:871] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1184]
+[4:03:10 PM:172] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1185]
+[4:03:10 PM:455] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1186]
+[4:03:10 PM:723] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1187]
+[4:03:10 PM:988] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1188]
+[4:03:11 PM:271] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1189]
+[4:03:11 PM:571] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1190]
+[4:03:11 PM:954] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1191]
+[4:03:12 PM:239] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1192]
+[4:03:12 PM:491] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1193]
+[4:03:12 PM:755] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1194]
+[4:03:13 PM:021] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1195]
+[4:03:13 PM:322] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1196]
+[4:03:13 PM:571] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1197]
+[4:03:13 PM:921] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1198]
+[4:03:14 PM:204] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1199]
+[4:03:14 PM:477] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1200]
+[4:03:14 PM:721] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1201]
+[4:03:14 PM:988] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1202]
+[4:03:15 PM:256] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1203]
+[4:03:15 PM:521] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1204]
+[4:03:15 PM:804] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1205]
+[4:03:16 PM:138] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1206]
+[4:03:16 PM:446] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1207]
+[4:03:16 PM:740] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1208]
+[4:03:17 PM:022] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1209]
+[4:03:17 PM:322] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1210]
+[4:03:17 PM:610] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1211]
+[4:03:17 PM:857] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1212]
+[4:03:18 PM:221] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1213]
+[4:03:18 PM:492] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1214]
+[4:03:18 PM:788] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1215]
+[4:03:19 PM:088] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1216]
+[4:03:19 PM:355] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1217]
+[4:03:19 PM:655] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1218]
+[4:03:19 PM:922] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1219]
+[4:03:20 PM:271] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1220]
+[4:03:20 PM:605] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1221]
+[4:03:20 PM:888] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1222]
+[4:03:21 PM:141] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1223]
+[4:03:21 PM:404] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1224]
+[4:03:21 PM:671] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1225]
+[4:03:21 PM:937] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1226]
+[4:03:22 PM:288] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1227]
+[4:03:22 PM:523] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1228]
+[4:03:22 PM:804] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1229]
+[4:03:23 PM:054] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1230]
+[4:03:23 PM:325] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1231]
+[4:03:23 PM:605] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1232]
+[4:03:23 PM:905] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1233]
+[4:03:24 PM:221] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1234]
+[4:03:24 PM:489] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1235]
+[4:03:24 PM:771] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1236]
+[4:03:25 PM:105] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1237]
+[4:03:25 PM:404] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1238]
+[4:03:25 PM:705] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1239]
+[4:03:25 PM:971] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1240]
+[4:03:26 PM:309] Spell_C::CastSpell(1463, 0, 0x353A14, 0) [1241]
+[4:03:26 PM:472] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.InvalidOperationException: Cannot run injection routines while not in game! (Crash Prevention)
+   at Styx.StyxWoW.Call[T](UInt32 address, CallingConvention callingConvention, Object[] args)
+   at Styx.StyxWoW.smethod_2[T](UInt32 address, CallingConvention callingConvention, Object[] args)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.GetReactionTowards(WoWUnit otherUnit)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_MyReaction()
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_IsFriendly()
+   at Bots.BGBuddy.BGBuddy.BgTargeting.Class271.method_0(WoWUnit u)
+   at System.Linq.Enumerable.WhereListIterator`1.MoveNext()
+   at System.Linq.Buffer`1..ctor(IEnumerable`1 source)
+   at System.Linq.OrderedEnumerable`1.<GetEnumerator>d__0.MoveNext()
+   at System.Linq.Enumerable.Count[TSource](IEnumerable`1 source)
+   at Bots.BGBuddy.BGBuddy.BgTargeting.smethod_9(WoWUnit target)
+   at Bots.BGBuddy.BGBuddy.BgTargeting.DefaultTargetWeight(List`1 units)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[4:03:26 PM:473] Cleared POI - Reason Player Died
+[4:03:26 PM:473] Cleared POI
+[4:03:26 PM:481] System.InvalidOperationException: Cannot run injection routines while not in game! (Crash Prevention)
+   at Styx.StyxWoW.Call[T](UInt32 address, CallingConvention callingConvention, Object[] args)
+   at Styx.WoWInternals.WoWObjects.WoWPartyMember.smethod_1(UInt64 guid)
+   at Styx.WoWInternals.WoWObjects.WoWPartyMember..ctor(UInt64 guid, Boolean isPartyMember)
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_RaidMemberInfos()
+   at Singular.Helpers.Group.get_Tanks() in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Group.cs:line 40
+   at Singular.Helpers.Group.get_MeIsTank() in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Group.cs:line 18
+   at Singular.SingularRoutine.Pulse() in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\SingularRoutine.cs:line 147
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[4:03:26 PM:482] Not in game
+[4:03:27 PM:750] Stop called!
+[4:03:29 PM:334] Wow exited, Honorbuddy stopped!
+[4:03:29 PM:334] Not in game
+[4:03:37 PM:757] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   at BlueMagic.ExecutorRand.GrabFrame()
+   at Styx.Logic.BehaviorTree.TreeRoot.Stop()

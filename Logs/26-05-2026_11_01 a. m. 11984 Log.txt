@@ -1,0 +1,1412 @@
+[11:01:37 a. m.:128] Logging in...
+[11:01:37 a. m.:501] Logged into local server
+[11:01:37 a. m.:867] Attached to WoW with ID 36032
+[11:01:37 a. m.:957] Honorbuddy v2.0.0.5999 started!
+[11:01:37 a. m.:957] Using WoW with process ID 36032
+[11:01:37 a. m.:957] Platform: Microsoft Windows NT 6.2.9200.0
+[11:01:37 a. m.:957] Executable Path: D:\HB elmer\HB elmer 4.3.4\Honorbuddy.exe
+[11:01:37 a. m.:967] Character is a level 2 BloodElf Mage
+[11:01:37 a. m.:967] Current zone is Bosque Canción Eterna
+[11:01:37 a. m.:978] New bot added!: ArchaeologyBuddy
+[11:01:38 a. m.:146] [Instancebuddy]: ----------------------------------------------------------------------
+[11:01:38 a. m.:150] [Instancebuddy]: Currently supported tanking dungeons :
+[11:01:38 a. m.:150] [Instancebuddy]: (This list will update itself automatically)
+[11:01:38 a. m.:150] [Instancebuddy]: 
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[11:01:38 a. m.:150] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[11:01:38 a. m.:150] [Instancebuddy]: ----------------------------------------------------------------------
+[11:01:38 a. m.:647] New bot added!: Instancebuddy
+[11:01:38 a. m.:652] New bot added!: BGBuddy
+[11:01:38 a. m.:779] New bot added!: DungeonBuddy
+[11:01:38 a. m.:796] New bot added!: Gatherbuddy2
+[11:01:38 a. m.:799] New bot added!: Grind Bot
+[11:01:38 a. m.:801] New bot added!: Questing
+[11:01:38 a. m.:819] New bot added!: Mixed Mode
+[11:01:38 a. m.:821] New bot added!: PartyBot
+[11:01:40 a. m.:231] H: 47-8D-48-B1-EF-C4-AB-91-0A-D5-56-4D-0C-2E-0B-38-B5-92-49-A6
+[11:01:40 a. m.:231] V: 2.0.0.5999
+[11:01:40 a. m.:232] New bot added!: Combat Bot
+[11:01:40 a. m.:232] New bot added!: Vitalic Bot
+[11:01:40 a. m.:232] New bot added!: AutoAngler
+[11:01:40 a. m.:232] New bot added!: LazyRaider
+[11:01:40 a. m.:232] New bot added!: MrFishIt [1.0.5]
+[11:01:40 a. m.:232] New bot added!: ProfessionBuddy
+[11:01:40 a. m.:244] MeshesFolderPath: C:\Users\Oriel\AppData\Local\HonorbuddyMeshes
+[11:01:40 a. m.:244] KillBetweenHotspots: True
+[11:01:40 a. m.:244] AdvancedSettingsMode: False
+[11:01:40 a. m.:244] LogoutForInactivity: True
+[11:01:40 a. m.:244] LogoutInactivityTimer: 10
+[11:01:40 a. m.:244] LogoutInactivityUseForceQuit: False
+[11:01:40 a. m.:244] ProfileDebuggingMode: False
+[11:01:40 a. m.:244] FoodAmount: 0
+[11:01:40 a. m.:244] DrinkAmount: 0
+[11:01:40 a. m.:244] EnabledPlugins:
+[11:01:40 a. m.:244]     Bug Submitter
+[11:01:40 a. m.:244]     Refreshment Detection
+[11:01:40 a. m.:244]     Talented
+[11:01:40 a. m.:244] FormLocationX: -32008
+[11:01:40 a. m.:244] FormLocationY: -32031
+[11:01:40 a. m.:244] FormWidth: 396
+[11:01:40 a. m.:244] FormHeight: 302
+[11:01:40 a. m.:244] SelectedBotIndex: 13
+[11:01:40 a. m.:244] UseFlightPaths: False
+[11:01:40 a. m.:244] FindMountAutomatically: False
+[11:01:40 a. m.:244] UseRandomMount: False
+[11:01:40 a. m.:244] FoodName: 58268
+[11:01:40 a. m.:244] DrinkName: 58257
+[11:01:40 a. m.:244] MountName: 61447
+[11:01:40 a. m.:244] FlyingMountName: 93326
+[11:01:40 a. m.:244] LootMobs: True
+[11:01:40 a. m.:244] SkinMobs: False
+[11:01:40 a. m.:244] NinjaSkin: False
+[11:01:40 a. m.:245] LootChests: True
+[11:01:40 a. m.:245] HarvestMinerals: False
+[11:01:40 a. m.:245] HarvestHerbs: False
+[11:01:40 a. m.:245] UseMount: False
+[11:01:40 a. m.:245] PullDistance: 25
+[11:01:40 a. m.:245] LootRadius: 45
+[11:01:40 a. m.:245] FindVendorsAutomatically: False
+[11:01:40 a. m.:245] TrainNewSkills: True
+[11:01:40 a. m.:245] LearnFlightPaths: False
+[11:01:40 a. m.:245] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[11:01:40 a. m.:245] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[11:01:40 a. m.:245] MountDistance: 75
+[11:01:40 a. m.:245] RessAtSpiritHealers: False
+[11:01:40 a. m.:245] GroundMountFarmingMode: False
+[11:01:40 a. m.:245] FoodAmount: 0
+[11:01:40 a. m.:245] DrinkAmount: 0
+[11:01:40 a. m.:245] FormLocationX: -32008
+[11:01:40 a. m.:245] FormLocationY: -32031
+[11:01:40 a. m.:245] SelectedBotIndex: 13
+[11:01:40 a. m.:245] UseFlightPaths: False
+[11:01:40 a. m.:245] FindMountAutomatically: False
+[11:01:40 a. m.:245] UseRandomMount: False
+[11:01:40 a. m.:245] FoodName: 58268
+[11:01:40 a. m.:245] DrinkName: 58257
+[11:01:40 a. m.:245] MountName: 61447
+[11:01:40 a. m.:245] LootMobs: True
+[11:01:40 a. m.:245] SkinMobs: False
+[11:01:40 a. m.:245] NinjaSkin: False
+[11:01:40 a. m.:245] LootChests: True
+[11:01:40 a. m.:245] HarvestMinerals: False
+[11:01:40 a. m.:245] HarvestHerbs: False
+[11:01:40 a. m.:245] UseMount: False
+[11:01:40 a. m.:245] PullDistance: 25
+[11:01:40 a. m.:245] LootRadius: 45
+[11:01:40 a. m.:245] FindVendorsAutomatically: False
+[11:01:40 a. m.:245] TrainNewSkills: True
+[11:01:40 a. m.:245] LearnFlightPaths: False
+[11:01:40 a. m.:245] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[11:01:40 a. m.:245] MountDistance: 75
+[11:01:40 a. m.:245] RessAtSpiritHealers: False
+[11:01:40 a. m.:245] Please wait a few seconds while Honorbuddy initializes.
+[11:01:40 a. m.:245] Activity: Initializing.
+[11:01:40 a. m.:245] Activity: Loading memory management & tables
+[11:01:40 a. m.:267] Activity: Loading Spells
+[11:01:40 a. m.:276] Activity: Initializing Spell Manager
+[11:01:40 a. m.:290] Activity: Initializing Plugins
+[11:01:40 a. m.:303] 
+[11:01:40 a. m.:860] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[11:01:40 a. m.:861] Ignore this exception
+[11:01:41 a. m.:595] [WeightSet] Selected weight set: Mage-Arcane
+[11:01:42 a. m.:048] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:01:42 a. m.:048] ItemForAura: Active1=True
+[11:01:42 a. m.:048] ItemForAura: Active2=True
+[11:01:42 a. m.:048] ItemForAura: Active3=True
+[11:01:42 a. m.:048] ItemForAura: Active4=True
+[11:01:42 a. m.:048] ItemForAura: Active5=True
+[11:01:42 a. m.:048] ItemForAura: Active6=True
+[11:01:42 a. m.:048] ItemForAura: Item1=58165
+[11:01:42 a. m.:048] ItemForAura: Item2=38619
+[11:01:42 a. m.:048] ItemForAura: Item3=38512
+[11:01:42 a. m.:048] ItemForAura: Item4=38622
+[11:01:42 a. m.:048] ItemForAura: Item5=38623
+[11:01:42 a. m.:048] ItemForAura: Item6=38624
+[11:01:42 a. m.:048] ItemForAura: Aura1=79651
+[11:01:42 a. m.:048] ItemForAura: Aura2=54178
+[11:01:42 a. m.:048] ItemForAura: Aura3=54176
+[11:01:42 a. m.:048] ItemForAura: Aura4=51623
+[11:01:42 a. m.:048] ItemForAura: Aura5=51623
+[11:01:42 a. m.:048] ItemForAura: Aura6=51623
+[11:01:42 a. m.:048] ItemForAura: Quest11=0
+[11:01:42 a. m.:048] ItemForAura: Quest21=0
+[11:01:42 a. m.:048] ItemForAura: Quest31=0
+[11:01:42 a. m.:048] ItemForAura: Quest41=0
+[11:01:42 a. m.:048] ItemForAura: Quest51=0
+[11:01:42 a. m.:048] ItemForAura: Quest61=0
+[11:01:42 a. m.:048] ItemForAura: Quest12=0
+[11:01:42 a. m.:048] ItemForAura: Quest22=0
+[11:01:42 a. m.:048] ItemForAura: Quest32=0
+[11:01:42 a. m.:048] ItemForAura: Quest42=0
+[11:01:42 a. m.:048] ItemForAura: Quest52=0
+[11:01:42 a. m.:048] ItemForAura: Quest62=0
+[11:01:42 a. m.:048] ItemForAura: Quest13=0
+[11:01:42 a. m.:048] ItemForAura: Quest23=0
+[11:01:42 a. m.:048] ItemForAura: Quest33=0
+[11:01:42 a. m.:048] ItemForAura: Quest43=0
+[11:01:42 a. m.:048] ItemForAura: Quest53=0
+[11:01:42 a. m.:048] ItemForAura: Quest63=0
+[11:01:42 a. m.:048] ItemForAura: Combat1=False
+[11:01:42 a. m.:048] ItemForAura: Combat2=False
+[11:01:42 a. m.:048] ItemForAura: Combat3=False
+[11:01:42 a. m.:048] ItemForAura: Combat4=False
+[11:01:42 a. m.:048] ItemForAura: Combat5=False
+[11:01:42 a. m.:048] ItemForAura: Combat6=False
+[11:01:42 a. m.:048] ItemForAura - Questhelper - Version 2.0 Loaded.
+[11:01:42 a. m.:048] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:01:42 a. m.:048] ItemForAura: Active1=True
+[11:01:42 a. m.:048] ItemForAura: Active2=True
+[11:01:42 a. m.:048] ItemForAura: Active3=True
+[11:01:42 a. m.:048] ItemForAura: Active4=True
+[11:01:42 a. m.:048] ItemForAura: Active5=True
+[11:01:42 a. m.:048] ItemForAura: Active6=True
+[11:01:42 a. m.:048] ItemForAura: Item1=58165
+[11:01:42 a. m.:048] ItemForAura: Item2=38619
+[11:01:42 a. m.:048] ItemForAura: Item3=38512
+[11:01:42 a. m.:048] ItemForAura: Item4=38622
+[11:01:42 a. m.:048] ItemForAura: Item5=38623
+[11:01:42 a. m.:048] ItemForAura: Item6=38624
+[11:01:42 a. m.:048] ItemForAura: Aura1=79651
+[11:01:42 a. m.:048] ItemForAura: Aura2=54178
+[11:01:42 a. m.:048] ItemForAura: Aura3=54176
+[11:01:42 a. m.:048] ItemForAura: Aura4=51623
+[11:01:42 a. m.:048] ItemForAura: Aura5=51623
+[11:01:42 a. m.:048] ItemForAura: Aura6=51623
+[11:01:42 a. m.:048] ItemForAura: Quest11=0
+[11:01:42 a. m.:048] ItemForAura: Quest21=0
+[11:01:42 a. m.:048] ItemForAura: Quest31=0
+[11:01:42 a. m.:048] ItemForAura: Quest41=0
+[11:01:42 a. m.:048] ItemForAura: Quest51=0
+[11:01:42 a. m.:048] ItemForAura: Quest61=0
+[11:01:42 a. m.:048] ItemForAura: Quest12=0
+[11:01:42 a. m.:048] ItemForAura: Quest22=0
+[11:01:42 a. m.:048] ItemForAura: Quest32=0
+[11:01:42 a. m.:048] ItemForAura: Quest42=0
+[11:01:42 a. m.:048] ItemForAura: Quest52=0
+[11:01:42 a. m.:048] ItemForAura: Quest62=0
+[11:01:42 a. m.:048] ItemForAura: Quest13=0
+[11:01:42 a. m.:048] ItemForAura: Quest23=0
+[11:01:42 a. m.:048] ItemForAura: Quest33=0
+[11:01:42 a. m.:048] ItemForAura: Quest43=0
+[11:01:42 a. m.:048] ItemForAura: Quest53=0
+[11:01:42 a. m.:048] ItemForAura: Quest63=0
+[11:01:42 a. m.:048] ItemForAura: Combat1=False
+[11:01:42 a. m.:048] ItemForAura: Combat2=False
+[11:01:42 a. m.:048] ItemForAura: Combat3=False
+[11:01:42 a. m.:048] ItemForAura: Combat4=False
+[11:01:42 a. m.:048] ItemForAura: Combat5=False
+[11:01:42 a. m.:048] ItemForAura: Combat6=False
+[11:01:42 a. m.:780] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:01:42 a. m.:780] ItemForAura: Active1=True
+[11:01:42 a. m.:780] ItemForAura: Active2=True
+[11:01:42 a. m.:780] ItemForAura: Active3=True
+[11:01:42 a. m.:780] ItemForAura: Active4=True
+[11:01:42 a. m.:780] ItemForAura: Active5=True
+[11:01:42 a. m.:780] ItemForAura: Active6=True
+[11:01:42 a. m.:780] ItemForAura: Item1=58165
+[11:01:42 a. m.:780] ItemForAura: Item2=38619
+[11:01:42 a. m.:780] ItemForAura: Item3=38512
+[11:01:42 a. m.:780] ItemForAura: Item4=38622
+[11:01:42 a. m.:780] ItemForAura: Item5=38623
+[11:01:42 a. m.:780] ItemForAura: Item6=38624
+[11:01:42 a. m.:780] ItemForAura: Aura1=79651
+[11:01:42 a. m.:780] ItemForAura: Aura2=54178
+[11:01:42 a. m.:780] ItemForAura: Aura3=54176
+[11:01:42 a. m.:780] ItemForAura: Aura4=51623
+[11:01:42 a. m.:780] ItemForAura: Aura5=51623
+[11:01:42 a. m.:780] ItemForAura: Aura6=51623
+[11:01:42 a. m.:780] ItemForAura: Quest11=0
+[11:01:42 a. m.:780] ItemForAura: Quest21=0
+[11:01:42 a. m.:780] ItemForAura: Quest31=0
+[11:01:42 a. m.:780] ItemForAura: Quest41=0
+[11:01:42 a. m.:780] ItemForAura: Quest51=0
+[11:01:42 a. m.:780] ItemForAura: Quest61=0
+[11:01:42 a. m.:780] ItemForAura: Quest12=0
+[11:01:42 a. m.:780] ItemForAura: Quest22=0
+[11:01:42 a. m.:780] ItemForAura: Quest32=0
+[11:01:42 a. m.:780] ItemForAura: Quest42=0
+[11:01:42 a. m.:780] ItemForAura: Quest52=0
+[11:01:42 a. m.:780] ItemForAura: Quest62=0
+[11:01:42 a. m.:780] ItemForAura: Quest13=0
+[11:01:42 a. m.:780] ItemForAura: Quest23=0
+[11:01:42 a. m.:780] ItemForAura: Quest33=0
+[11:01:42 a. m.:780] ItemForAura: Quest43=0
+[11:01:42 a. m.:780] ItemForAura: Quest53=0
+[11:01:42 a. m.:780] ItemForAura: Quest63=0
+[11:01:42 a. m.:780] ItemForAura: Combat1=False
+[11:01:42 a. m.:780] ItemForAura: Combat2=False
+[11:01:42 a. m.:780] ItemForAura: Combat3=False
+[11:01:42 a. m.:780] ItemForAura: Combat4=False
+[11:01:42 a. m.:780] ItemForAura: Combat5=False
+[11:01:42 a. m.:780] ItemForAura: Combat6=False
+[11:01:42 a. m.:780] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:01:42 a. m.:780] ItemForAura: Active1=True
+[11:01:42 a. m.:780] ItemForAura: Active2=True
+[11:01:42 a. m.:780] ItemForAura: Active3=True
+[11:01:42 a. m.:780] ItemForAura: Active4=True
+[11:01:42 a. m.:780] ItemForAura: Active5=True
+[11:01:42 a. m.:780] ItemForAura: Active6=True
+[11:01:42 a. m.:780] ItemForAura: Item1=58165
+[11:01:42 a. m.:780] ItemForAura: Item2=38619
+[11:01:42 a. m.:780] ItemForAura: Item3=38512
+[11:01:42 a. m.:780] ItemForAura: Item4=38622
+[11:01:42 a. m.:780] ItemForAura: Item5=38623
+[11:01:42 a. m.:780] ItemForAura: Item6=38624
+[11:01:42 a. m.:780] ItemForAura: Aura1=79651
+[11:01:42 a. m.:780] ItemForAura: Aura2=54178
+[11:01:42 a. m.:780] ItemForAura: Aura3=54176
+[11:01:42 a. m.:780] ItemForAura: Aura4=51623
+[11:01:42 a. m.:780] ItemForAura: Aura5=51623
+[11:01:42 a. m.:780] ItemForAura: Aura6=51623
+[11:01:42 a. m.:780] ItemForAura: Quest11=0
+[11:01:42 a. m.:780] ItemForAura: Quest21=0
+[11:01:42 a. m.:780] ItemForAura: Quest31=0
+[11:01:42 a. m.:780] ItemForAura: Quest41=0
+[11:01:42 a. m.:780] ItemForAura: Quest51=0
+[11:01:42 a. m.:780] ItemForAura: Quest61=0
+[11:01:42 a. m.:780] ItemForAura: Quest12=0
+[11:01:42 a. m.:780] ItemForAura: Quest22=0
+[11:01:42 a. m.:780] ItemForAura: Quest32=0
+[11:01:42 a. m.:780] ItemForAura: Quest42=0
+[11:01:42 a. m.:780] ItemForAura: Quest52=0
+[11:01:42 a. m.:780] ItemForAura: Quest62=0
+[11:01:42 a. m.:780] ItemForAura: Quest13=0
+[11:01:42 a. m.:780] ItemForAura: Quest23=0
+[11:01:42 a. m.:780] ItemForAura: Quest33=0
+[11:01:42 a. m.:780] ItemForAura: Quest43=0
+[11:01:42 a. m.:780] ItemForAura: Quest53=0
+[11:01:42 a. m.:780] ItemForAura: Quest63=0
+[11:01:42 a. m.:780] ItemForAura: Combat1=False
+[11:01:42 a. m.:780] ItemForAura: Combat2=False
+[11:01:42 a. m.:780] ItemForAura: Combat3=False
+[11:01:42 a. m.:780] ItemForAura: Combat4=False
+[11:01:42 a. m.:780] ItemForAura: Combat5=False
+[11:01:42 a. m.:780] ItemForAura: Combat6=False
+[11:01:43 a. m.:127] Activity: Initializing Navigator
+[11:01:43 a. m.:127] Activity: Initializing Blackspot Manager
+[11:01:43 a. m.:135] Activity: Initializing Battlegrounds
+[11:01:43 a. m.:136] Activity: Initializing Flight Paths
+[11:01:43 a. m.:199] Activity: Initializing Routines
+[11:01:43 a. m.:201] Building spell book
+[11:01:43 a. m.:202] Spell book built
+[11:01:43 a. m.:211] Compiling D:\HB elmer\HB elmer 4.3.4\CustomClasses\ShamWOW
+[11:01:43 a. m.:799] Compiling D:\HB elmer\HB elmer 4.3.4\CustomClasses\Singular
+[11:01:44 a. m.:195] Activity: Initialization complete
+[11:01:44 a. m.:196] Initialization complete.
+[11:01:44 a. m.:196] Activity: Honorbuddy Startup Complete
+[11:01:44 a. m.:230] Downloaded tilemap Expansion01
+[11:01:44 a. m.:232] Changed tilemap to Expansion01, Tiled: True
+[11:01:44 a. m.:369] Changing current profile to [H - Quest] 1-5 Blood Elf [Kick]
+[11:01:44 a. m.:373] Starting the bot!
+[11:01:44 a. m.:407] Changing current profile to [H - Quest] 1-5 Blood Elf [Kick]
+[11:01:44 a. m.:899] Chose Singular v2 $Revision: 649 $ as your combat class!
+[11:01:44 a. m.:899] [Singular] Starting Singular v2.0.0.0
+[11:01:44 a. m.:899] [Singular] Determining talent spec.
+[11:01:44 a. m.:943] [Singular] Current spec is  Lowbie
+[11:01:44 a. m.:945] [Singular-DEBUG] Creating Combat behavior.
+[11:01:44 a. m.:946] [Singular] Building method list
+[11:01:44 a. m.:950] [Singular] Added 426 methods
+[11:01:44 a. m.:951] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[11:01:44 a. m.:951] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[11:01:44 a. m.:982] [Singular-DEBUG] Creating Pull behavior.
+[11:01:44 a. m.:982] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[11:01:44 a. m.:982] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[11:01:44 a. m.:983] [Singular-DEBUG] Creating Rest behavior.
+[11:01:44 a. m.:984] [Singular] Using default rest behavior.
+[11:01:44 a. m.:985] [Singular-DEBUG] Creating CombatBuffs behavior.
+[11:01:44 a. m.:986] [Singular-DEBUG] Creating Heal behavior.
+[11:01:44 a. m.:987] [Singular-DEBUG] Creating PullBuffs behavior.
+[11:01:44 a. m.:988] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[11:01:44 a. m.:989] [Singular-DEBUG] CreateMageBuffs is a match!
+[11:01:44 a. m.:989] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[11:01:44 a. m.:990] [Singular] Behaviors created!
+[11:01:45 a. m.:042] [Singular-DEBUG] Attached combat log
+[11:01:45 a. m.:242] Cleared POI
+[11:01:45 a. m.:243] Cleared POI - Reason Starting up
+[11:01:45 a. m.:243] Cleared POI
+[11:01:49 a. m.:679] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:49 a. m.:767] Activity: Loading Tile/s
+[11:01:49 a. m.:768] Loading Expansion01_43_12
+[11:01:49 a. m.:915] Compiling quest behavior from 'D:\HB elmer\HB elmer 4.3.4\Quest Behaviors\UserSettings.cs'
+[11:01:50 a. m.:196] Picking up Medidas extremas : 8326
+[11:01:50 a. m.:196] Goal: Picking up Medidas extremas
+[11:01:50 a. m.:276] Goal: Goal: Collect Collera de lince x 8
+[11:01:50 a. m.:295] Activity: Loading Tile/s
+[11:01:50 a. m.:295] Loading Expansion01_44_12
+[11:01:50 a. m.:324] Activity: Moving to hotspot
+[11:02:09 a. m.:637] Activity: Moving towards Springpaw Cub
+[11:02:12 a. m.:538] Activity: Setting Springpaw Cub at 23 yards as your target
+[11:02:13 a. m.:498] [Singular-DEBUG] Switched targets!
+[11:02:13 a. m.:498] [Singular-DEBUG] Melee Distance: 5
+[11:02:13 a. m.:498] [Singular-DEBUG] Health: 42
+[11:02:13 a. m.:498] [Singular-DEBUG] Level: 1
+[11:02:13 a. m.:499] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:02:13 a. m.:890] [Singular] Casting Fireball on Springpaw Cub
+[11:02:13 a. m.:891] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [1]
+[11:02:14 a. m.:023] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:15 a. m.:394] [Singular] Casting Fireball on Springpaw Cub
+[11:02:15 a. m.:394] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [2]
+[11:02:15 a. m.:526] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:15 a. m.:594] [Singular] Casting Fireball on Springpaw Cub
+[11:02:15 a. m.:594] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [3]
+[11:02:15 a. m.:729] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:16 a. m.:901] [Singular] Casting Fireball on Springpaw Cub
+[11:02:16 a. m.:901] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [4]
+[11:02:17 a. m.:002] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:17 a. m.:036] [Singular] Casting Fireball on Springpaw Cub
+[11:02:17 a. m.:036] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [5]
+[11:02:17 a. m.:136] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:17 a. m.:170] [Singular] Casting Fireball on Springpaw Cub
+[11:02:17 a. m.:171] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [6]
+[11:02:17 a. m.:270] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:17 a. m.:305] [Singular] Casting Fireball on Springpaw Cub
+[11:02:17 a. m.:306] Spell_C::CastSpell(133, 0, 0xF1303C060000050B, 0) [7]
+[11:02:17 a. m.:406] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:19 a. m.:048] Cleared POI - Reason POI is dead from Combat
+[11:02:19 a. m.:048] Cleared POI
+[11:02:19 a. m.:192] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:02:19 a. m.:324] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:19 a. m.:522] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:20 a. m.:246] InteractDebug:281890168
+[11:02:20 a. m.:257] Interact Done:281890168
+[11:02:20 a. m.:707] Looting Springpaw Cub Guid:0xF1303C060000050B
+[11:02:20 a. m.:793] Cleared POI - Reason Waiting for loot flag
+[11:02:20 a. m.:793] Cleared POI
+[11:02:21 a. m.:705] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:21 a. m.:710] Activity: Moving towards Springpaw Cub
+[11:02:26 a. m.:260] Activity: Setting Springpaw Cub at 23 yards as your target
+[11:02:27 a. m.:934] [Singular-DEBUG] Switched targets!
+[11:02:27 a. m.:934] [Singular-DEBUG] Melee Distance: 5
+[11:02:27 a. m.:934] [Singular-DEBUG] Health: 42
+[11:02:27 a. m.:934] [Singular-DEBUG] Level: 1
+[11:02:27 a. m.:934] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:02:28 a. m.:574] [Singular] Casting Fireball on Springpaw Cub
+[11:02:28 a. m.:574] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [8]
+[11:02:28 a. m.:706] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:30 a. m.:080] [Singular] Casting Fireball on Springpaw Cub
+[11:02:30 a. m.:081] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [9]
+[11:02:30 a. m.:214] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:30 a. m.:281] [Singular] Casting Fireball on Springpaw Cub
+[11:02:30 a. m.:281] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [10]
+[11:02:30 a. m.:416] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:31 a. m.:956] [Singular] Casting Fireball on Springpaw Cub
+[11:02:31 a. m.:956] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [11]
+[11:02:32 a. m.:057] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:32 a. m.:093] [Singular] Casting Fireball on Springpaw Cub
+[11:02:32 a. m.:093] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [12]
+[11:02:32 a. m.:190] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:32 a. m.:226] [Singular] Casting Fireball on Springpaw Cub
+[11:02:32 a. m.:226] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [13]
+[11:02:32 a. m.:323] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:32 a. m.:360] [Singular] Casting Fireball on Springpaw Cub
+[11:02:32 a. m.:360] Spell_C::CastSpell(133, 0, 0xF1303C0600000509, 0) [14]
+[11:02:32 a. m.:458] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:34 a. m.:277] Cleared POI - Reason POI is dead from Combat
+[11:02:34 a. m.:277] Cleared POI
+[11:02:34 a. m.:437] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:02:34 a. m.:570] InteractDebug:281849568
+[11:02:34 a. m.:600] Interact Done:281849568
+[11:02:35 a. m.:034] Looting Springpaw Cub Guid:0xF1303C0600000509
+[11:02:35 a. m.:132] Cleared POI - Reason Waiting for loot flag
+[11:02:35 a. m.:132] Cleared POI
+[11:02:35 a. m.:968] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:35 a. m.:972] Activity: Moving towards Springpaw Cub
+[11:02:37 a. m.:913] Activity: Setting Springpaw Cub at 24 yards as your target
+[11:02:38 a. m.:217] [Singular-DEBUG] Switched targets!
+[11:02:38 a. m.:217] [Singular-DEBUG] Melee Distance: 5
+[11:02:38 a. m.:217] [Singular-DEBUG] Health: 42
+[11:02:38 a. m.:217] [Singular-DEBUG] Level: 1
+[11:02:38 a. m.:217] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:02:38 a. m.:616] [Singular] Casting Fireball on Springpaw Cub
+[11:02:38 a. m.:617] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [15]
+[11:02:38 a. m.:754] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:39 a. m.:994] [Singular] Casting Fireball on Springpaw Cub
+[11:02:39 a. m.:994] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [16]
+[11:02:40 a. m.:127] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:40 a. m.:195] [Singular] Casting Fireball on Springpaw Cub
+[11:02:40 a. m.:195] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [17]
+[11:02:40 a. m.:363] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:41 a. m.:506] [Singular] Casting Fireball on Springpaw Cub
+[11:02:41 a. m.:507] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [18]
+[11:02:41 a. m.:605] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:41 a. m.:638] [Singular] Casting Fireball on Springpaw Cub
+[11:02:41 a. m.:639] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [19]
+[11:02:41 a. m.:736] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:41 a. m.:771] [Singular] Casting Fireball on Springpaw Cub
+[11:02:41 a. m.:772] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [20]
+[11:02:41 a. m.:909] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:41 a. m.:943] [Singular] Casting Fireball on Springpaw Cub
+[11:02:41 a. m.:943] Spell_C::CastSpell(133, 0, 0xF1303C060000050A, 0) [21]
+[11:02:42 a. m.:039] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:44 a. m.:120] Cleared POI - Reason POI is dead from Combat
+[11:02:44 a. m.:120] Cleared POI
+[11:02:44 a. m.:258] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:02:44 a. m.:391] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:44 a. m.:591] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:44 a. m.:593] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:44 a. m.:724] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:44 a. m.:726] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:44 a. m.:857] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:44 a. m.:860] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:44 a. m.:991] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:44 a. m.:993] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:45 a. m.:123] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:45 a. m.:125] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:45 a. m.:294] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:45 a. m.:296] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:45 a. m.:428] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:46 a. m.:186] InteractDebug:281861168
+[11:02:46 a. m.:198] Interact Done:281861168
+[11:02:46 a. m.:641] Looting Springpaw Cub Guid:0xF1303C060000050A
+[11:02:46 a. m.:738] Cleared POI - Reason Waiting for loot flag
+[11:02:46 a. m.:738] Cleared POI
+[11:02:47 a. m.:648] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:47 a. m.:651] Activity: Moving towards Springpaw Cub
+[11:02:49 a. m.:019] Activity: Setting Springpaw Cub at 24 yards as your target
+[11:02:49 a. m.:290] [Singular-DEBUG] Switched targets!
+[11:02:49 a. m.:290] [Singular-DEBUG] Melee Distance: 5
+[11:02:49 a. m.:290] [Singular-DEBUG] Health: 42
+[11:02:49 a. m.:290] [Singular-DEBUG] Level: 1
+[11:02:49 a. m.:290] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:02:49 a. m.:690] [Singular] Casting Fireball on Springpaw Cub
+[11:02:49 a. m.:690] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [22]
+[11:02:49 a. m.:824] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:51 a. m.:064] [Singular] Casting Fireball on Springpaw Cub
+[11:02:51 a. m.:064] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [23]
+[11:02:51 a. m.:199] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:51 a. m.:265] [Singular] Casting Fireball on Springpaw Cub
+[11:02:51 a. m.:265] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [24]
+[11:02:51 a. m.:400] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:51 a. m.:467] [Singular] Casting Fireball on Springpaw Cub
+[11:02:51 a. m.:467] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [25]
+[11:02:51 a. m.:566] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:52 a. m.:709] [Singular] Casting Fireball on Springpaw Cub
+[11:02:52 a. m.:709] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [26]
+[11:02:52 a. m.:806] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:52 a. m.:841] [Singular] Casting Fireball on Springpaw Cub
+[11:02:52 a. m.:841] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [27]
+[11:02:52 a. m.:939] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:52 a. m.:974] [Singular] Casting Fireball on Springpaw Cub
+[11:02:52 a. m.:974] Spell_C::CastSpell(133, 0, 0xF1303C0600000506, 0) [28]
+[11:02:53 a. m.:072] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:55 a. m.:429] Cleared POI - Reason POI is dead from Combat
+[11:02:55 a. m.:429] Cleared POI
+[11:02:55 a. m.:586] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:02:55 a. m.:724] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:55 a. m.:921] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:55 a. m.:923] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:060] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:062] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:190] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:192] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:324] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:327] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:457] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:458] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:590] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:592] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:726] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:728] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:861] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:863] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:56 a. m.:996] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:56 a. m.:998] Moving to Type: Loot, Name: Springpaw Cub
+[11:02:57 a. m.:127] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:57 a. m.:885] InteractDebug:281965568
+[11:02:57 a. m.:892] Interact Done:281965568
+[11:02:58 a. m.:233] Looting Springpaw Cub Guid:0xF1303C0600000506
+[11:02:58 a. m.:332] Cleared POI - Reason Waiting for loot flag
+[11:02:58 a. m.:332] Cleared POI
+[11:02:59 a. m.:165] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:02:59 a. m.:168] Activity: Moving towards Springpaw Cub
+[11:02:59 a. m.:534] Activity: Setting Springpaw Cub at 24 yards as your target
+[11:02:59 a. m.:804] [Singular-DEBUG] Switched targets!
+[11:02:59 a. m.:804] [Singular-DEBUG] Melee Distance: 5
+[11:02:59 a. m.:804] [Singular-DEBUG] Health: 42
+[11:02:59 a. m.:804] [Singular-DEBUG] Level: 1
+[11:02:59 a. m.:805] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:03:00 a. m.:203] [Singular] Casting Fireball on Springpaw Cub
+[11:03:00 a. m.:203] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [29]
+[11:03:00 a. m.:337] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:01 a. m.:613] [Singular] Casting Fireball on Springpaw Cub
+[11:03:01 a. m.:614] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [30]
+[11:03:01 a. m.:746] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:01 a. m.:814] [Singular] Casting Fireball on Springpaw Cub
+[11:03:01 a. m.:814] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [31]
+[11:03:01 a. m.:951] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:03 a. m.:125] [Singular] Casting Fireball on Springpaw Cub
+[11:03:03 a. m.:125] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [32]
+[11:03:03 a. m.:224] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:03 a. m.:258] [Singular] Casting Fireball on Springpaw Cub
+[11:03:03 a. m.:258] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [33]
+[11:03:03 a. m.:356] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:03 a. m.:392] [Singular] Casting Fireball on Springpaw Cub
+[11:03:03 a. m.:392] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [34]
+[11:03:03 a. m.:492] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:03 a. m.:525] [Singular] Casting Fireball on Springpaw Cub
+[11:03:03 a. m.:525] Spell_C::CastSpell(133, 0, 0xF1303C060000050C, 0) [35]
+[11:03:03 a. m.:623] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:05 a. m.:665] Cleared POI - Reason POI is dead from Combat
+[11:03:05 a. m.:665] Cleared POI
+[11:03:05 a. m.:806] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:03:05 a. m.:938] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:139] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:142] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:272] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:274] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:405] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:406] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:538] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:542] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:673] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:675] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:805] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:807] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:06 a. m.:941] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:06 a. m.:944] Moving to Type: Loot, Name: Springpaw Cub
+[11:03:07 a. m.:078] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:07 a. m.:825] InteractDebug:282110568
+[11:03:07 a. m.:842] Interact Done:282110568
+[11:03:08 a. m.:345] Looting Springpaw Cub Guid:0xF1303C060000050C
+[11:03:08 a. m.:442] Cleared POI - Reason Waiting for loot flag
+[11:03:08 a. m.:442] Cleared POI
+[11:03:09 a. m.:284] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:09 a. m.:291] Goal: Turning in Medidas extremas
+[11:03:09 a. m.:317] Changed POI to:Type: QuestTurnIn
+[11:03:09 a. m.:455] Moving to Type: QuestTurnIn
+[11:03:09 a. m.:653] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:09 a. m.:656] Moving to Type: QuestTurnIn
+[11:03:09 a. m.:788] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:03:09 a. m.:790] Moving to Type: QuestTurnIn
+[11:03:12 a. m.:548] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[11:03:12 a. m.:548] Ignore this exception
+[11:03:13 a. m.:746] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:13 a. m.:746] ItemForAura: Active1=True
+[11:03:13 a. m.:746] ItemForAura: Active2=True
+[11:03:13 a. m.:746] ItemForAura: Active3=True
+[11:03:13 a. m.:746] ItemForAura: Active4=True
+[11:03:13 a. m.:746] ItemForAura: Active5=True
+[11:03:13 a. m.:746] ItemForAura: Active6=True
+[11:03:13 a. m.:746] ItemForAura: Item1=58165
+[11:03:13 a. m.:746] ItemForAura: Item2=38619
+[11:03:13 a. m.:746] ItemForAura: Item3=38512
+[11:03:13 a. m.:746] ItemForAura: Item4=38622
+[11:03:13 a. m.:746] ItemForAura: Item5=38623
+[11:03:13 a. m.:746] ItemForAura: Item6=38624
+[11:03:13 a. m.:746] ItemForAura: Aura1=79651
+[11:03:13 a. m.:746] ItemForAura: Aura2=54178
+[11:03:13 a. m.:746] ItemForAura: Aura3=54176
+[11:03:13 a. m.:746] ItemForAura: Aura4=51623
+[11:03:13 a. m.:746] ItemForAura: Aura5=51623
+[11:03:13 a. m.:746] ItemForAura: Aura6=51623
+[11:03:13 a. m.:746] ItemForAura: Quest11=0
+[11:03:13 a. m.:746] ItemForAura: Quest21=0
+[11:03:13 a. m.:746] ItemForAura: Quest31=0
+[11:03:13 a. m.:746] ItemForAura: Quest41=0
+[11:03:13 a. m.:746] ItemForAura: Quest51=0
+[11:03:13 a. m.:746] ItemForAura: Quest61=0
+[11:03:13 a. m.:746] ItemForAura: Quest12=0
+[11:03:13 a. m.:746] ItemForAura: Quest22=0
+[11:03:13 a. m.:746] ItemForAura: Quest32=0
+[11:03:13 a. m.:746] ItemForAura: Quest42=0
+[11:03:13 a. m.:746] ItemForAura: Quest52=0
+[11:03:13 a. m.:746] ItemForAura: Quest62=0
+[11:03:13 a. m.:746] ItemForAura: Quest13=0
+[11:03:13 a. m.:746] ItemForAura: Quest23=0
+[11:03:13 a. m.:746] ItemForAura: Quest33=0
+[11:03:13 a. m.:746] ItemForAura: Quest43=0
+[11:03:13 a. m.:746] ItemForAura: Quest53=0
+[11:03:13 a. m.:746] ItemForAura: Quest63=0
+[11:03:13 a. m.:746] ItemForAura: Combat1=False
+[11:03:13 a. m.:746] ItemForAura: Combat2=False
+[11:03:13 a. m.:746] ItemForAura: Combat3=False
+[11:03:13 a. m.:746] ItemForAura: Combat4=False
+[11:03:13 a. m.:746] ItemForAura: Combat5=False
+[11:03:13 a. m.:746] ItemForAura: Combat6=False
+[11:03:13 a. m.:746] ItemForAura - Questhelper - Version 2.0 Loaded.
+[11:03:13 a. m.:746] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:13 a. m.:747] ItemForAura: Active1=True
+[11:03:13 a. m.:747] ItemForAura: Active2=True
+[11:03:13 a. m.:747] ItemForAura: Active3=True
+[11:03:13 a. m.:747] ItemForAura: Active4=True
+[11:03:13 a. m.:747] ItemForAura: Active5=True
+[11:03:13 a. m.:747] ItemForAura: Active6=True
+[11:03:13 a. m.:747] ItemForAura: Item1=58165
+[11:03:13 a. m.:747] ItemForAura: Item2=38619
+[11:03:13 a. m.:747] ItemForAura: Item3=38512
+[11:03:13 a. m.:747] ItemForAura: Item4=38622
+[11:03:13 a. m.:747] ItemForAura: Item5=38623
+[11:03:13 a. m.:747] ItemForAura: Item6=38624
+[11:03:13 a. m.:747] ItemForAura: Aura1=79651
+[11:03:13 a. m.:747] ItemForAura: Aura2=54178
+[11:03:13 a. m.:747] ItemForAura: Aura3=54176
+[11:03:13 a. m.:747] ItemForAura: Aura4=51623
+[11:03:13 a. m.:747] ItemForAura: Aura5=51623
+[11:03:13 a. m.:747] ItemForAura: Aura6=51623
+[11:03:13 a. m.:747] ItemForAura: Quest11=0
+[11:03:13 a. m.:747] ItemForAura: Quest21=0
+[11:03:13 a. m.:747] ItemForAura: Quest31=0
+[11:03:13 a. m.:747] ItemForAura: Quest41=0
+[11:03:13 a. m.:747] ItemForAura: Quest51=0
+[11:03:13 a. m.:747] ItemForAura: Quest61=0
+[11:03:13 a. m.:747] ItemForAura: Quest12=0
+[11:03:13 a. m.:747] ItemForAura: Quest22=0
+[11:03:13 a. m.:747] ItemForAura: Quest32=0
+[11:03:13 a. m.:747] ItemForAura: Quest42=0
+[11:03:13 a. m.:747] ItemForAura: Quest52=0
+[11:03:13 a. m.:747] ItemForAura: Quest62=0
+[11:03:13 a. m.:747] ItemForAura: Quest13=0
+[11:03:13 a. m.:747] ItemForAura: Quest23=0
+[11:03:13 a. m.:747] ItemForAura: Quest33=0
+[11:03:13 a. m.:747] ItemForAura: Quest43=0
+[11:03:13 a. m.:747] ItemForAura: Quest53=0
+[11:03:13 a. m.:747] ItemForAura: Quest63=0
+[11:03:13 a. m.:747] ItemForAura: Combat1=False
+[11:03:13 a. m.:747] ItemForAura: Combat2=False
+[11:03:13 a. m.:747] ItemForAura: Combat3=False
+[11:03:13 a. m.:747] ItemForAura: Combat4=False
+[11:03:13 a. m.:747] ItemForAura: Combat5=False
+[11:03:13 a. m.:747] ItemForAura: Combat6=False
+[11:03:14 a. m.:537] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:14 a. m.:537] ItemForAura: Active1=True
+[11:03:14 a. m.:537] ItemForAura: Active2=True
+[11:03:14 a. m.:537] ItemForAura: Active3=True
+[11:03:14 a. m.:537] ItemForAura: Active4=True
+[11:03:14 a. m.:537] ItemForAura: Active5=True
+[11:03:14 a. m.:537] ItemForAura: Active6=True
+[11:03:14 a. m.:537] ItemForAura: Item1=58165
+[11:03:14 a. m.:537] ItemForAura: Item2=38619
+[11:03:14 a. m.:537] ItemForAura: Item3=38512
+[11:03:14 a. m.:537] ItemForAura: Item4=38622
+[11:03:14 a. m.:537] ItemForAura: Item5=38623
+[11:03:14 a. m.:537] ItemForAura: Item6=38624
+[11:03:14 a. m.:537] ItemForAura: Aura1=79651
+[11:03:14 a. m.:537] ItemForAura: Aura2=54178
+[11:03:14 a. m.:537] ItemForAura: Aura3=54176
+[11:03:14 a. m.:537] ItemForAura: Aura4=51623
+[11:03:14 a. m.:537] ItemForAura: Aura5=51623
+[11:03:14 a. m.:537] ItemForAura: Aura6=51623
+[11:03:14 a. m.:537] ItemForAura: Quest11=0
+[11:03:14 a. m.:537] ItemForAura: Quest21=0
+[11:03:14 a. m.:537] ItemForAura: Quest31=0
+[11:03:14 a. m.:537] ItemForAura: Quest41=0
+[11:03:14 a. m.:537] ItemForAura: Quest51=0
+[11:03:14 a. m.:537] ItemForAura: Quest61=0
+[11:03:14 a. m.:537] ItemForAura: Quest12=0
+[11:03:14 a. m.:537] ItemForAura: Quest22=0
+[11:03:14 a. m.:537] ItemForAura: Quest32=0
+[11:03:14 a. m.:537] ItemForAura: Quest42=0
+[11:03:14 a. m.:537] ItemForAura: Quest52=0
+[11:03:14 a. m.:537] ItemForAura: Quest62=0
+[11:03:14 a. m.:537] ItemForAura: Quest13=0
+[11:03:14 a. m.:537] ItemForAura: Quest23=0
+[11:03:14 a. m.:537] ItemForAura: Quest33=0
+[11:03:14 a. m.:537] ItemForAura: Quest43=0
+[11:03:14 a. m.:537] ItemForAura: Quest53=0
+[11:03:14 a. m.:537] ItemForAura: Quest63=0
+[11:03:14 a. m.:537] ItemForAura: Combat1=False
+[11:03:14 a. m.:537] ItemForAura: Combat2=False
+[11:03:14 a. m.:537] ItemForAura: Combat3=False
+[11:03:14 a. m.:537] ItemForAura: Combat4=False
+[11:03:14 a. m.:537] ItemForAura: Combat5=False
+[11:03:14 a. m.:537] ItemForAura: Combat6=False
+[11:03:14 a. m.:537] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:14 a. m.:537] ItemForAura: Active1=True
+[11:03:14 a. m.:537] ItemForAura: Active2=True
+[11:03:14 a. m.:537] ItemForAura: Active3=True
+[11:03:14 a. m.:537] ItemForAura: Active4=True
+[11:03:14 a. m.:537] ItemForAura: Active5=True
+[11:03:14 a. m.:537] ItemForAura: Active6=True
+[11:03:14 a. m.:537] ItemForAura: Item1=58165
+[11:03:14 a. m.:537] ItemForAura: Item2=38619
+[11:03:14 a. m.:537] ItemForAura: Item3=38512
+[11:03:14 a. m.:537] ItemForAura: Item4=38622
+[11:03:14 a. m.:537] ItemForAura: Item5=38623
+[11:03:14 a. m.:537] ItemForAura: Item6=38624
+[11:03:14 a. m.:537] ItemForAura: Aura1=79651
+[11:03:14 a. m.:537] ItemForAura: Aura2=54178
+[11:03:14 a. m.:537] ItemForAura: Aura3=54176
+[11:03:14 a. m.:537] ItemForAura: Aura4=51623
+[11:03:14 a. m.:537] ItemForAura: Aura5=51623
+[11:03:14 a. m.:537] ItemForAura: Aura6=51623
+[11:03:14 a. m.:537] ItemForAura: Quest11=0
+[11:03:14 a. m.:537] ItemForAura: Quest21=0
+[11:03:14 a. m.:537] ItemForAura: Quest31=0
+[11:03:14 a. m.:537] ItemForAura: Quest41=0
+[11:03:14 a. m.:537] ItemForAura: Quest51=0
+[11:03:14 a. m.:537] ItemForAura: Quest61=0
+[11:03:14 a. m.:537] ItemForAura: Quest12=0
+[11:03:14 a. m.:537] ItemForAura: Quest22=0
+[11:03:14 a. m.:537] ItemForAura: Quest32=0
+[11:03:14 a. m.:537] ItemForAura: Quest42=0
+[11:03:14 a. m.:537] ItemForAura: Quest52=0
+[11:03:14 a. m.:537] ItemForAura: Quest62=0
+[11:03:14 a. m.:537] ItemForAura: Quest13=0
+[11:03:14 a. m.:537] ItemForAura: Quest23=0
+[11:03:14 a. m.:537] ItemForAura: Quest33=0
+[11:03:14 a. m.:537] ItemForAura: Quest43=0
+[11:03:14 a. m.:537] ItemForAura: Quest53=0
+[11:03:14 a. m.:537] ItemForAura: Quest63=0
+[11:03:14 a. m.:537] ItemForAura: Combat1=False
+[11:03:14 a. m.:537] ItemForAura: Combat2=False
+[11:03:14 a. m.:537] ItemForAura: Combat3=False
+[11:03:14 a. m.:537] ItemForAura: Combat4=False
+[11:03:14 a. m.:537] ItemForAura: Combat5=False
+[11:03:14 a. m.:537] ItemForAura: Combat6=False
+[11:03:14 a. m.:966] Moving to Type: QuestTurnIn
+[11:03:18 a. m.:526] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[11:03:18 a. m.:526] Ignore this exception
+[11:03:20 a. m.:316] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:20 a. m.:316] ItemForAura: Active1=True
+[11:03:20 a. m.:316] ItemForAura: Active2=True
+[11:03:20 a. m.:316] ItemForAura: Active3=True
+[11:03:20 a. m.:316] ItemForAura: Active4=True
+[11:03:20 a. m.:316] ItemForAura: Active5=True
+[11:03:20 a. m.:316] ItemForAura: Active6=True
+[11:03:20 a. m.:316] ItemForAura: Item1=58165
+[11:03:20 a. m.:316] ItemForAura: Item2=38619
+[11:03:20 a. m.:316] ItemForAura: Item3=38512
+[11:03:20 a. m.:316] ItemForAura: Item4=38622
+[11:03:20 a. m.:316] ItemForAura: Item5=38623
+[11:03:20 a. m.:316] ItemForAura: Item6=38624
+[11:03:20 a. m.:316] ItemForAura: Aura1=79651
+[11:03:20 a. m.:316] ItemForAura: Aura2=54178
+[11:03:20 a. m.:316] ItemForAura: Aura3=54176
+[11:03:20 a. m.:316] ItemForAura: Aura4=51623
+[11:03:20 a. m.:316] ItemForAura: Aura5=51623
+[11:03:20 a. m.:316] ItemForAura: Aura6=51623
+[11:03:20 a. m.:316] ItemForAura: Quest11=0
+[11:03:20 a. m.:316] ItemForAura: Quest21=0
+[11:03:20 a. m.:316] ItemForAura: Quest31=0
+[11:03:20 a. m.:316] ItemForAura: Quest41=0
+[11:03:20 a. m.:316] ItemForAura: Quest51=0
+[11:03:20 a. m.:316] ItemForAura: Quest61=0
+[11:03:20 a. m.:316] ItemForAura: Quest12=0
+[11:03:20 a. m.:316] ItemForAura: Quest22=0
+[11:03:20 a. m.:316] ItemForAura: Quest32=0
+[11:03:20 a. m.:316] ItemForAura: Quest42=0
+[11:03:20 a. m.:316] ItemForAura: Quest52=0
+[11:03:20 a. m.:316] ItemForAura: Quest62=0
+[11:03:20 a. m.:316] ItemForAura: Quest13=0
+[11:03:20 a. m.:316] ItemForAura: Quest23=0
+[11:03:20 a. m.:316] ItemForAura: Quest33=0
+[11:03:20 a. m.:316] ItemForAura: Quest43=0
+[11:03:20 a. m.:316] ItemForAura: Quest53=0
+[11:03:20 a. m.:316] ItemForAura: Quest63=0
+[11:03:20 a. m.:316] ItemForAura: Combat1=False
+[11:03:20 a. m.:316] ItemForAura: Combat2=False
+[11:03:20 a. m.:316] ItemForAura: Combat3=False
+[11:03:20 a. m.:316] ItemForAura: Combat4=False
+[11:03:20 a. m.:316] ItemForAura: Combat5=False
+[11:03:20 a. m.:316] ItemForAura: Combat6=False
+[11:03:20 a. m.:316] ItemForAura - Questhelper - Version 2.0 Loaded.
+[11:03:20 a. m.:317] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:20 a. m.:318] ItemForAura: Active1=True
+[11:03:20 a. m.:318] ItemForAura: Active2=True
+[11:03:20 a. m.:318] ItemForAura: Active3=True
+[11:03:20 a. m.:318] ItemForAura: Active4=True
+[11:03:20 a. m.:318] ItemForAura: Active5=True
+[11:03:20 a. m.:318] ItemForAura: Active6=True
+[11:03:20 a. m.:318] ItemForAura: Item1=58165
+[11:03:20 a. m.:318] ItemForAura: Item2=38619
+[11:03:20 a. m.:318] ItemForAura: Item3=38512
+[11:03:20 a. m.:318] ItemForAura: Item4=38622
+[11:03:20 a. m.:318] ItemForAura: Item5=38623
+[11:03:20 a. m.:318] ItemForAura: Item6=38624
+[11:03:20 a. m.:318] ItemForAura: Aura1=79651
+[11:03:20 a. m.:318] ItemForAura: Aura2=54178
+[11:03:20 a. m.:318] ItemForAura: Aura3=54176
+[11:03:20 a. m.:318] ItemForAura: Aura4=51623
+[11:03:20 a. m.:318] ItemForAura: Aura5=51623
+[11:03:20 a. m.:318] ItemForAura: Aura6=51623
+[11:03:20 a. m.:318] ItemForAura: Quest11=0
+[11:03:20 a. m.:318] ItemForAura: Quest21=0
+[11:03:20 a. m.:318] ItemForAura: Quest31=0
+[11:03:20 a. m.:318] ItemForAura: Quest41=0
+[11:03:20 a. m.:318] ItemForAura: Quest51=0
+[11:03:20 a. m.:318] ItemForAura: Quest61=0
+[11:03:20 a. m.:318] ItemForAura: Quest12=0
+[11:03:20 a. m.:318] ItemForAura: Quest22=0
+[11:03:20 a. m.:318] ItemForAura: Quest32=0
+[11:03:20 a. m.:318] ItemForAura: Quest42=0
+[11:03:20 a. m.:318] ItemForAura: Quest52=0
+[11:03:20 a. m.:318] ItemForAura: Quest62=0
+[11:03:20 a. m.:318] ItemForAura: Quest13=0
+[11:03:20 a. m.:318] ItemForAura: Quest23=0
+[11:03:20 a. m.:318] ItemForAura: Quest33=0
+[11:03:20 a. m.:318] ItemForAura: Quest43=0
+[11:03:20 a. m.:318] ItemForAura: Quest53=0
+[11:03:20 a. m.:318] ItemForAura: Quest63=0
+[11:03:20 a. m.:318] ItemForAura: Combat1=False
+[11:03:20 a. m.:318] ItemForAura: Combat2=False
+[11:03:20 a. m.:318] ItemForAura: Combat3=False
+[11:03:20 a. m.:318] ItemForAura: Combat4=False
+[11:03:20 a. m.:319] ItemForAura: Combat5=False
+[11:03:20 a. m.:319] ItemForAura: Combat6=False
+[11:03:21 a. m.:162] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:21 a. m.:162] ItemForAura: Active1=True
+[11:03:21 a. m.:162] ItemForAura: Active2=True
+[11:03:21 a. m.:162] ItemForAura: Active3=True
+[11:03:21 a. m.:162] ItemForAura: Active4=True
+[11:03:21 a. m.:162] ItemForAura: Active5=True
+[11:03:21 a. m.:162] ItemForAura: Active6=True
+[11:03:21 a. m.:162] ItemForAura: Item1=58165
+[11:03:21 a. m.:162] ItemForAura: Item2=38619
+[11:03:21 a. m.:162] ItemForAura: Item3=38512
+[11:03:21 a. m.:162] ItemForAura: Item4=38622
+[11:03:21 a. m.:162] ItemForAura: Item5=38623
+[11:03:21 a. m.:162] ItemForAura: Item6=38624
+[11:03:21 a. m.:162] ItemForAura: Aura1=79651
+[11:03:21 a. m.:162] ItemForAura: Aura2=54178
+[11:03:21 a. m.:162] ItemForAura: Aura3=54176
+[11:03:21 a. m.:162] ItemForAura: Aura4=51623
+[11:03:21 a. m.:162] ItemForAura: Aura5=51623
+[11:03:21 a. m.:162] ItemForAura: Aura6=51623
+[11:03:21 a. m.:162] ItemForAura: Quest11=0
+[11:03:21 a. m.:162] ItemForAura: Quest21=0
+[11:03:21 a. m.:162] ItemForAura: Quest31=0
+[11:03:21 a. m.:162] ItemForAura: Quest41=0
+[11:03:21 a. m.:162] ItemForAura: Quest51=0
+[11:03:21 a. m.:162] ItemForAura: Quest61=0
+[11:03:21 a. m.:162] ItemForAura: Quest12=0
+[11:03:21 a. m.:162] ItemForAura: Quest22=0
+[11:03:21 a. m.:162] ItemForAura: Quest32=0
+[11:03:21 a. m.:162] ItemForAura: Quest42=0
+[11:03:21 a. m.:162] ItemForAura: Quest52=0
+[11:03:21 a. m.:162] ItemForAura: Quest62=0
+[11:03:21 a. m.:162] ItemForAura: Quest13=0
+[11:03:21 a. m.:162] ItemForAura: Quest23=0
+[11:03:21 a. m.:162] ItemForAura: Quest33=0
+[11:03:21 a. m.:162] ItemForAura: Quest43=0
+[11:03:21 a. m.:162] ItemForAura: Quest53=0
+[11:03:21 a. m.:162] ItemForAura: Quest63=0
+[11:03:21 a. m.:162] ItemForAura: Combat1=False
+[11:03:21 a. m.:162] ItemForAura: Combat2=False
+[11:03:21 a. m.:162] ItemForAura: Combat3=False
+[11:03:21 a. m.:162] ItemForAura: Combat4=False
+[11:03:21 a. m.:162] ItemForAura: Combat5=False
+[11:03:21 a. m.:162] ItemForAura: Combat6=False
+[11:03:21 a. m.:163] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:03:21 a. m.:163] ItemForAura: Active1=True
+[11:03:21 a. m.:163] ItemForAura: Active2=True
+[11:03:21 a. m.:163] ItemForAura: Active3=True
+[11:03:21 a. m.:163] ItemForAura: Active4=True
+[11:03:21 a. m.:163] ItemForAura: Active5=True
+[11:03:21 a. m.:163] ItemForAura: Active6=True
+[11:03:21 a. m.:163] ItemForAura: Item1=58165
+[11:03:21 a. m.:163] ItemForAura: Item2=38619
+[11:03:21 a. m.:163] ItemForAura: Item3=38512
+[11:03:21 a. m.:163] ItemForAura: Item4=38622
+[11:03:21 a. m.:163] ItemForAura: Item5=38623
+[11:03:21 a. m.:163] ItemForAura: Item6=38624
+[11:03:21 a. m.:163] ItemForAura: Aura1=79651
+[11:03:21 a. m.:163] ItemForAura: Aura2=54178
+[11:03:21 a. m.:163] ItemForAura: Aura3=54176
+[11:03:21 a. m.:163] ItemForAura: Aura4=51623
+[11:03:21 a. m.:163] ItemForAura: Aura5=51623
+[11:03:21 a. m.:163] ItemForAura: Aura6=51623
+[11:03:21 a. m.:163] ItemForAura: Quest11=0
+[11:03:21 a. m.:163] ItemForAura: Quest21=0
+[11:03:21 a. m.:163] ItemForAura: Quest31=0
+[11:03:21 a. m.:163] ItemForAura: Quest41=0
+[11:03:21 a. m.:163] ItemForAura: Quest51=0
+[11:03:21 a. m.:163] ItemForAura: Quest61=0
+[11:03:21 a. m.:163] ItemForAura: Quest12=0
+[11:03:21 a. m.:163] ItemForAura: Quest22=0
+[11:03:21 a. m.:163] ItemForAura: Quest32=0
+[11:03:21 a. m.:163] ItemForAura: Quest42=0
+[11:03:21 a. m.:163] ItemForAura: Quest52=0
+[11:03:21 a. m.:163] ItemForAura: Quest62=0
+[11:03:21 a. m.:163] ItemForAura: Quest13=0
+[11:03:21 a. m.:163] ItemForAura: Quest23=0
+[11:03:21 a. m.:163] ItemForAura: Quest33=0
+[11:03:21 a. m.:163] ItemForAura: Quest43=0
+[11:03:21 a. m.:163] ItemForAura: Quest53=0
+[11:03:21 a. m.:163] ItemForAura: Quest63=0
+[11:03:21 a. m.:163] ItemForAura: Combat1=False
+[11:03:21 a. m.:163] ItemForAura: Combat2=False
+[11:03:21 a. m.:163] ItemForAura: Combat3=False
+[11:03:21 a. m.:163] ItemForAura: Combat4=False
+[11:03:21 a. m.:163] ItemForAura: Combat5=False
+[11:03:21 a. m.:163] ItemForAura: Combat6=False
+[11:03:21 a. m.:617] Moving to Type: QuestTurnIn
+[11:03:28 a. m.:759] InteractDebug:275142912
+[11:03:28 a. m.:765] Interact Done:275142912
+[11:03:29 a. m.:155] [Singular-DEBUG] Switched targets!
+[11:03:29 a. m.:155] [Singular-DEBUG] Melee Distance: 5
+[11:03:29 a. m.:155] [Singular-DEBUG] Health: 100
+[11:03:29 a. m.:155] [Singular-DEBUG] Level: 5
+[11:03:31 a. m.:845] Choosing Brazales de alba.
+[11:03:32 a. m.:837] We leveled up! Checking if we need to switch profiles.
+[11:03:32 a. m.:837] New spells available at the trainer: Arcane Missiles [5143]
+[11:03:33 a. m.:691] Cleared POI - Reason Quest Completed #2
+[11:03:33 a. m.:691] Cleared POI
+[11:03:33 a. m.:785] Changed POI to:Type: Train, Name: Julia Sunstriker
+[11:03:33 a. m.:881] Moving to Type: Train, Name: Julia Sunstriker
+[11:03:42 a. m.:800] InteractDebug:281988768
+[11:03:42 a. m.:800] Interact Done:281988768
+[11:03:49 a. m.:252] InteractDebug:281988768
+[11:03:49 a. m.:268] Interact Done:281988768
+[11:03:55 a. m.:709] InteractDebug:281988768
+[11:03:55 a. m.:728] Interact Done:281988768
+[11:04:02 a. m.:104] InteractDebug:281988768
+[11:04:02 a. m.:106] Interact Done:281988768
+[11:04:03 a. m.:739] [Singular-DEBUG] Switched targets!
+[11:04:03 a. m.:739] [Singular-DEBUG] Melee Distance: 5
+[11:04:03 a. m.:739] [Singular-DEBUG] Health: 100
+[11:04:03 a. m.:739] [Singular-DEBUG] Level: 5
+[11:04:08 a. m.:271] InteractDebug:281988768
+[11:04:08 a. m.:273] Interact Done:281988768
+[11:04:14 a. m.:148] InteractDebug:281988768
+[11:04:14 a. m.:149] Interact Done:281988768
+[11:04:20 a. m.:076] InteractDebug:281988768
+[11:04:20 a. m.:078] Interact Done:281988768
+[11:04:26 a. m.:529] InteractDebug:281988768
+[11:04:26 a. m.:557] Interact Done:281988768
+[11:04:33 a. m.:018] InteractDebug:281988768
+[11:04:33 a. m.:046] Interact Done:281988768
+[11:04:39 a. m.:460] InteractDebug:281988768
+[11:04:39 a. m.:474] Interact Done:281988768
+[11:04:45 a. m.:955] InteractDebug:281988768
+[11:04:45 a. m.:972] Interact Done:281988768
+[11:04:51 a. m.:907] InteractDebug:281988768
+[11:04:51 a. m.:913] Interact Done:281988768
+[11:04:57 a. m.:859] InteractDebug:281988768
+[11:04:57 a. m.:864] Interact Done:281988768
+[11:05:04 a. m.:680] InteractDebug:281988768
+[11:05:04 a. m.:684] Interact Done:281988768
+[11:05:10 a. m.:944] InteractDebug:281988768
+[11:05:10 a. m.:972] Interact Done:281988768
+[11:05:17 a. m.:378] InteractDebug:281988768
+[11:05:17 a. m.:412] Interact Done:281988768
+[11:05:23 a. m.:912] InteractDebug:281988768
+[11:05:23 a. m.:943] Interact Done:281988768
+[11:05:30 a. m.:305] InteractDebug:281988768
+[11:05:30 a. m.:307] Interact Done:281988768
+[11:05:36 a. m.:696] InteractDebug:281988768
+[11:05:36 a. m.:728] Interact Done:281988768
+[11:05:43 a. m.:136] InteractDebug:281988768
+[11:05:43 a. m.:155] Interact Done:281988768
+[11:05:45 a. m.:970] [AutoEquip]: You have not selected a weapon style yet. Please open the configuration and check your settings.
+[11:05:49 a. m.:203] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[11:05:49 a. m.:203] Ignore this exception
+[11:05:50 a. m.:625] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:05:50 a. m.:625] ItemForAura: Active1=True
+[11:05:50 a. m.:625] ItemForAura: Active2=True
+[11:05:50 a. m.:625] ItemForAura: Active3=True
+[11:05:50 a. m.:625] ItemForAura: Active4=True
+[11:05:50 a. m.:625] ItemForAura: Active5=True
+[11:05:50 a. m.:625] ItemForAura: Active6=True
+[11:05:50 a. m.:625] ItemForAura: Item1=58165
+[11:05:50 a. m.:625] ItemForAura: Item2=38619
+[11:05:50 a. m.:625] ItemForAura: Item3=38512
+[11:05:50 a. m.:625] ItemForAura: Item4=38622
+[11:05:50 a. m.:625] ItemForAura: Item5=38623
+[11:05:50 a. m.:625] ItemForAura: Item6=38624
+[11:05:50 a. m.:625] ItemForAura: Aura1=79651
+[11:05:50 a. m.:625] ItemForAura: Aura2=54178
+[11:05:50 a. m.:625] ItemForAura: Aura3=54176
+[11:05:50 a. m.:625] ItemForAura: Aura4=51623
+[11:05:50 a. m.:625] ItemForAura: Aura5=51623
+[11:05:50 a. m.:625] ItemForAura: Aura6=51623
+[11:05:50 a. m.:625] ItemForAura: Quest11=0
+[11:05:50 a. m.:625] ItemForAura: Quest21=0
+[11:05:50 a. m.:625] ItemForAura: Quest31=0
+[11:05:50 a. m.:625] ItemForAura: Quest41=0
+[11:05:50 a. m.:625] ItemForAura: Quest51=0
+[11:05:50 a. m.:625] ItemForAura: Quest61=0
+[11:05:50 a. m.:625] ItemForAura: Quest12=0
+[11:05:50 a. m.:625] ItemForAura: Quest22=0
+[11:05:50 a. m.:625] ItemForAura: Quest32=0
+[11:05:50 a. m.:625] ItemForAura: Quest42=0
+[11:05:50 a. m.:625] ItemForAura: Quest52=0
+[11:05:50 a. m.:625] ItemForAura: Quest62=0
+[11:05:50 a. m.:625] ItemForAura: Quest13=0
+[11:05:50 a. m.:625] ItemForAura: Quest23=0
+[11:05:50 a. m.:625] ItemForAura: Quest33=0
+[11:05:50 a. m.:625] ItemForAura: Quest43=0
+[11:05:50 a. m.:625] ItemForAura: Quest53=0
+[11:05:50 a. m.:625] ItemForAura: Quest63=0
+[11:05:50 a. m.:625] ItemForAura: Combat1=False
+[11:05:50 a. m.:625] ItemForAura: Combat2=False
+[11:05:50 a. m.:625] ItemForAura: Combat3=False
+[11:05:50 a. m.:625] ItemForAura: Combat4=False
+[11:05:50 a. m.:625] ItemForAura: Combat5=False
+[11:05:50 a. m.:625] ItemForAura: Combat6=False
+[11:05:50 a. m.:625] ItemForAura - Questhelper - Version 2.0 Loaded.
+[11:05:50 a. m.:625] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:05:50 a. m.:625] ItemForAura: Active1=True
+[11:05:50 a. m.:625] ItemForAura: Active2=True
+[11:05:50 a. m.:625] ItemForAura: Active3=True
+[11:05:50 a. m.:625] ItemForAura: Active4=True
+[11:05:50 a. m.:625] ItemForAura: Active5=True
+[11:05:50 a. m.:625] ItemForAura: Active6=True
+[11:05:50 a. m.:625] ItemForAura: Item1=58165
+[11:05:50 a. m.:625] ItemForAura: Item2=38619
+[11:05:50 a. m.:625] ItemForAura: Item3=38512
+[11:05:50 a. m.:625] ItemForAura: Item4=38622
+[11:05:50 a. m.:625] ItemForAura: Item5=38623
+[11:05:50 a. m.:625] ItemForAura: Item6=38624
+[11:05:50 a. m.:625] ItemForAura: Aura1=79651
+[11:05:50 a. m.:625] ItemForAura: Aura2=54178
+[11:05:50 a. m.:625] ItemForAura: Aura3=54176
+[11:05:50 a. m.:625] ItemForAura: Aura4=51623
+[11:05:50 a. m.:625] ItemForAura: Aura5=51623
+[11:05:50 a. m.:625] ItemForAura: Aura6=51623
+[11:05:50 a. m.:625] ItemForAura: Quest11=0
+[11:05:50 a. m.:625] ItemForAura: Quest21=0
+[11:05:50 a. m.:625] ItemForAura: Quest31=0
+[11:05:50 a. m.:625] ItemForAura: Quest41=0
+[11:05:50 a. m.:625] ItemForAura: Quest51=0
+[11:05:50 a. m.:625] ItemForAura: Quest61=0
+[11:05:50 a. m.:625] ItemForAura: Quest12=0
+[11:05:50 a. m.:625] ItemForAura: Quest22=0
+[11:05:50 a. m.:625] ItemForAura: Quest32=0
+[11:05:50 a. m.:625] ItemForAura: Quest42=0
+[11:05:50 a. m.:625] ItemForAura: Quest52=0
+[11:05:50 a. m.:625] ItemForAura: Quest62=0
+[11:05:50 a. m.:625] ItemForAura: Quest13=0
+[11:05:50 a. m.:625] ItemForAura: Quest23=0
+[11:05:50 a. m.:625] ItemForAura: Quest33=0
+[11:05:50 a. m.:625] ItemForAura: Quest43=0
+[11:05:50 a. m.:625] ItemForAura: Quest53=0
+[11:05:50 a. m.:625] ItemForAura: Quest63=0
+[11:05:50 a. m.:625] ItemForAura: Combat1=False
+[11:05:50 a. m.:625] ItemForAura: Combat2=False
+[11:05:50 a. m.:625] ItemForAura: Combat3=False
+[11:05:50 a. m.:625] ItemForAura: Combat4=False
+[11:05:50 a. m.:625] ItemForAura: Combat5=False
+[11:05:50 a. m.:625] ItemForAura: Combat6=False
+[11:05:51 a. m.:528] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:05:51 a. m.:528] ItemForAura: Active1=True
+[11:05:51 a. m.:528] ItemForAura: Active2=True
+[11:05:51 a. m.:528] ItemForAura: Active3=True
+[11:05:51 a. m.:528] ItemForAura: Active4=True
+[11:05:51 a. m.:528] ItemForAura: Active5=True
+[11:05:51 a. m.:528] ItemForAura: Active6=True
+[11:05:51 a. m.:528] ItemForAura: Item1=58165
+[11:05:51 a. m.:528] ItemForAura: Item2=38619
+[11:05:51 a. m.:528] ItemForAura: Item3=38512
+[11:05:51 a. m.:528] ItemForAura: Item4=38622
+[11:05:51 a. m.:528] ItemForAura: Item5=38623
+[11:05:51 a. m.:528] ItemForAura: Item6=38624
+[11:05:51 a. m.:528] ItemForAura: Aura1=79651
+[11:05:51 a. m.:528] ItemForAura: Aura2=54178
+[11:05:51 a. m.:528] ItemForAura: Aura3=54176
+[11:05:51 a. m.:528] ItemForAura: Aura4=51623
+[11:05:51 a. m.:528] ItemForAura: Aura5=51623
+[11:05:51 a. m.:528] ItemForAura: Aura6=51623
+[11:05:51 a. m.:528] ItemForAura: Quest11=0
+[11:05:51 a. m.:528] ItemForAura: Quest21=0
+[11:05:51 a. m.:528] ItemForAura: Quest31=0
+[11:05:51 a. m.:528] ItemForAura: Quest41=0
+[11:05:51 a. m.:528] ItemForAura: Quest51=0
+[11:05:51 a. m.:528] ItemForAura: Quest61=0
+[11:05:51 a. m.:528] ItemForAura: Quest12=0
+[11:05:51 a. m.:528] ItemForAura: Quest22=0
+[11:05:51 a. m.:528] ItemForAura: Quest32=0
+[11:05:51 a. m.:528] ItemForAura: Quest42=0
+[11:05:51 a. m.:528] ItemForAura: Quest52=0
+[11:05:51 a. m.:528] ItemForAura: Quest62=0
+[11:05:51 a. m.:528] ItemForAura: Quest13=0
+[11:05:51 a. m.:528] ItemForAura: Quest23=0
+[11:05:51 a. m.:528] ItemForAura: Quest33=0
+[11:05:51 a. m.:528] ItemForAura: Quest43=0
+[11:05:51 a. m.:528] ItemForAura: Quest53=0
+[11:05:51 a. m.:528] ItemForAura: Quest63=0
+[11:05:51 a. m.:528] ItemForAura: Combat1=False
+[11:05:51 a. m.:528] ItemForAura: Combat2=False
+[11:05:51 a. m.:528] ItemForAura: Combat3=False
+[11:05:51 a. m.:528] ItemForAura: Combat4=False
+[11:05:51 a. m.:528] ItemForAura: Combat5=False
+[11:05:51 a. m.:528] ItemForAura: Combat6=False
+[11:05:51 a. m.:529] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:05:51 a. m.:529] ItemForAura: Active1=True
+[11:05:51 a. m.:529] ItemForAura: Active2=True
+[11:05:51 a. m.:529] ItemForAura: Active3=True
+[11:05:51 a. m.:529] ItemForAura: Active4=True
+[11:05:51 a. m.:529] ItemForAura: Active5=True
+[11:05:51 a. m.:529] ItemForAura: Active6=True
+[11:05:51 a. m.:529] ItemForAura: Item1=58165
+[11:05:51 a. m.:529] ItemForAura: Item2=38619
+[11:05:51 a. m.:529] ItemForAura: Item3=38512
+[11:05:51 a. m.:529] ItemForAura: Item4=38622
+[11:05:51 a. m.:529] ItemForAura: Item5=38623
+[11:05:51 a. m.:529] ItemForAura: Item6=38624
+[11:05:51 a. m.:529] ItemForAura: Aura1=79651
+[11:05:51 a. m.:529] ItemForAura: Aura2=54178
+[11:05:51 a. m.:529] ItemForAura: Aura3=54176
+[11:05:51 a. m.:529] ItemForAura: Aura4=51623
+[11:05:51 a. m.:529] ItemForAura: Aura5=51623
+[11:05:51 a. m.:529] ItemForAura: Aura6=51623
+[11:05:51 a. m.:529] ItemForAura: Quest11=0
+[11:05:51 a. m.:529] ItemForAura: Quest21=0
+[11:05:51 a. m.:529] ItemForAura: Quest31=0
+[11:05:51 a. m.:529] ItemForAura: Quest41=0
+[11:05:51 a. m.:529] ItemForAura: Quest51=0
+[11:05:51 a. m.:529] ItemForAura: Quest61=0
+[11:05:51 a. m.:529] ItemForAura: Quest12=0
+[11:05:51 a. m.:529] ItemForAura: Quest22=0
+[11:05:51 a. m.:529] ItemForAura: Quest32=0
+[11:05:51 a. m.:529] ItemForAura: Quest42=0
+[11:05:51 a. m.:529] ItemForAura: Quest52=0
+[11:05:51 a. m.:529] ItemForAura: Quest62=0
+[11:05:51 a. m.:529] ItemForAura: Quest13=0
+[11:05:51 a. m.:529] ItemForAura: Quest23=0
+[11:05:51 a. m.:529] ItemForAura: Quest33=0
+[11:05:51 a. m.:529] ItemForAura: Quest43=0
+[11:05:51 a. m.:529] ItemForAura: Quest53=0
+[11:05:51 a. m.:529] ItemForAura: Quest63=0
+[11:05:51 a. m.:529] ItemForAura: Combat1=False
+[11:05:51 a. m.:529] ItemForAura: Combat2=False
+[11:05:51 a. m.:529] ItemForAura: Combat3=False
+[11:05:51 a. m.:529] ItemForAura: Combat4=False
+[11:05:51 a. m.:529] ItemForAura: Combat5=False
+[11:05:51 a. m.:529] ItemForAura: Combat6=False
+[11:05:52 a. m.:410] [AutoEquip]: You have not selected a weapon style yet. Please open the configuration and check your settings.
+[11:05:53 a. m.:386] InteractDebug:281988768
+[11:05:53 a. m.:413] Interact Done:281988768
+[11:05:59 a. m.:850] InteractDebug:281988768
+[11:05:59 a. m.:874] Interact Done:281988768
+[11:06:06 a. m.:298] InteractDebug:281988768
+[11:06:06 a. m.:299] Interact Done:281988768
+[11:06:12 a. m.:643] InteractDebug:281988768
+[11:06:12 a. m.:644] Interact Done:281988768
+[11:06:19 a. m.:087] InteractDebug:281988768
+[11:06:19 a. m.:112] Interact Done:281988768
+[11:06:25 a. m.:519] InteractDebug:281988768
+[11:06:25 a. m.:551] Interact Done:281988768
+[11:06:32 a. m.:050] InteractDebug:281988768
+[11:06:32 a. m.:077] Interact Done:281988768
+[11:06:38 a. m.:470] InteractDebug:281988768
+[11:06:38 a. m.:470] Interact Done:281988768
+[11:06:43 a. m.:394] [AutoEquip]: Equipping Waist "Fajín de vermis" into empty slot WaistSlot
+[11:06:44 a. m.:198] [AutoEquip]: Equipping Wrist "Brazales de alba" into empty slot WristSlot
+[11:06:45 a. m.:738] InteractDebug:281988768
+[11:06:45 a. m.:738] Interact Done:281988768
+[11:06:48 a. m.:257] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[11:06:48 a. m.:257] Ignore this exception
+[11:06:49 a. m.:819] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:06:49 a. m.:819] ItemForAura: Active1=True
+[11:06:49 a. m.:819] ItemForAura: Active2=True
+[11:06:49 a. m.:819] ItemForAura: Active3=True
+[11:06:49 a. m.:819] ItemForAura: Active4=True
+[11:06:49 a. m.:819] ItemForAura: Active5=True
+[11:06:49 a. m.:819] ItemForAura: Active6=True
+[11:06:49 a. m.:819] ItemForAura: Item1=58165
+[11:06:49 a. m.:819] ItemForAura: Item2=38619
+[11:06:49 a. m.:819] ItemForAura: Item3=38512
+[11:06:49 a. m.:819] ItemForAura: Item4=38622
+[11:06:49 a. m.:819] ItemForAura: Item5=38623
+[11:06:49 a. m.:819] ItemForAura: Item6=38624
+[11:06:49 a. m.:819] ItemForAura: Aura1=79651
+[11:06:49 a. m.:819] ItemForAura: Aura2=54178
+[11:06:49 a. m.:819] ItemForAura: Aura3=54176
+[11:06:49 a. m.:819] ItemForAura: Aura4=51623
+[11:06:49 a. m.:819] ItemForAura: Aura5=51623
+[11:06:49 a. m.:819] ItemForAura: Aura6=51623
+[11:06:49 a. m.:819] ItemForAura: Quest11=0
+[11:06:49 a. m.:819] ItemForAura: Quest21=0
+[11:06:49 a. m.:819] ItemForAura: Quest31=0
+[11:06:49 a. m.:819] ItemForAura: Quest41=0
+[11:06:49 a. m.:819] ItemForAura: Quest51=0
+[11:06:49 a. m.:819] ItemForAura: Quest61=0
+[11:06:49 a. m.:819] ItemForAura: Quest12=0
+[11:06:49 a. m.:819] ItemForAura: Quest22=0
+[11:06:49 a. m.:819] ItemForAura: Quest32=0
+[11:06:49 a. m.:819] ItemForAura: Quest42=0
+[11:06:49 a. m.:819] ItemForAura: Quest52=0
+[11:06:49 a. m.:819] ItemForAura: Quest62=0
+[11:06:49 a. m.:819] ItemForAura: Quest13=0
+[11:06:49 a. m.:819] ItemForAura: Quest23=0
+[11:06:49 a. m.:819] ItemForAura: Quest33=0
+[11:06:49 a. m.:819] ItemForAura: Quest43=0
+[11:06:49 a. m.:819] ItemForAura: Quest53=0
+[11:06:49 a. m.:819] ItemForAura: Quest63=0
+[11:06:49 a. m.:819] ItemForAura: Combat1=False
+[11:06:49 a. m.:819] ItemForAura: Combat2=False
+[11:06:49 a. m.:819] ItemForAura: Combat3=False
+[11:06:49 a. m.:819] ItemForAura: Combat4=False
+[11:06:49 a. m.:819] ItemForAura: Combat5=False
+[11:06:49 a. m.:819] ItemForAura: Combat6=False
+[11:06:49 a. m.:819] ItemForAura - Questhelper - Version 2.0 Loaded.
+[11:06:49 a. m.:819] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:06:49 a. m.:819] ItemForAura: Active1=True
+[11:06:49 a. m.:819] ItemForAura: Active2=True
+[11:06:49 a. m.:819] ItemForAura: Active3=True
+[11:06:49 a. m.:819] ItemForAura: Active4=True
+[11:06:49 a. m.:819] ItemForAura: Active5=True
+[11:06:49 a. m.:819] ItemForAura: Active6=True
+[11:06:49 a. m.:819] ItemForAura: Item1=58165
+[11:06:49 a. m.:819] ItemForAura: Item2=38619
+[11:06:49 a. m.:819] ItemForAura: Item3=38512
+[11:06:49 a. m.:819] ItemForAura: Item4=38622
+[11:06:49 a. m.:819] ItemForAura: Item5=38623
+[11:06:49 a. m.:819] ItemForAura: Item6=38624
+[11:06:49 a. m.:819] ItemForAura: Aura1=79651
+[11:06:49 a. m.:819] ItemForAura: Aura2=54178
+[11:06:49 a. m.:819] ItemForAura: Aura3=54176
+[11:06:49 a. m.:819] ItemForAura: Aura4=51623
+[11:06:49 a. m.:819] ItemForAura: Aura5=51623
+[11:06:49 a. m.:819] ItemForAura: Aura6=51623
+[11:06:49 a. m.:819] ItemForAura: Quest11=0
+[11:06:49 a. m.:819] ItemForAura: Quest21=0
+[11:06:49 a. m.:819] ItemForAura: Quest31=0
+[11:06:49 a. m.:821] ItemForAura: Quest41=0
+[11:06:49 a. m.:821] ItemForAura: Quest51=0
+[11:06:49 a. m.:821] ItemForAura: Quest61=0
+[11:06:49 a. m.:821] ItemForAura: Quest12=0
+[11:06:49 a. m.:821] ItemForAura: Quest22=0
+[11:06:49 a. m.:821] ItemForAura: Quest32=0
+[11:06:49 a. m.:821] ItemForAura: Quest42=0
+[11:06:49 a. m.:821] ItemForAura: Quest52=0
+[11:06:49 a. m.:821] ItemForAura: Quest62=0
+[11:06:49 a. m.:821] ItemForAura: Quest13=0
+[11:06:49 a. m.:821] ItemForAura: Quest23=0
+[11:06:49 a. m.:821] ItemForAura: Quest33=0
+[11:06:49 a. m.:821] ItemForAura: Quest43=0
+[11:06:49 a. m.:821] ItemForAura: Quest53=0
+[11:06:49 a. m.:821] ItemForAura: Quest63=0
+[11:06:49 a. m.:821] ItemForAura: Combat1=False
+[11:06:49 a. m.:821] ItemForAura: Combat2=False
+[11:06:49 a. m.:821] ItemForAura: Combat3=False
+[11:06:49 a. m.:821] ItemForAura: Combat4=False
+[11:06:49 a. m.:821] ItemForAura: Combat5=False
+[11:06:49 a. m.:821] ItemForAura: Combat6=False
+[11:06:51 a. m.:059] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:06:51 a. m.:059] ItemForAura: Active1=True
+[11:06:51 a. m.:059] ItemForAura: Active2=True
+[11:06:51 a. m.:059] ItemForAura: Active3=True
+[11:06:51 a. m.:059] ItemForAura: Active4=True
+[11:06:51 a. m.:059] ItemForAura: Active5=True
+[11:06:51 a. m.:059] ItemForAura: Active6=True
+[11:06:51 a. m.:059] ItemForAura: Item1=58165
+[11:06:51 a. m.:059] ItemForAura: Item2=38619
+[11:06:51 a. m.:059] ItemForAura: Item3=38512
+[11:06:51 a. m.:059] ItemForAura: Item4=38622
+[11:06:51 a. m.:059] ItemForAura: Item5=38623
+[11:06:51 a. m.:059] ItemForAura: Item6=38624
+[11:06:51 a. m.:059] ItemForAura: Aura1=79651
+[11:06:51 a. m.:059] ItemForAura: Aura2=54178
+[11:06:51 a. m.:059] ItemForAura: Aura3=54176
+[11:06:51 a. m.:059] ItemForAura: Aura4=51623
+[11:06:51 a. m.:059] ItemForAura: Aura5=51623
+[11:06:51 a. m.:059] ItemForAura: Aura6=51623
+[11:06:51 a. m.:059] ItemForAura: Quest11=0
+[11:06:51 a. m.:059] ItemForAura: Quest21=0
+[11:06:51 a. m.:059] ItemForAura: Quest31=0
+[11:06:51 a. m.:059] ItemForAura: Quest41=0
+[11:06:51 a. m.:059] ItemForAura: Quest51=0
+[11:06:51 a. m.:059] ItemForAura: Quest61=0
+[11:06:51 a. m.:059] ItemForAura: Quest12=0
+[11:06:51 a. m.:059] ItemForAura: Quest22=0
+[11:06:51 a. m.:059] ItemForAura: Quest32=0
+[11:06:51 a. m.:059] ItemForAura: Quest42=0
+[11:06:51 a. m.:059] ItemForAura: Quest52=0
+[11:06:51 a. m.:059] ItemForAura: Quest62=0
+[11:06:51 a. m.:059] ItemForAura: Quest13=0
+[11:06:51 a. m.:059] ItemForAura: Quest23=0
+[11:06:51 a. m.:059] ItemForAura: Quest33=0
+[11:06:51 a. m.:059] ItemForAura: Quest43=0
+[11:06:51 a. m.:059] ItemForAura: Quest53=0
+[11:06:51 a. m.:059] ItemForAura: Quest63=0
+[11:06:51 a. m.:059] ItemForAura: Combat1=False
+[11:06:51 a. m.:059] ItemForAura: Combat2=False
+[11:06:51 a. m.:059] ItemForAura: Combat3=False
+[11:06:51 a. m.:059] ItemForAura: Combat4=False
+[11:06:51 a. m.:059] ItemForAura: Combat5=False
+[11:06:51 a. m.:059] ItemForAura: Combat6=False
+[11:06:51 a. m.:059] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:06:51 a. m.:059] ItemForAura: Active1=True
+[11:06:51 a. m.:059] ItemForAura: Active2=True
+[11:06:51 a. m.:059] ItemForAura: Active3=True
+[11:06:51 a. m.:059] ItemForAura: Active4=True
+[11:06:51 a. m.:059] ItemForAura: Active5=True
+[11:06:51 a. m.:059] ItemForAura: Active6=True
+[11:06:51 a. m.:059] ItemForAura: Item1=58165
+[11:06:51 a. m.:059] ItemForAura: Item2=38619
+[11:06:51 a. m.:059] ItemForAura: Item3=38512
+[11:06:51 a. m.:059] ItemForAura: Item4=38622
+[11:06:51 a. m.:059] ItemForAura: Item5=38623
+[11:06:51 a. m.:059] ItemForAura: Item6=38624
+[11:06:51 a. m.:059] ItemForAura: Aura1=79651
+[11:06:51 a. m.:059] ItemForAura: Aura2=54178
+[11:06:51 a. m.:059] ItemForAura: Aura3=54176
+[11:06:51 a. m.:059] ItemForAura: Aura4=51623
+[11:06:51 a. m.:059] ItemForAura: Aura5=51623
+[11:06:51 a. m.:059] ItemForAura: Aura6=51623
+[11:06:51 a. m.:059] ItemForAura: Quest11=0
+[11:06:51 a. m.:059] ItemForAura: Quest21=0
+[11:06:51 a. m.:059] ItemForAura: Quest31=0
+[11:06:51 a. m.:059] ItemForAura: Quest41=0
+[11:06:51 a. m.:060] ItemForAura: Quest51=0
+[11:06:51 a. m.:060] ItemForAura: Quest61=0
+[11:06:51 a. m.:060] ItemForAura: Quest12=0
+[11:06:51 a. m.:060] ItemForAura: Quest22=0
+[11:06:51 a. m.:060] ItemForAura: Quest32=0
+[11:06:51 a. m.:060] ItemForAura: Quest42=0
+[11:06:51 a. m.:060] ItemForAura: Quest52=0
+[11:06:51 a. m.:060] ItemForAura: Quest62=0
+[11:06:51 a. m.:060] ItemForAura: Quest13=0
+[11:06:51 a. m.:060] ItemForAura: Quest23=0
+[11:06:51 a. m.:060] ItemForAura: Quest33=0
+[11:06:51 a. m.:060] ItemForAura: Quest43=0
+[11:06:51 a. m.:060] ItemForAura: Quest53=0
+[11:06:51 a. m.:060] ItemForAura: Quest63=0
+[11:06:51 a. m.:060] ItemForAura: Combat1=False
+[11:06:51 a. m.:060] ItemForAura: Combat2=False
+[11:06:51 a. m.:060] ItemForAura: Combat3=False
+[11:06:51 a. m.:060] ItemForAura: Combat4=False
+[11:06:51 a. m.:060] ItemForAura: Combat5=False
+[11:06:51 a. m.:060] ItemForAura: Combat6=False
+[11:06:52 a. m.:885] InteractDebug:281988768
+[11:06:52 a. m.:886] Interact Done:281988768
+[11:06:58 a. m.:767] InteractDebug:281988768
+[11:06:58 a. m.:769] Interact Done:281988768
+[11:07:02 a. m.:334] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.[](UInt32 )
+   en Styx.WoWInternals.WoWObjects.WoWObject.[](Int32 )
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en d:\HB elmer\HB elmer 4.3.4\Plugins\HBRelogHelper.cs:línea 161
+[11:07:03 a. m.:987] Moving to Type: Train, Name: Julia Sunstriker
+[11:07:03 a. m.:987] Unloading tiles!
+[11:07:03 a. m.:988] Activity: Loading Tile/s
+[11:07:03 a. m.:988] Loading Expansion01_43_12
+[11:07:04 a. m.:031] Loading Expansion01_44_12
+[11:07:08 a. m.:339] InteractDebug:281988768
+[11:07:08 a. m.:345] Interact Done:281988768
+[11:07:14 a. m.:238] InteractDebug:281988768
+[11:07:14 a. m.:241] Interact Done:281988768
+[11:07:20 a. m.:118] InteractDebug:281988768
+[11:07:20 a. m.:123] Interact Done:281988768
+[11:07:26 a. m.:604] InteractDebug:281988768
+[11:07:26 a. m.:610] Interact Done:281988768
+[11:07:32 a. m.:519] InteractDebug:281988768
+[11:07:32 a. m.:525] Interact Done:281988768
+[11:07:33 a. m.:558] Stopping the bot!
+[11:07:33 a. m.:558] Stop called!
+[11:07:43 a. m.:554] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()
+[11:07:44 a. m.:558] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+[11:07:44 a. m.:559] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.()
+   at Styx.Logic.BehaviorTree.TreeRoot.()
+[11:07:44 a. m.:559] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.()

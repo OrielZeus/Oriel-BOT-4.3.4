@@ -1,0 +1,388 @@
+[20:16:43:783] Logging in...
+[20:16:44:701] Logged into CodeDeception local server
+[20:16:45:120] Attached to WoW with ID 8976
+[20:16:45:161] Honorbuddy v2.0.0.5883 started!
+[20:16:45:161] Using WoW with process ID 8976
+[20:16:45:161] Platform: Microsoft Windows NT 6.2.9200.0
+[20:16:45:161] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[20:16:45:163] Character is a level 1 Troll Mage
+[20:16:45:164] Current zone is Durotar
+[20:16:45:172] New bot added!: ArchaeologyBuddy
+[20:16:45:353] [Instancebuddy]: ----------------------------------------------------------------------
+[20:16:45:355] [Instancebuddy]: Currently supported tanking dungeons :
+[20:16:45:355] [Instancebuddy]: (This list will update itself automatically)
+[20:16:45:355] [Instancebuddy]: 
+[20:16:45:355] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[20:16:45:355] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[20:16:45:355] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[20:16:45:355] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[20:16:45:355] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[20:16:45:355] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[20:16:45:355] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[20:16:45:355] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[20:16:45:355] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[20:16:45:355] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[20:16:45:355] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[20:16:45:355] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[20:16:45:355] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[20:16:45:355] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[20:16:45:355] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[20:16:45:355] [Instancebuddy]: ----------------------------------------------------------------------
+[20:16:45:594] New bot added!: Instancebuddy
+[20:16:45:597] New bot added!: BGBuddy
+[20:16:45:630] New bot added!: Gatherbuddy2
+[20:16:45:632] New bot added!: Grind Bot
+[20:16:45:634] New bot added!: Questing
+[20:16:45:637] New bot added!: Mixed Mode
+[20:16:45:639] New bot added!: PartyBot
+[20:16:47:054] New bot added!: Combat Bot
+[20:16:47:054] New bot added!: ProfessionBuddy
+[20:16:47:065] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[20:16:47:065] KillBetweenHotspots: True
+[20:16:47:065] AdvancedSettingsMode: False
+[20:16:47:065] LogoutForInactivity: True
+[20:16:47:065] LogoutInactivityTimer: 10
+[20:16:47:065] LogoutInactivityUseForceQuit: False
+[20:16:47:065] ProfileDebuggingMode: False
+[20:16:47:065] FoodAmount: 0
+[20:16:47:065] DrinkAmount: 0
+[20:16:47:065] FormLocationX: 571
+[20:16:47:065] FormLocationY: 215
+[20:16:47:065] FormWidth: 396
+[20:16:47:065] FormHeight: 302
+[20:16:47:065] SelectedBotIndex: 2
+[20:16:47:065] UseFlightPaths: False
+[20:16:47:065] FindMountAutomatically: True
+[20:16:47:065] UseRandomMount: True
+[20:16:47:065] FoodName has no value yet!
+[20:16:47:065] DrinkName has no value yet!
+[20:16:47:065] MountName has no value yet!
+[20:16:47:065] FlyingMountName has no value yet!
+[20:16:47:065] LootMobs: True
+[20:16:47:065] SkinMobs: False
+[20:16:47:065] NinjaSkin: False
+[20:16:47:065] LootChests: True
+[20:16:47:065] HarvestMinerals: False
+[20:16:47:065] HarvestHerbs: False
+[20:16:47:065] UseMount: True
+[20:16:47:065] PullDistance: 45
+[20:16:47:065] LootRadius: 45
+[20:16:47:065] FindVendorsAutomatically: False
+[20:16:47:065] TrainNewSkills: False
+[20:16:47:065] LearnFlightPaths: True
+[20:16:47:065] LastUsedPath has no value yet!
+[20:16:47:065] MountDistance: 75
+[20:16:47:065] RessAtSpiritHealers: False
+[20:16:47:065] GroundMountFarmingMode: False
+[20:16:47:065] FoodAmount: 0
+[20:16:47:065] DrinkAmount: 0
+[20:16:47:065] FormLocationX: 571
+[20:16:47:065] FormLocationY: 215
+[20:16:47:065] SelectedBotIndex: 2
+[20:16:47:065] UseFlightPaths: False
+[20:16:47:065] FindMountAutomatically: True
+[20:16:47:065] UseRandomMount: True
+[20:16:47:065] FoodName has no value yet!
+[20:16:47:065] DrinkName has no value yet!
+[20:16:47:065] MountName has no value yet!
+[20:16:47:065] LootMobs: True
+[20:16:47:065] SkinMobs: False
+[20:16:47:065] NinjaSkin: False
+[20:16:47:065] LootChests: True
+[20:16:47:065] HarvestMinerals: False
+[20:16:47:065] HarvestHerbs: False
+[20:16:47:065] UseMount: True
+[20:16:47:065] PullDistance: 45
+[20:16:47:065] LootRadius: 45
+[20:16:47:065] FindVendorsAutomatically: False
+[20:16:47:065] TrainNewSkills: False
+[20:16:47:065] LearnFlightPaths: True
+[20:16:47:065] LastUsedPath has no value yet!
+[20:16:47:065] MountDistance: 75
+[20:16:47:065] RessAtSpiritHealers: False
+[20:16:47:066] Please wait a few seconds while Honorbuddy initializes.
+[20:16:47:066] Activity: Initializing.
+[20:16:47:067] Activity: Loading memory management & tables
+[20:16:47:079] Activity: Loading Spells
+[20:16:47:102] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[20:16:47:102] V: 2.0.0.5883
+[20:16:47:108] Activity: Initializing Spell Manager
+[20:16:47:121] Activity: Initializing Plugins
+[20:16:47:330] 
+[20:16:50:727] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[20:16:50:727] Ignore this exception
+[20:16:51:834] [WeigtSet] Selected weight set: Mage-Arcane
+[20:16:53:272] ItemForAura: Loading config file: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[20:16:53:398] Falta el elemento raíz.
+[20:16:53:398] ItemForAura: Continuing with Default Config Values
+[20:16:53:398] ItemForAura - Questhelper - Version 2.0 Loaded.
+[20:16:53:400] Falta el elemento raíz.
+[20:16:53:400] ItemForAura: Continuing with Default Config Values
+[20:16:54:027] Activity: Initializing Navigator
+[20:16:54:231] Activity: Initializing Blackspot Manager
+[20:16:54:233] Activity: Initializing Battlegrounds
+[20:16:54:234] Activity: Initializing Flight Paths
+[20:16:54:295] Activity: Initializing Routines
+[20:16:54:316] Building spell book
+[20:16:54:318] Spell book built
+[20:16:54:318] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[20:16:55:085] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[20:16:57:783] Activity: Initialization complete
+[20:16:57:783] Initialization complete.
+[20:16:57:823] Activity: Honorbuddy Startup Complete
+[20:16:57:928] Downloaded tilemap Kalimdor
+[20:16:57:935] Changed tilemap to Kalimdor, Tiled: True
+[20:16:58:294] Changing current profile to VoT 1-3
+[20:16:58:310] Starting the bot!
+[20:16:58:379] Changing current profile to VoT 1-3
+[20:16:58:400] Chose Singular v2 $Revision: 605 $ as your combat class!
+[20:16:58:401] [Singular] Starting Singular v2.0.0.0
+[20:16:58:401] [Singular] Determining talent spec.
+[20:16:58:459] [Singular] Current spec is  Lowbie
+[20:16:58:535] [Singular-DEBUG] Creating Combat behavior.
+[20:16:58:539] [Singular] Building method list
+[20:16:58:542] [Singular] Added 377 methods
+[20:16:58:546] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:16:58:546] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[20:16:58:571] [Singular-DEBUG] Creating Pull behavior.
+[20:16:58:573] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:16:58:573] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[20:16:58:574] [Singular-DEBUG] Creating Rest behavior.
+[20:16:58:577] [Singular] Using default rest behavior.
+[20:16:58:578] [Singular-DEBUG] Creating CombatBuffs behavior.
+[20:16:58:581] [Singular-DEBUG] Creating Heal behavior.
+[20:16:58:584] [Singular-DEBUG] Creating PullBuffs behavior.
+[20:16:58:586] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[20:16:58:588] [Singular-DEBUG] CreateMageBuffs is a match!
+[20:16:58:588] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[20:16:58:591] [Singular] Behaviors created!
+[20:16:58:655] [Singular-DEBUG] Attached combat log
+[20:16:58:791] Cleared POI
+[20:16:58:792] Cleared POI - Reason Starting up
+[20:16:58:792] Cleared POI
+[20:16:59:108] Stop called!
+[20:16:59:127] Activity: Honorbuddy Stopped
+[20:16:59:602] Inserting Jin'thala [Questgiver] into the database!
+[20:16:59:628] Inserting Vainillo el Tryharder [Gossip] into the database!
+[20:16:59:661] Inserting Tito Garagan [Questgiver] into the database!
+[20:17:00:239] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Threading.WaitHandle.WaitOneNative(SafeWaitHandle waitHandle, UInt32 millisecondsTimeout, Boolean hasThreadAffinity, Boolean exitContext)
+   at System.Threading.WaitHandle.WaitOne(Int64 timeout, Boolean exitContext)
+   at System.Threading.WaitHandle.WaitOne(Int32 millisecondsTimeout, Boolean exitContext)
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.WoWObjects.WoWObject.GetObjectName()
+[20:17:00:244] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[20:17:00:244] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+   at Styx.Logic.Targeting.Pulse()
+[20:17:00:245] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[20:17:00:245] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[20:17:07:939] Starting the bot!
+[20:17:07:951] Changing current profile to VoT 1-3
+[20:17:08:194] Cleared POI - Reason Starting up
+[20:17:08:194] Cleared POI
+[20:17:08:617] Activity: Downloading Mesh...
+[20:17:08:725] Downloaded Kalimdor_41_34
+[20:17:08:737] Activity: Honorbuddy Stopped
+[20:17:08:738] Activity: Loading Tile/s
+[20:17:08:738] Loading Kalimdor_41_34
+[20:17:08:816] Activity: Downloading Mesh...
+[20:17:08:956] Downloaded Kalimdor_42_34
+[20:17:08:957] Activity: Loading Tile/s
+[20:17:08:958] Loading Kalimdor_42_34
+[20:17:09:016] Activity: Downloading Mesh...
+[20:17:09:166] Downloaded Kalimdor_42_33
+[20:17:09:212] Activity: Loading Tile/s
+[20:17:09:212] Loading Kalimdor_42_33
+[20:17:09:263] Activity: Downloading Mesh...
+[20:17:09:381] Downloaded Kalimdor_41_33
+[20:17:09:383] Activity: Loading Tile/s
+[20:17:09:383] Loading Kalimdor_41_33
+[20:17:09:542] Activity: Moving to hotspot
+[20:17:09:545] Activity: Downloading Mesh...
+[20:17:09:717] Downloaded Kalimdor_39_33
+[20:17:09:718] Activity: Moving to hotspot
+[20:17:09:719] Activity: Loading Tile/s
+[20:17:09:719] Loading Kalimdor_39_33
+[20:17:09:784] Activity: Downloading Mesh...
+[20:17:09:851] Downloaded Kalimdor_40_34
+[20:17:09:853] Activity: Loading Tile/s
+[20:17:09:853] Loading Kalimdor_40_34
+[20:17:09:868] Activity: Downloading Mesh...
+[20:17:10:092] Downloaded Kalimdor_40_33
+[20:17:10:093] Activity: Loading Tile/s
+[20:17:10:093] Loading Kalimdor_40_33
+[20:17:10:191] Activity: Downloading Mesh...
+[20:17:10:393] Downloaded Kalimdor_41_32
+[20:17:10:394] Activity: Loading Tile/s
+[20:17:10:394] Loading Kalimdor_41_32
+[20:17:10:464] Activity: Downloading Mesh...
+[20:17:10:508] Downloaded Kalimdor_41_35
+[20:17:10:510] Activity: Loading Tile/s
+[20:17:10:510] Loading Kalimdor_41_35
+[20:17:10:513] Activity: Downloading Mesh...
+[20:17:10:703] Downloaded Kalimdor_40_32
+[20:17:10:705] Activity: Loading Tile/s
+[20:17:10:705] Loading Kalimdor_40_32
+[20:17:10:773] Activity: Downloading Mesh...
+[20:17:10:804] Downloaded Kalimdor_42_35
+[20:17:10:812] Activity: Loading Tile/s
+[20:17:10:813] Loading Kalimdor_42_35
+[20:17:10:814] Activity: Downloading Mesh...
+[20:17:10:838] Downloaded Kalimdor_43_34
+[20:17:10:839] Activity: Loading Tile/s
+[20:17:10:839] Loading Kalimdor_43_34
+[20:17:10:841] Activity: Downloading Mesh...
+[20:17:10:876] Downloaded Kalimdor_43_33
+[20:17:10:877] Activity: Loading Tile/s
+[20:17:10:877] Loading Kalimdor_43_33
+[20:17:10:879] Activity: Downloading Mesh...
+[20:17:10:906] Downloaded Kalimdor_42_32
+[20:17:10:907] Activity: Loading Tile/s
+[20:17:10:907] Loading Kalimdor_42_32
+[20:17:10:929] Activity: Downloading Mesh...
+[20:17:11:057] Downloaded Kalimdor_39_34
+[20:17:11:059] Activity: Loading Tile/s
+[20:17:11:059] Loading Kalimdor_39_34
+[20:17:11:110] Successfully generated path from {-1171.45, -5263.65, 0.847728} to {-708.8718, -4219.865, 40.15913} in 1.318 seconds
+[20:17:11:321] Activity: Moving to hotspot
+[20:18:18:329] [Singular-DEBUG] Switched targets!
+[20:18:18:329] [Singular-DEBUG] Melee Distance: 5
+[20:18:18:329] [Singular-DEBUG] Health: 137
+[20:18:18:329] [Singular-DEBUG] Level: 7
+[20:18:18:331] Changed POI to:Type: Kill, Name: Entidad desconocida
+[20:18:18:504] Activity: Moving towards Entidad desconocida
+[20:18:21:350] [Singular] Casting Fireball on Entidad desconocida
+[20:18:21:365] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [1]
+[20:18:22:817] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [2]
+[20:18:22:985] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [3]
+[20:18:24:555] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [4]
+[20:18:25:020] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [5]
+[20:18:25:170] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [6]
+[20:18:25:320] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [7]
+[20:18:26:588] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [8]
+[20:18:27:071] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [9]
+[20:18:27:222] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [10]
+[20:18:27:372] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [11]
+[20:18:28:623] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [12]
+[20:18:29:107] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [13]
+[20:18:29:274] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [14]
+[20:18:29:425] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [15]
+[20:18:30:659] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [16]
+[20:18:31:143] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [17]
+[20:18:31:293] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [18]
+[20:18:31:460] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [19]
+[20:18:33:263] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [20]
+[20:18:33:413] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [21]
+[20:18:33:563] Spell_C::CastSpell(133, 0, 0xF1300C1B0004B698, 0) [22]
+[20:18:34:881] Cleared POI - Reason Player Died
+[20:18:34:881] Cleared POI
+[20:18:34:881] Activity: Releasing from corpse
+[20:18:34:882] Activity: Releasing corpse
+[20:18:34:882] I died!
+[20:18:34:913] Activity: Releasing from corpse
+[20:18:36:049] Activity: Moving to corpse
+[20:18:45:848] There are 1 hostile mobs.
+[20:18:45:851] Changed POI to:Type: Corpse, Loc: <-910.9268, -4983.86, 12.35048>
+[20:18:45:851] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:45:858] Activity: Grabbing corpse
+[20:18:45:858] Clicking corpse popup...
+[20:18:45:875] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:45:875] Cleared POI - Reason Grabbed our corpse.
+[20:18:45:875] Cleared POI
+[20:18:45:876] Activity: Moving to instance portal, since we died inside!
+[20:18:45:960] There are 1 hostile mobs.
+[20:18:45:960] Changed POI to:Type: Corpse, Loc: <-910.9268, -4983.86, 12.35048>
+[20:18:45:960] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:45:975] Activity: Grabbing corpse
+[20:18:45:975] Clicking corpse popup...
+[20:18:45:991] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:45:991] Cleared POI - Reason Grabbed our corpse.
+[20:18:45:991] Cleared POI
+[20:18:45:991] Activity: Moving to instance portal, since we died inside!
+[20:18:46:076] There are 1 hostile mobs.
+[20:18:46:076] Changed POI to:Type: Corpse, Loc: <-910.9268, -4983.86, 12.35048>
+[20:18:46:076] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:46:091] Activity: Grabbing corpse
+[20:18:46:091] Clicking corpse popup...
+[20:18:46:108] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:46:108] Cleared POI - Reason Grabbed our corpse.
+[20:18:46:108] Cleared POI
+[20:18:46:108] Activity: Moving to instance portal, since we died inside!
+[20:18:46:193] There are 1 hostile mobs.
+[20:18:46:193] Changed POI to:Type: Corpse, Loc: <-910.9268, -4983.86, 12.35048>
+[20:18:46:193] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:46:208] Activity: Grabbing corpse
+[20:18:46:208] Clicking corpse popup...
+[20:18:46:225] Activity: Safespot is invalid! Grabbing corpse!!
+[20:18:46:225] Cleared POI - Reason Grabbed our corpse.
+[20:18:46:225] Cleared POI
+[20:18:46:225] Activity: Moving to instance portal, since we died inside!
+[20:18:46:579] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[20:18:53:235] Stop called!
+[20:18:54:551] Wow exited, Honorbuddy stopped!
+[20:19:03:246] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()
+[20:19:03:248] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.World.GameWorld.MassTraceLine(WorldLine[] lines, CGWorldFrameHitFlags[] flags, Boolean[]& hitResults, WoWPoint[]& hitPoints)
+   at Styx.WoWInternals.World.GameWorld.MassTraceLine(WorldLine[] lines, CGWorldFrameHitFlags[] flags, Boolean[]& hitResults)
+   at Styx.WoWInternals.World.GameWorld.MassTraceLine(WorldLine[] lines, CGWorldFrameHitFlags flag, Boolean[]& hitResults)
+   at Styx.Logic.Targeting.DefaultTargetWeight(List`1 units)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[20:19:03:249] Cleared POI - Reason Player Died
+[20:19:03:249] Cleared POI
+[20:19:03:252] Plugin Refreshment Detection threw an exception in 'Pulse'! Exception:
+[20:19:03:296] System.NullReferenceException: Object reference not set to an instance of an object.
+   at BlueMagic.Memory.ReadStruct[T](UInt32 dwAddress)
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_Inventory()
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_BagItemGuids()
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_BagItems()
+   at Styx.Logic.Inventory.Consumable.GetDrinks()
+   at Styx.Logic.Inventory.Consumable.GetBestDrink(Boolean includeSpecialtyItems)
+   at QuickPlugins.RefreshmentDetector.Pulse() in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\Apoc Refreshment.cs:line 17
+   at Styx.Plugins.PluginWrapper.Pulse()
+[20:19:03:296] Activity: Releasing from corpse
+[20:19:03:296] Activity: Releasing corpse
+[20:19:03:296] I died!
+[20:19:03:297] Activity: Releasing from corpse
+[20:19:03:297] System.Exception: Could not write the specified bytes! 00000000 [5]
+   at BlueMagic.Memory.WriteBytes(UInt32 address, Byte[] val)
+   at Styx.Helpers.AllocatedMemory.WriteBytes(Int32 offsetInBytes, Byte[] bytes)
+   at Styx.WoWInternals.Lua.GetReturnValues(String lua, String scriptName)
+   at Styx.WoWInternals.Lua.GetReturnVal[T](String lua, UInt32 retVal)
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_IsIndoors()
+   at Bots.Grind.LevelBot.smethod_7()
+   at Bots.Grind.LevelBot.smethod_67(Object ret)
+   at TreeSharp.Action.RunAction(Object context)
+   at TreeSharp.Action.Class90.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Sequence.Class193.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[20:19:03:297] Cleared POI - Reason Exception in Root.Tick()
+[20:19:03:297] Cleared POI

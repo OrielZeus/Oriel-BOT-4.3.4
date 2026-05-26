@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CharacterSettings>
+  <FoodAmount>0</FoodAmount>
+  <DrinkAmount>0</DrinkAmount>
+  <EnabledPlugins>
+    <Entry>Bug Submitter</Entry>
+    <Entry>Refreshment Detection</Entry>
+    <Entry>Talented</Entry>
+  </EnabledPlugins>
+  <FormLocationX>-32008</FormLocationX>
+  <FormLocationY>-32031</FormLocationY>
+  <FormWidth>396</FormWidth>
+  <FormHeight>302</FormHeight>
+  <!--The last selected index used by the Combobox in the form.-->
+  <SelectedBotIndex>1</SelectedBotIndex>
+  <!--Allow the bot to use flight paths. (Note: this will also allow the bot to interact with new flightmasters to learn new connections.-->
+  <UseFlightPaths>False</UseFlightPaths>
+  <FindMountAutomatically>True</FindMountAutomatically>
+  <UseRandomMount>True</UseRandomMount>
+  <MailRecipient></MailRecipient>
+  <FoodName>58268</FoodName>
+  <DrinkName>58257</DrinkName>
+  <MountName>61447</MountName>
+  <FlyingMountName>93326</FlyingMountName>
+  <LootMobs>True</LootMobs>
+  <SkinMobs>False</SkinMobs>
+  <NinjaSkin>False</NinjaSkin>
+  <LootChests>True</LootChests>
+  <HarvestMinerals>False</HarvestMinerals>
+  <HarvestHerbs>False</HarvestHerbs>
+  <UseMount>True</UseMount>
+  <PullDistance>45</PullDistance>
+  <LootRadius>45</LootRadius>
+  <FindVendorsAutomatically>False</FindVendorsAutomatically>
+  <TrainNewSkills>False</TrainNewSkills>
+  <LearnFlightPaths>True</LearnFlightPaths>
+  <LastUsedPath></LastUsedPath>
+  <MountDistance>75</MountDistance>
+  <RessAtSpiritHealers>False</RessAtSpiritHealers>
+</CharacterSettings>

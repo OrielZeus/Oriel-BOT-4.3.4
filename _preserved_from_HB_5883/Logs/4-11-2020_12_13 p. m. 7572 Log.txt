@@ -1,0 +1,1136 @@
+[12:13:43:072] Logging in...
+[12:13:56:172] Authentication failed!
+[12:13:56:173] Logging in...
+[12:14:01:629] Logged into CodeDeception local server
+[12:14:05:891] Attached to WoW with ID 6820
+[12:14:07:031] Honorbuddy v2.0.0.5883 started!
+[12:14:07:032] Using WoW with process ID 6820
+[12:14:07:032] Platform: Microsoft Windows NT 6.2.9200.0
+[12:14:07:032] Executable Path: D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[12:14:07:093] Character is a level 80 BloodElf Hunter
+[12:14:07:094] Current zone is Orgrimmar
+[12:14:07:376] New bot added!: ArchaeologyBuddy
+[12:14:08:632] New bot added!: Instancebuddy
+[12:14:08:636] New bot added!: BGBuddy
+[12:14:08:682] New bot added!: Gatherbuddy2
+[12:14:08:685] New bot added!: Grind Bot
+[12:14:08:689] New bot added!: Questing
+[12:14:08:693] New bot added!: Mixed Mode
+[12:14:08:696] New bot added!: PartyBot
+[12:14:24:818] New bot added!: Combat Bot
+[12:14:24:818] New bot added!: ProfessionBuddy
+[12:14:25:202] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[12:14:25:202] KillBetweenHotspots: True
+[12:14:25:202] AdvancedSettingsMode: True
+[12:14:25:202] LogoutForInactivity: False
+[12:14:25:202] LogoutInactivityTimer: 10
+[12:14:25:202] LogoutInactivityUseForceQuit: False
+[12:14:25:202] ProfileDebuggingMode: False
+[12:14:25:202] FoodAmount: 0
+[12:14:25:202] DrinkAmount: 0
+[12:14:25:202] FormLocationX: -32008
+[12:14:25:202] FormLocationY: -32031
+[12:14:25:202] FormWidth: 396
+[12:14:25:202] FormHeight: 302
+[12:14:25:202] SelectedBotIndex: 2
+[12:14:25:202] UseFlightPaths: False
+[12:14:25:202] FindMountAutomatically: True
+[12:14:25:202] UseRandomMount: True
+[12:14:25:202] FoodName has no value yet!
+[12:14:25:202] DrinkName has no value yet!
+[12:14:25:202] MountName has no value yet!
+[12:14:25:202] FlyingMountName has no value yet!
+[12:14:25:202] LootMobs: True
+[12:14:25:202] SkinMobs: False
+[12:14:25:202] NinjaSkin: False
+[12:14:25:202] LootChests: True
+[12:14:25:202] HarvestMinerals: False
+[12:14:25:202] HarvestHerbs: False
+[12:14:25:202] UseMount: True
+[12:14:25:202] PullDistance: 45
+[12:14:25:202] LootRadius: 45
+[12:14:25:202] FindVendorsAutomatically: False
+[12:14:25:202] TrainNewSkills: False
+[12:14:25:202] LearnFlightPaths: True
+[12:14:25:202] LastUsedPath has no value yet!
+[12:14:25:202] MountDistance: 75
+[12:14:25:202] RessAtSpiritHealers: False
+[12:14:25:202] GroundMountFarmingMode: False
+[12:14:25:202] FoodAmount: 0
+[12:14:25:202] DrinkAmount: 0
+[12:14:25:202] FormLocationX: -32008
+[12:14:25:202] FormLocationY: -32031
+[12:14:25:202] SelectedBotIndex: 2
+[12:14:25:202] UseFlightPaths: False
+[12:14:25:202] FindMountAutomatically: True
+[12:14:25:202] UseRandomMount: True
+[12:14:25:202] FoodName has no value yet!
+[12:14:25:202] DrinkName has no value yet!
+[12:14:25:202] MountName has no value yet!
+[12:14:25:202] LootMobs: True
+[12:14:25:202] SkinMobs: False
+[12:14:25:202] NinjaSkin: False
+[12:14:25:202] LootChests: True
+[12:14:25:202] HarvestMinerals: False
+[12:14:25:202] HarvestHerbs: False
+[12:14:25:202] UseMount: True
+[12:14:25:202] PullDistance: 45
+[12:14:25:202] LootRadius: 45
+[12:14:25:202] FindVendorsAutomatically: False
+[12:14:25:202] TrainNewSkills: False
+[12:14:25:202] LearnFlightPaths: True
+[12:14:25:202] LastUsedPath has no value yet!
+[12:14:25:202] MountDistance: 75
+[12:14:25:202] RessAtSpiritHealers: False
+[12:14:25:212] Please wait a few seconds while Honorbuddy initializes.
+[12:14:25:213] Activity: Initializing.
+[12:14:25:313] Activity: Loading memory management & tables
+[12:14:25:391] Activity: Loading Spells
+[12:14:25:891] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[12:14:25:891] V: 2.0.0.5883
+[12:14:26:155] Activity: Initializing Spell Manager
+[12:14:26:199] Activity: Initializing Plugins
+[12:14:26:603] 
+[12:14:30:946] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[12:14:30:946] Ignore this exception
+[12:14:32:472] [WeigtSet] Selected weight set: Hunter-Marksmanship
+[12:14:34:096] ItemForAura: Loading config file: D:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[12:14:34:295] Falta el elemento raíz.
+[12:14:34:295] ItemForAura: Continuing with Default Config Values
+[12:14:34:295] ItemForAura - Questhelper - Version 2.0 Loaded.
+[12:14:34:297] Falta el elemento raíz.
+[12:14:34:297] ItemForAura: Continuing with Default Config Values
+[12:14:34:960] Activity: Initializing Navigator
+[12:14:35:117] Activity: Initializing Blackspot Manager
+[12:14:35:119] Activity: Initializing Battlegrounds
+[12:14:35:120] Activity: Initializing Flight Paths
+[12:14:35:138] Activity: Initializing Routines
+[12:14:35:174] Building spell book
+[12:14:35:178] Spell book built
+[12:14:35:179] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[12:14:36:238] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[12:14:38:126] Activity: Initialization complete
+[12:14:38:126] Initialization complete.
+[12:14:38:214] Activity: Honorbuddy Startup Complete
+[12:14:38:222] Starting the bot!
+[12:14:38:264] This profile does not contain any profiles fitting the character!
+[12:14:38:265] Stop called!
+[12:14:39:324] Downloaded tilemap Kalimdor
+[12:14:39:329] Changed tilemap to Kalimdor, Tiled: True
+[12:14:39:410] Changing current profile to Empty Profile
+[12:14:39:418] Chose Singular v2 $Revision: 605 $ as your combat class!
+[12:14:39:419] [Singular] Starting Singular v2.0.0.0
+[12:14:39:419] [Singular] Determining talent spec.
+[12:14:39:717] [Singular-DEBUG] [Talents] Best Tree: 32
+[12:14:39:718] [Singular] Current spec is  Marksmanship Hunter
+[12:14:39:719] [Singular-DEBUG] Creating Combat behavior.
+[12:14:39:723] [Singular] Building method list
+[12:14:39:729] [Singular] Added 377 methods
+[12:14:39:735] [Singular-DEBUG] CreateMarksmanHunterNormalPullAndCombat is a match!
+[12:14:39:735] [Singular]  Using CreateMarksmanHunterNormalPullAndCombat for Marksmanship Hunter - Combat (Priority: 0)
+[12:14:39:850] [Singular-DEBUG] Creating Pull behavior.
+[12:14:39:852] [Singular-DEBUG] CreateMarksmanHunterNormalPullAndCombat is a match!
+[12:14:39:852] [Singular]  Using CreateMarksmanHunterNormalPullAndCombat for Marksmanship Hunter - Pull (Priority: 0)
+[12:14:39:853] [Singular-DEBUG] Creating Rest behavior.
+[12:14:39:857] [Singular] Using default rest behavior.
+[12:14:39:860] [Singular-DEBUG] Creating CombatBuffs behavior.
+[12:14:39:865] [Singular-DEBUG] Creating Heal behavior.
+[12:14:39:870] [Singular-DEBUG] Creating PullBuffs behavior.
+[12:14:39:873] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[12:14:39:876] [Singular-DEBUG] CreateHunterBuffs is a match!
+[12:14:39:876] [Singular]  Using CreateHunterBuffs for Marksmanship Hunter - PreCombatBuffs (Priority: 0)
+[12:14:39:879] [Singular] Behaviors created!
+[12:14:39:898] [Singular-DEBUG] Attached combat log
+[12:14:39:965] Cleared POI
+[12:14:39:966] Cleared POI - Reason Starting up
+[12:14:39:966] Cleared POI
+[12:14:42:958] [Singular-DEBUG] Switched targets!
+[12:14:42:959] [Singular-DEBUG] Melee Distance: 5
+[12:14:42:959] [Singular-DEBUG] Health: 232470
+[12:14:42:959] [Singular-DEBUG] Level: 85
+[12:14:42:995] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:14:42:995] Cleared POI - Reason Exception in Root.Tick()
+[12:14:42:995] Cleared POI
+[12:16:32:368] [Singular-DEBUG] Switched targets!
+[12:16:32:368] [Singular-DEBUG] Melee Distance: 5
+[12:16:32:368] [Singular-DEBUG] Health: 10684
+[12:16:32:368] [Singular-DEBUG] Level: 80
+[12:18:40:751] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en d:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[12:22:00:506] Not in game
+[12:22:04:277] Downloaded tilemap Azeroth
+[12:22:04:279] Changed tilemap to Azeroth, Tiled: True
+[12:22:04:284] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:22:04:284] Cleared POI - Reason Exception in Root.Tick()
+[12:22:04:284] Cleared POI
+[12:24:00:397] [Singular] [Pet] Calling out pet #1
+[12:24:00:442] Spell_C::CastSpell(883, 0, 0x0, 0) [1]
+[12:24:14:358] Inserting Tentáculo de monstruo marino [SpellClick] into the database!
+[12:24:20:384] Spell_C::CastSpell(883, 0, 0x0, 0) [2]
+[12:24:23:205] [Singular] Casting Revive Pet on Myself
+[12:24:23:209] Spell_C::CastSpell(982, 0, 0x37D92A, 0) [3]
+[12:24:25:352] [Singular] [Pet] Calling out pet #1
+[12:24:25:356] Spell_C::CastSpell(883, 0, 0x0, 0) [4]
+[12:24:28:225] [Singular] Casting Revive Pet on Myself
+[12:24:28:228] Spell_C::CastSpell(982, 0, 0x37D92A, 0) [5]
+[12:24:29:718] Inserting Submerge Bunny [SpellClick] into the database!
+[12:24:39:496] [Singular] [Pet] Calling out pet #1
+[12:24:39:498] Spell_C::CastSpell(883, 0, 0x0, 0) [6]
+[12:24:40:176] Inserting Mercancías recuperadas [Vendor, PoisionVendor, ReagentVendor] into the database!
+[12:24:40:211] Inserting Yunque oxidado [Vendor, Repair] into the database!
+[12:24:40:245] Inserting Erunak Hablapiedra [Gossip, Questgiver, Vendor, Innkeeper] into the database!
+[12:24:42:123] [Singular] Casting Revive Pet on Myself
+[12:24:42:125] Spell_C::CastSpell(982, 0, 0x37D92A, 0) [7]
+[12:24:43:339] [Singular] [Pet] Calling out pet #1
+[12:24:43:341] Spell_C::CastSpell(883, 0, 0x0, 0) [8]
+[12:24:46:035] [Singular] Casting Revive Pet on Myself
+[12:24:46:037] Spell_C::CastSpell(982, 0, 0x37D92A, 0) [9]
+[12:24:47:284] [Singular] [Pet] Calling out pet #1
+[12:24:47:286] Spell_C::CastSpell(883, 0, 0x0, 0) [10]
+[12:24:49:932] [Singular] Casting Revive Pet on Myself
+[12:24:49:934] Spell_C::CastSpell(982, 0, 0x37D92A, 0) [11]
+[12:24:58:973] [Singular] [Pet] Calling out pet #1
+[12:24:58:975] Spell_C::CastSpell(883, 0, 0x0, 0) [12]
+[12:25:01:654] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:25:01:654] Cleared POI - Reason Exception in Root.Tick()
+[12:25:01:654] Cleared POI
+[12:25:01:822] Spell_C::CastSpell(883, 0, 0x0, 0) [13]
+[12:25:14:146] [Singular-DEBUG] Switched targets!
+[12:25:14:146] [Singular-DEBUG] Melee Distance: 5.333333
+[12:25:14:146] [Singular-DEBUG] Health: 18943
+[12:25:14:146] [Singular-DEBUG] Level: 80
+[12:25:15:313] [Singular-DEBUG] Switched targets!
+[12:25:15:313] [Singular-DEBUG] Melee Distance: 5
+[12:25:15:313] [Singular-DEBUG] Health: 30951
+[12:25:15:313] [Singular-DEBUG] Level: 80
+[12:25:57:789] [Singular-DEBUG] Switched targets!
+[12:25:57:789] [Singular-DEBUG] Melee Distance: 5
+[12:25:57:789] [Singular-DEBUG] Health: 30951
+[12:25:57:789] [Singular-DEBUG] Level: 80
+[12:25:57:805] Activity: Downloading Mesh...
+[12:25:57:985] Downloaded Azeroth_24_40
+[12:25:57:987] Activity: Honorbuddy Startup Complete
+[12:25:57:988] Activity: Loading Tile/s
+[12:25:57:988] Loading Azeroth_24_40
+[12:25:58:233] [Singular] Casting Hunter's Mark on Arácnido Doblegarra
+[12:25:58:235] Spell_C::CastSpell(1130, 0, 0xF1309EED000551D9, 0) [14]
+[12:26:03:711] [Singular] Casting Serpent Sting on Arácnido Doblegarra
+[12:26:03:713] Spell_C::CastSpell(1978, 0, 0xF1309EED000551D9, 0) [15]
+[12:26:04:511] [Singular] Casting Chimera Shot on Arácnido Doblegarra
+[12:26:04:513] Spell_C::CastSpell(53209, 0, 0xF1309EED000551D9, 0) [16]
+[12:26:04:945] Spell_C::CastSpell(53209, 0, 0xF1309EED000551D9, 0) [17]
+[12:26:05:641] [Singular] Casting Steady Shot on Arácnido Doblegarra
+[12:26:05:643] Spell_C::CastSpell(56641, 0, 0xF1309EED000551D9, 0) [18]
+[12:26:06:194] Spell_C::CastSpell(56641, 0, 0xF1309EED000551D9, 0) [19]
+[12:26:12:717] [Singular] Casting Trap Launcher on Myself
+[12:26:12:720] Spell_C::CastSpell(77769, 0, 0x37D92A, 0) [20]
+[12:26:12:921] Spell_C::CastSpell(77769, 0, 0x37D92A, 0) [21]
+[12:26:13:091] Spell_C::CastSpell(60192, 0, 0x0, 0) [22]
+[12:26:27:591] [Singular] Currect target is invalid. Switching to Asaltante Zin'jatar!
+[12:26:27:939] [Singular-DEBUG] Switched targets!
+[12:26:27:939] [Singular-DEBUG] Melee Distance: 5.083333
+[12:26:27:939] [Singular-DEBUG] Health: 34047
+[12:26:27:939] [Singular-DEBUG] Level: 80
+[12:26:28:071] [Singular] [Pet] Casting Attack
+[12:26:28:386] [Singular] Casting Hunter's Mark on Asaltante Zin'jatar
+[12:26:28:388] Spell_C::CastSpell(1130, 0, 0xF1309991000551A8, 0) [23]
+[12:26:29:135] [Singular] Casting Concussive Shot on Asaltante Zin'jatar
+[12:26:29:137] Spell_C::CastSpell(5116, 0, 0xF1309991000551A8, 0) [24]
+[12:26:29:437] [Singular] Casting Arcane Shot on Asaltante Zin'jatar
+[12:26:29:439] Spell_C::CastSpell(3044, 0, 0xF1309991000551A8, 0) [25]
+[12:26:30:218] [Singular] Casting Concussive Shot on Asaltante Zin'jatar
+[12:26:30:221] Spell_C::CastSpell(5116, 0, 0xF1309991000551A8, 0) [26]
+[12:26:30:489] Spell_C::CastSpell(5116, 0, 0xF1309991000551A8, 0) [27]
+[12:26:31:250] [Singular] Casting Serpent Sting on Asaltante Zin'jatar
+[12:26:31:252] Spell_C::CastSpell(1978, 0, 0xF1309991000551A8, 0) [28]
+[12:26:31:485] Spell_C::CastSpell(1978, 0, 0xF1309991000551A8, 0) [29]
+[12:26:32:117] [Singular] Casting Steady Shot on Asaltante Zin'jatar
+[12:26:32:120] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [30]
+[12:26:32:470] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [31]
+[12:26:32:765] [Singular] Casting Arcane Shot on Asaltante Zin'jatar
+[12:26:32:768] Spell_C::CastSpell(3044, 0, 0xF1309991000551A8, 0) [32]
+[12:26:33:596] [Singular] Casting Steady Shot on Asaltante Zin'jatar
+[12:26:33:598] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [33]
+[12:26:33:899] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [34]
+[12:26:36:878] [Singular] Casting Concussive Shot on Asaltante Zin'jatar
+[12:26:36:880] Spell_C::CastSpell(5116, 0, 0xF1309991000551A8, 0) [35]
+[12:26:37:610] [Singular] Casting Chimera Shot on Asaltante Zin'jatar
+[12:26:37:613] Spell_C::CastSpell(53209, 0, 0xF1309991000551A8, 0) [36]
+[12:26:37:829] Spell_C::CastSpell(53209, 0, 0xF1309991000551A8, 0) [37]
+[12:26:38:909] [Singular] Casting Steady Shot on Asaltante Zin'jatar
+[12:26:38:911] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [38]
+[12:26:39:393] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [39]
+[12:26:41:591] Spell_C::CastSpell(56641, 0, 0xF1309991000551A8, 0) [40]
+[12:26:45:206] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[12:26:46:737] [Singular-DEBUG] Switched targets!
+[12:26:46:737] [Singular-DEBUG] Melee Distance: 5.083333
+[12:26:46:737] [Singular-DEBUG] Health: 34047
+[12:26:46:737] [Singular-DEBUG] Level: 80
+[12:26:52:880] [Singular-DEBUG] Switched targets!
+[12:26:52:880] [Singular-DEBUG] Melee Distance: 5
+[12:26:52:880] [Singular-DEBUG] Health: 30951
+[12:26:52:880] [Singular-DEBUG] Level: 80
+[12:26:54:125] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:26:55:815] [Singular] Currect target is invalid. Switching to Asaltante Zin'jatar!
+[12:26:56:162] [Singular-DEBUG] Switched targets!
+[12:26:56:162] [Singular-DEBUG] Melee Distance: 5.083333
+[12:26:56:162] [Singular-DEBUG] Health: 34047
+[12:26:56:162] [Singular-DEBUG] Level: 80
+[12:26:56:246] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:26:56:578] [Singular] Casting Hunter's Mark on Asaltante Zin'jatar
+[12:26:56:580] Spell_C::CastSpell(1130, 0, 0xF13099910005518E, 0) [41]
+[12:26:56:677] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:27:04:736] [Singular] Casting Concussive Shot on Asaltante Zin'jatar
+[12:27:04:739] Spell_C::CastSpell(5116, 0, 0xF13099910005518E, 0) [42]
+[12:27:04:831] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:27:05:200] Cleared POI - Reason Player Died
+[12:27:05:200] Cleared POI
+[12:27:05:297] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:27:07:348] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:07:348] Cleared POI - Reason Exception in Root.Tick()
+[12:27:07:348] Cleared POI
+[12:27:07:423] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:27:09:580] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:09:580] Cleared POI - Reason Exception in Root.Tick()
+[12:27:09:580] Cleared POI
+[12:27:11:805] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:11:805] Cleared POI - Reason Exception in Root.Tick()
+[12:27:11:805] Cleared POI
+[12:27:12:542] [Singular-DEBUG] Switched targets!
+[12:27:12:542] [Singular-DEBUG] Melee Distance: 5
+[12:27:12:542] [Singular-DEBUG] Health: 4121
+[12:27:12:542] [Singular-DEBUG] Level: 60
+[12:27:13:992] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:13:992] Cleared POI - Reason Exception in Root.Tick()
+[12:27:13:992] Cleared POI
+[12:27:16:141] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:16:141] Cleared POI - Reason Exception in Root.Tick()
+[12:27:16:141] Cleared POI
+[12:27:18:429] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:18:429] Cleared POI - Reason Exception in Root.Tick()
+[12:27:18:429] Cleared POI
+[12:27:20:674] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:20:674] Cleared POI - Reason Exception in Root.Tick()
+[12:27:20:674] Cleared POI
+[12:27:22:882] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:22:882] Cleared POI - Reason Exception in Root.Tick()
+[12:27:22:882] Cleared POI
+[12:27:25:014] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:25:014] Cleared POI - Reason Exception in Root.Tick()
+[12:27:25:014] Cleared POI
+[12:27:27:133] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:27:133] Cleared POI - Reason Exception in Root.Tick()
+[12:27:27:133] Cleared POI
+[12:27:29:412] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:29:412] Cleared POI - Reason Exception in Root.Tick()
+[12:27:29:412] Cleared POI
+[12:27:31:676] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:31:676] Cleared POI - Reason Exception in Root.Tick()
+[12:27:31:676] Cleared POI
+[12:27:33:941] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:33:941] Cleared POI - Reason Exception in Root.Tick()
+[12:27:33:941] Cleared POI
+[12:27:36:222] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:36:222] Cleared POI - Reason Exception in Root.Tick()
+[12:27:36:222] Cleared POI
+[12:27:38:457] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:38:457] Cleared POI - Reason Exception in Root.Tick()
+[12:27:38:457] Cleared POI
+[12:27:40:687] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:40:687] Cleared POI - Reason Exception in Root.Tick()
+[12:27:40:687] Cleared POI
+[12:27:42:950] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:42:950] Cleared POI - Reason Exception in Root.Tick()
+[12:27:42:950] Cleared POI
+[12:27:43:447] [Singular] [Pet] Calling out pet #1
+[12:27:43:450] Spell_C::CastSpell(883, 0, 0x0, 0) [43]
+[12:27:46:146] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:46:146] Cleared POI - Reason Exception in Root.Tick()
+[12:27:46:146] Cleared POI
+[12:27:46:250] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[12:27:49:240] [Singular] [Pet] Calling out pet #1
+[12:27:49:242] Spell_C::CastSpell(883, 0, 0x0, 0) [44]
+[12:27:51:940] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:51:940] Cleared POI - Reason Exception in Root.Tick()
+[12:27:51:940] Cleared POI
+[12:27:52:074] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[12:27:54:237] [Singular] [Pet] Calling out pet #1
+[12:27:54:239] Spell_C::CastSpell(883, 0, 0x0, 0) [45]
+[12:27:56:852] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:27:56:852] Cleared POI - Reason Exception in Root.Tick()
+[12:27:56:852] Cleared POI
+[12:27:57:036] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[12:28:02:643] [Singular] [Pet] Calling out pet #1
+[12:28:02:645] Spell_C::CastSpell(883, 0, 0x0, 0) [46]
+[12:28:05:278] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Hunter.Common.<CreateHunterBuffs>b__0(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Hunter\Common.cs:line 40
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:28:05:278] Cleared POI - Reason Exception in Root.Tick()
+[12:28:05:278] Cleared POI
+[12:28:05:526] Spell_C::CastSpell(883, 0, 0x0, 0) [47]
+[12:28:27:323] [Singular] Currect target is invalid. Switching to Asaltante Zin'jatar!
+[12:28:27:690] [Singular-DEBUG] Switched targets!
+[12:28:27:690] [Singular-DEBUG] Melee Distance: 5.083333
+[12:28:27:690] [Singular-DEBUG] Health: 34047
+[12:28:27:690] [Singular-DEBUG] Level: 80
+[12:28:28:186] [Singular] Casting Hunter's Mark on Asaltante Zin'jatar
+[12:28:28:189] Spell_C::CastSpell(1130, 0, 0xF1309991000551AF, 0) [48]
+[12:28:28:886] [Singular] Casting Serpent Sting on Asaltante Zin'jatar
+[12:28:28:888] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [49]
+[12:28:29:122] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [50]
+[12:28:29:539] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [51]
+[12:28:30:005] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [52]
+[12:28:30:289] [Singular] Casting Arcane Shot on Asaltante Zin'jatar
+[12:28:30:291] Spell_C::CastSpell(3044, 0, 0xF1309991000551AF, 0) [53]
+[12:28:30:984] [Singular] Casting Serpent Sting on Asaltante Zin'jatar
+[12:28:30:986] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [54]
+[12:28:31:202] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [55]
+[12:28:31:466] [Singular] Casting Steady Shot on Asaltante Zin'jatar
+[12:28:31:468] Spell_C::CastSpell(56641, 0, 0xF1309991000551AF, 0) [56]
+[12:28:33:583] [Singular] Casting Serpent Sting on Asaltante Zin'jatar
+[12:28:33:585] Spell_C::CastSpell(1978, 0, 0xF1309991000551AF, 0) [57]
+[12:28:34:348] [Singular] Casting Chimera Shot on Asaltante Zin'jatar
+[12:28:34:350] Spell_C::CastSpell(53209, 0, 0xF1309991000551AF, 0) [58]
+[12:28:34:632] [Singular] Casting Steady Shot on Asaltante Zin'jatar
+[12:28:34:634] Spell_C::CastSpell(56641, 0, 0xF1309991000551AF, 0) [59]
+[12:28:37:329] [Singular] Casting Arcane Shot on Asaltante Zin'jatar
+[12:28:37:331] Spell_C::CastSpell(3044, 0, 0xF1309991000551AF, 0) [60]
+[12:28:37:609] [Singular] Casting Steady Shot on Asaltante Zin'jatar
+[12:28:37:612] Spell_C::CastSpell(56641, 0, 0xF1309991000551AF, 0) [61]
+[12:28:40:159] [Singular] Casting Concussive Shot on Asaltante Zin'jatar
+[12:28:40:161] Spell_C::CastSpell(5116, 0, 0xF1309991000551AF, 0) [62]
+[12:28:40:429] Spell_C::CastSpell(5116, 0, 0xF1309991000551AF, 0) [63]
+[12:28:41:191] [Singular] Casting Mend Pet on Asaltante Zin'jatar
+[12:28:41:193] Spell_C::CastSpell(136, 0, 0xF1309991000551AF, 0) [64]
+[12:28:41:693] Spell_C::CastSpell(136, 0, 0xF1309991000551AF, 0) [65]
+[12:28:46:618] [Singular-DEBUG] Switched targets!
+[12:28:46:618] [Singular-DEBUG] Melee Distance: 5.083333
+[12:28:46:618] [Singular-DEBUG] Health: 34047
+[12:28:46:618] [Singular-DEBUG] Level: 80
+[12:28:53:598] [Singular-DEBUG] Switched targets!
+[12:28:53:598] [Singular-DEBUG] Melee Distance: 5
+[12:28:53:598] [Singular-DEBUG] Health: 30951
+[12:28:53:598] [Singular-DEBUG] Level: 80
+[12:29:13:813] [Singular-DEBUG] Switched targets!
+[12:29:13:813] [Singular-DEBUG] Melee Distance: 5
+[12:29:13:813] [Singular-DEBUG] Health: 61902
+[12:29:13:813] [Singular-DEBUG] Level: 80
+[12:29:21:071] [Singular-DEBUG] Switched targets!
+[12:29:21:071] [Singular-DEBUG] Melee Distance: 5
+[12:29:21:071] [Singular-DEBUG] Health: 61902
+[12:29:21:071] [Singular-DEBUG] Level: 80
+[12:29:26:665] [Singular-DEBUG] Switched targets!
+[12:29:26:665] [Singular-DEBUG] Melee Distance: 5
+[12:29:26:665] [Singular-DEBUG] Health: 61902
+[12:29:26:666] [Singular-DEBUG] Level: 80
+[12:29:31:628] [Singular-DEBUG] Switched targets!
+[12:29:31:628] [Singular-DEBUG] Melee Distance: 5
+[12:29:31:628] [Singular-DEBUG] Health: 61902
+[12:29:31:628] [Singular-DEBUG] Level: 80
+[12:29:38:619] [Singular-DEBUG] Switched targets!
+[12:29:38:619] [Singular-DEBUG] Melee Distance: 5
+[12:29:38:619] [Singular-DEBUG] Health: 61902
+[12:29:38:619] [Singular-DEBUG] Level: 80
+[12:29:43:833] [Singular-DEBUG] Switched targets!
+[12:29:43:833] [Singular-DEBUG] Melee Distance: 5
+[12:29:43:833] [Singular-DEBUG] Health: 61902
+[12:29:43:833] [Singular-DEBUG] Level: 80
+[12:29:56:689] Inserting Entidad desconocida [Gossip, Questgiver] into the database!
+[12:30:05:663] [Singular-DEBUG] Switched targets!
+[12:30:05:663] [Singular-DEBUG] Melee Distance: 5
+[12:30:05:663] [Singular-DEBUG] Health: 30951
+[12:30:05:663] [Singular-DEBUG] Level: 80
+[12:30:15:269] [Singular-DEBUG] Switched targets!
+[12:30:15:270] [Singular-DEBUG] Melee Distance: 5
+[12:30:15:270] [Singular-DEBUG] Health: 61902
+[12:30:15:270] [Singular-DEBUG] Level: 80
+[12:30:19:796] [Singular-DEBUG] Switched targets!
+[12:30:19:796] [Singular-DEBUG] Melee Distance: 5.333333
+[12:30:19:796] [Singular-DEBUG] Health: 18943
+[12:30:19:797] [Singular-DEBUG] Level: 80
+[12:30:20:295] [Singular-DEBUG] Switched targets!
+[12:30:20:295] [Singular-DEBUG] Melee Distance: 5
+[12:30:20:295] [Singular-DEBUG] Health: 61902
+[12:30:20:295] [Singular-DEBUG] Level: 80
+[12:34:30:359] Not in game
+[12:34:31:967] Stop called!
+[12:34:32:499] Wow exited, Honorbuddy stopped!
+[12:34:32:499] Not in game
+[12:34:41:970] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()

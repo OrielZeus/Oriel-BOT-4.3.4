@@ -1,0 +1,231 @@
+[15:56:18:310] Logging in...
+[15:56:20:978] Logged into CodeDeception local server
+[15:56:22:183] Attached to WoW with ID 12444
+[15:56:22:268] Honorbuddy v2.0.0.5883 started!
+[15:56:22:269] Using WoW with process ID 12444
+[15:56:22:269] Platform: Microsoft Windows NT 6.2.9200.0
+[15:56:22:269] Executable Path: D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[15:56:22:273] Character is a level 83 BloodElf Warlock
+[15:56:22:273] Current zone is Infralar
+[15:56:22:276] New bot added!: ArchaeologyBuddy
+[15:56:22:491] [Instancebuddy]: ----------------------------------------------------------------------
+[15:56:22:493] [Instancebuddy]: Currently supported tanking dungeons :
+[15:56:22:494] [Instancebuddy]: (This list will update itself automatically)
+[15:56:22:494] [Instancebuddy]: 
+[15:56:22:494] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[15:56:22:494] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[15:56:22:494] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[15:56:22:494] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[15:56:22:494] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[15:56:22:495] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[15:56:22:495] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[15:56:22:495] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[15:56:22:495] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[15:56:22:495] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[15:56:22:495] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[15:56:22:495] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[15:56:22:495] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[15:56:22:495] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[15:56:22:495] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[15:56:22:495] [Instancebuddy]: ----------------------------------------------------------------------
+[15:56:22:610] New bot added!: Instancebuddy
+[15:56:22:615] New bot added!: BGBuddy
+[15:56:22:689] New bot added!: Gatherbuddy2
+[15:56:22:691] New bot added!: Grind Bot
+[15:56:22:693] New bot added!: Questing
+[15:56:22:702] New bot added!: Mixed Mode
+[15:56:22:707] New bot added!: PartyBot
+[15:56:25:384] New bot added!: Combat Bot
+[15:56:25:384] New bot added!: ProfessionBuddy
+[15:56:25:408] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[15:56:25:408] KillBetweenHotspots: True
+[15:56:25:408] AdvancedSettingsMode: True
+[15:56:25:408] LogoutForInactivity: False
+[15:56:25:408] LogoutInactivityTimer: 10
+[15:56:25:408] LogoutInactivityUseForceQuit: False
+[15:56:25:408] ProfileDebuggingMode: False
+[15:56:25:408] FoodAmount: 0
+[15:56:25:408] DrinkAmount: 0
+[15:56:25:408] EnabledPlugins:
+[15:56:25:408]     AutoEquip2
+[15:56:25:408]     Bug Submitter
+[15:56:25:408]     Refreshment Detection
+[15:56:25:408]     Talented
+[15:56:25:408] FormLocationX: -32008
+[15:56:25:408] FormLocationY: -32031
+[15:56:25:408] FormWidth: 396
+[15:56:25:408] FormHeight: 302
+[15:56:25:408] SelectedBotIndex: 2
+[15:56:25:408] UseFlightPaths: False
+[15:56:25:408] FindMountAutomatically: True
+[15:56:25:408] UseRandomMount: True
+[15:56:25:408] FoodName: 33454
+[15:56:25:408] DrinkName has no value yet!
+[15:56:25:408] MountName has no value yet!
+[15:56:25:408] FlyingMountName has no value yet!
+[15:56:25:408] LootMobs: True
+[15:56:25:408] SkinMobs: False
+[15:56:25:408] NinjaSkin: False
+[15:56:25:408] LootChests: True
+[15:56:25:408] HarvestMinerals: False
+[15:56:25:408] HarvestHerbs: False
+[15:56:25:408] UseMount: True
+[15:56:25:408] PullDistance: 45
+[15:56:25:408] LootRadius: 45
+[15:56:25:408] FindVendorsAutomatically: False
+[15:56:25:408] TrainNewSkills: False
+[15:56:25:408] LearnFlightPaths: True
+[15:56:25:408] LastUsedPath has no value yet!
+[15:56:25:408] MountDistance: 75
+[15:56:25:408] RessAtSpiritHealers: False
+[15:56:25:408] GroundMountFarmingMode: False
+[15:56:25:408] FoodAmount: 0
+[15:56:25:408] DrinkAmount: 0
+[15:56:25:408] FormLocationX: -32008
+[15:56:25:408] FormLocationY: -32031
+[15:56:25:408] SelectedBotIndex: 2
+[15:56:25:408] UseFlightPaths: False
+[15:56:25:408] FindMountAutomatically: True
+[15:56:25:408] UseRandomMount: True
+[15:56:25:408] FoodName: 33454
+[15:56:25:408] DrinkName has no value yet!
+[15:56:25:408] MountName has no value yet!
+[15:56:25:408] LootMobs: True
+[15:56:25:408] SkinMobs: False
+[15:56:25:408] NinjaSkin: False
+[15:56:25:408] LootChests: True
+[15:56:25:408] HarvestMinerals: False
+[15:56:25:408] HarvestHerbs: False
+[15:56:25:408] UseMount: True
+[15:56:25:408] PullDistance: 45
+[15:56:25:408] LootRadius: 45
+[15:56:25:408] FindVendorsAutomatically: False
+[15:56:25:408] TrainNewSkills: False
+[15:56:25:408] LearnFlightPaths: True
+[15:56:25:408] LastUsedPath has no value yet!
+[15:56:25:408] MountDistance: 75
+[15:56:25:408] RessAtSpiritHealers: False
+[15:56:25:409] Please wait a few seconds while Honorbuddy initializes.
+[15:56:25:410] Activity: Initializing.
+[15:56:25:411] Activity: Loading memory management & tables
+[15:56:25:452] Activity: Loading Spells
+[15:56:25:462] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[15:56:25:462] V: 2.0.0.5883
+[15:56:25:518] Activity: Initializing Spell Manager
+[15:56:25:579] Activity: Initializing Plugins
+[15:56:25:587] 
+[15:56:27:805] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[15:56:27:805] Ignore this exception
+[15:56:29:862] [WeigtSet] Selected weight set: Warlock-Destruction
+[15:56:32:068] ItemForAura: Loading config file: D:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[15:56:32:078] Falta el elemento raíz.
+[15:56:32:078] ItemForAura: Continuing with Default Config Values
+[15:56:32:078] ItemForAura - Questhelper - Version 2.0 Loaded.
+[15:56:32:079] Falta el elemento raíz.
+[15:56:32:079] ItemForAura: Continuing with Default Config Values
+[15:56:33:037] Activity: Initializing Navigator
+[15:56:33:165] Activity: Initializing Blackspot Manager
+[15:56:33:167] Activity: Initializing Battlegrounds
+[15:56:33:171] Activity: Initializing Flight Paths
+[15:56:33:175] Activity: Initializing Routines
+[15:56:33:178] Building spell book
+[15:56:33:182] Spell book built
+[15:56:33:183] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[15:56:34:960] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[15:56:36:829] Activity: Initialization complete
+[15:56:36:829] Initialization complete.
+[15:56:36:831] Activity: Honorbuddy Startup Complete
+[15:56:36:855] Starting the bot!
+[15:56:36:894] This profile does not contain any profiles fitting the character!
+[15:56:36:894] Stop called!
+[15:56:37:946] Downloaded tilemap Deephome
+[15:56:37:952] Changed tilemap to Deephome, Tiled: True
+[15:56:37:974] Changing current profile to Empty Profile
+[15:56:37:982] Chose Singular v2 $Revision: 605 $ as your combat class!
+[15:56:37:989] [Singular] Starting Singular v2.0.0.0
+[15:56:37:989] [Singular] Determining talent spec.
+[15:56:38:076] [Singular-DEBUG] [Talents] Best Tree: 31
+[15:56:38:077] [Singular] Current spec is  Destruction Warlock
+[15:56:38:079] [Singular-DEBUG] Creating Combat behavior.
+[15:56:38:088] [Singular] Building method list
+[15:56:38:093] [Singular] Added 377 methods
+[15:56:38:096] [Singular-DEBUG] CreateDestructionWarlockNormalCombat is a match!
+[15:56:38:097] [Singular]  Using CreateDestructionWarlockNormalCombat for Destruction Warlock - Combat (Priority: 0)
+[15:56:38:139] [Singular-DEBUG] Creating Pull behavior.
+[15:56:38:140] [Singular-DEBUG] CreateDestructionWarlockNormalPull is a match!
+[15:56:38:140] [Singular]  Using CreateDestructionWarlockNormalPull for Destruction Warlock - Pull (Priority: 0)
+[15:56:38:143] [Singular-DEBUG] Creating Rest behavior.
+[15:56:38:143] [Singular-DEBUG] CreateWarlockRest is a match!
+[15:56:38:143] [Singular]  Using CreateWarlockRest for Destruction Warlock - Rest (Priority: 0)
+[15:56:38:150] [Singular-DEBUG] Creating CombatBuffs behavior.
+[15:56:38:150] [Singular-DEBUG] CreateWarlockCombatBuffs is a match!
+[15:56:38:150] [Singular]  Using CreateWarlockCombatBuffs for Destruction Warlock - CombatBuffs (Priority: 0)
+[15:56:38:158] [Singular-DEBUG] Creating Heal behavior.
+[15:56:38:165] [Singular-DEBUG] Creating PullBuffs behavior.
+[15:56:38:176] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[15:56:38:177] [Singular-DEBUG] CreateWarlockPreCombatBuffs is a match!
+[15:56:38:177] [Singular]  Using CreateWarlockPreCombatBuffs for Destruction Warlock - PreCombatBuffs (Priority: 0)
+[15:56:38:178] [Singular-DEBUG] CreateDestructionWarlockPreCombatBuffs is a match!
+[15:56:38:178] [Singular]  Using CreateDestructionWarlockPreCombatBuffs for Destruction Warlock - PreCombatBuffs (Priority: 1)
+[15:56:38:195] [Singular] Behaviors created!
+[15:56:38:220] [Singular-DEBUG] Attached combat log
+[15:56:38:269] Cleared POI
+[15:56:38:270] Cleared POI - Reason Starting up
+[15:56:38:270] Cleared POI
+[15:56:38:697] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[15:56:39:075] [AutoEquip]: You have not selected a weapon style yet. Please open the configuration and check your settings.
+[15:56:39:192] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[15:56:39:272] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[15:56:39:272] Cleared POI - Reason Exception in Root.Tick()
+[15:56:39:272] Cleared POI
+[15:56:39:375] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[15:56:39:443] [Singular] Currect target is invalid. Switching to Centurión Crepuscular!
+[15:56:39:610] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[15:56:39:725] [Singular-DEBUG] Switched targets!
+[15:56:39:726] [Singular-DEBUG] Melee Distance: 5
+[15:56:39:726] [Singular-DEBUG] Health: 44679
+[15:56:39:726] [Singular-DEBUG] Level: 82
+[15:56:39:805] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[15:56:39:868] Activity: Loading Tile/s
+[15:56:39:868] Loading Deephome_30_32
+[15:56:40:488] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[15:56:46:513] Stop called!
+[15:56:46:533] Activity: Honorbuddy Stopped

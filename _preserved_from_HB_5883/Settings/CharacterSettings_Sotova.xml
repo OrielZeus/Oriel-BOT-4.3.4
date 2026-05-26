@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CharacterSettings>
+  <UseMount>True</UseMount>
+  <MountName></MountName>
+  <FlyingMountName></FlyingMountName>
+  <UseRandomMount>True</UseRandomMount>
+  <FindMountAutomatically>True</FindMountAutomatically>
+  <MountDistance>75</MountDistance>
+  <LearnFlightPaths>True</LearnFlightPaths>
+  <!--Allow the bot to use flight paths. (Note: this will also allow the bot to interact with new flightmasters to learn new connections.-->
+  <UseFlightPaths>False</UseFlightPaths>
+  <FindVendorsAutomatically>False</FindVendorsAutomatically>
+  <TrainNewSkills>False</TrainNewSkills>
+  <DrinkAmount>0</DrinkAmount>
+  <FoodAmount>0</FoodAmount>
+  <MailRecipient></MailRecipient>
+  <FoodName>58262</FoodName>
+  <DrinkName></DrinkName>
+  <LootMobs>True</LootMobs>
+  <SkinMobs>False</SkinMobs>
+  <LootChests>True</LootChests>
+  <NinjaSkin>False</NinjaSkin>
+  <HarvestMinerals>False</HarvestMinerals>
+  <HarvestHerbs>False</HarvestHerbs>
+  <LootRadius>45</LootRadius>
+  <PullDistance>45</PullDistance>
+  <FormLocationX>-32008</FormLocationX>
+  <FormLocationY>-32031</FormLocationY>
+  <FormWidth>396</FormWidth>
+  <FormHeight>302</FormHeight>
+  <!--The last selected index used by the Combobox in the form.-->
+  <SelectedBotIndex>2</SelectedBotIndex>
+  <LastUsedPath></LastUsedPath>
+  <RessAtSpiritHealers>False</RessAtSpiritHealers>
+</CharacterSettings>

@@ -1,0 +1,8 @@
+[15:16:57:175] Logging in...
+[15:16:59:892] Logged into CodeDeception local server
+[15:17:01:482] -------------------------------
+[15:17:01:483] You have not selected a valid instance of WoW to attach to!
+[15:17:01:483] Please restart Honorbuddy and choose a valid instance of WoW to use Honorbuddy with!
+[15:17:01:483] This version of Honorbuddy only supports WoW Build #15595
+[15:17:01:483] You are currently on build #0
+[15:17:01:483] -------------------------------

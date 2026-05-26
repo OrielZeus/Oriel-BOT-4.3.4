@@ -1,0 +1,1137 @@
+[10:59:00 a. m.:760] Logging in...
+[10:59:01 a. m.:431] Logged into local server
+[10:59:01 a. m.:911] Attached to WoW with ID 36032
+[10:59:02 a. m.:003] Mesh folder path does not exist, creating folder at path: C:\Users\Oriel\AppData\Local\HonorbuddyMeshes
+[10:59:02 a. m.:031] Honorbuddy v2.0.0.5999 started!
+[10:59:02 a. m.:031] Using WoW with process ID 36032
+[10:59:02 a. m.:031] Platform: Microsoft Windows NT 6.2.9200.0
+[10:59:02 a. m.:031] Executable Path: D:\HB elmer\HB elmer 4.3.4\Honorbuddy.exe
+[10:59:02 a. m.:041] Character is a level 1 BloodElf Mage
+[10:59:02 a. m.:041] Current zone is Bosque Canción Eterna
+[10:59:02 a. m.:285] New bot added!: ArchaeologyBuddy
+[10:59:02 a. m.:577] New bot added!: Instancebuddy
+[10:59:02 a. m.:579] New bot added!: BGBuddy
+[10:59:02 a. m.:708] New bot added!: DungeonBuddy
+[10:59:02 a. m.:738] New bot added!: Gatherbuddy2
+[10:59:02 a. m.:739] New bot added!: Grind Bot
+[10:59:02 a. m.:744] New bot added!: Questing
+[10:59:02 a. m.:764] New bot added!: Mixed Mode
+[10:59:02 a. m.:766] New bot added!: PartyBot
+[10:59:05 a. m.:518] H: 47-8D-48-B1-EF-C4-AB-91-0A-D5-56-4D-0C-2E-0B-38-B5-92-49-A6
+[10:59:05 a. m.:519] V: 2.0.0.5999
+[10:59:05 a. m.:520] New bot added!: Combat Bot
+[10:59:05 a. m.:520] New bot added!: Vitalic Bot
+[10:59:05 a. m.:520] New bot added!: AutoAngler
+[10:59:05 a. m.:520] New bot added!: LazyRaider
+[10:59:05 a. m.:520] New bot added!: MrFishIt [1.0.5]
+[10:59:05 a. m.:520] New bot added!: ProfessionBuddy
+[10:59:05 a. m.:526] MeshesFolderPath: C:\Users\Oriel\AppData\Local\HonorbuddyMeshes
+[10:59:05 a. m.:526] KillBetweenHotspots: True
+[10:59:05 a. m.:526] AdvancedSettingsMode: False
+[10:59:05 a. m.:526] LogoutForInactivity: True
+[10:59:05 a. m.:526] LogoutInactivityTimer: 10
+[10:59:05 a. m.:526] LogoutInactivityUseForceQuit: False
+[10:59:05 a. m.:526] ProfileDebuggingMode: False
+[10:59:05 a. m.:526] FoodAmount: 0
+[10:59:05 a. m.:526] DrinkAmount: 0
+[10:59:05 a. m.:526] EnabledPlugins:
+[10:59:05 a. m.:526]     Bug Submitter
+[10:59:05 a. m.:526]     Refreshment Detection
+[10:59:05 a. m.:526]     Talented
+[10:59:05 a. m.:526] FormLocationX: -32008
+[10:59:05 a. m.:526] FormLocationY: -32031
+[10:59:05 a. m.:526] FormWidth: 396
+[10:59:05 a. m.:526] FormHeight: 302
+[10:59:05 a. m.:526] SelectedBotIndex: 1
+[10:59:05 a. m.:526] UseFlightPaths: False
+[10:59:05 a. m.:526] FindMountAutomatically: False
+[10:59:05 a. m.:526] UseRandomMount: False
+[10:59:05 a. m.:526] FoodName: 58268
+[10:59:05 a. m.:526] DrinkName: 58257
+[10:59:05 a. m.:526] MountName: 61447
+[10:59:05 a. m.:526] FlyingMountName: 93326
+[10:59:05 a. m.:526] LootMobs: True
+[10:59:05 a. m.:526] SkinMobs: False
+[10:59:05 a. m.:526] NinjaSkin: False
+[10:59:05 a. m.:526] LootChests: True
+[10:59:05 a. m.:526] HarvestMinerals: False
+[10:59:05 a. m.:526] HarvestHerbs: False
+[10:59:05 a. m.:526] UseMount: False
+[10:59:05 a. m.:526] PullDistance: 45
+[10:59:05 a. m.:526] LootRadius: 45
+[10:59:05 a. m.:526] FindVendorsAutomatically: False
+[10:59:05 a. m.:526] TrainNewSkills: False
+[10:59:05 a. m.:526] LearnFlightPaths: True
+[10:59:05 a. m.:526] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[10:59:05 a. m.:526] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[10:59:05 a. m.:526] MountDistance: 75
+[10:59:05 a. m.:526] RessAtSpiritHealers: False
+[10:59:05 a. m.:526] GroundMountFarmingMode: False
+[10:59:05 a. m.:526] FoodAmount: 0
+[10:59:05 a. m.:526] DrinkAmount: 0
+[10:59:05 a. m.:526] FormLocationX: -32008
+[10:59:05 a. m.:526] FormLocationY: -32031
+[10:59:05 a. m.:526] SelectedBotIndex: 1
+[10:59:05 a. m.:526] UseFlightPaths: False
+[10:59:05 a. m.:526] FindMountAutomatically: False
+[10:59:05 a. m.:526] UseRandomMount: False
+[10:59:05 a. m.:526] FoodName: 58268
+[10:59:05 a. m.:526] DrinkName: 58257
+[10:59:05 a. m.:526] MountName: 61447
+[10:59:05 a. m.:526] LootMobs: True
+[10:59:05 a. m.:526] SkinMobs: False
+[10:59:05 a. m.:526] NinjaSkin: False
+[10:59:05 a. m.:526] LootChests: True
+[10:59:05 a. m.:526] HarvestMinerals: False
+[10:59:05 a. m.:526] HarvestHerbs: False
+[10:59:05 a. m.:526] UseMount: False
+[10:59:05 a. m.:526] PullDistance: 45
+[10:59:05 a. m.:526] LootRadius: 45
+[10:59:05 a. m.:526] FindVendorsAutomatically: False
+[10:59:05 a. m.:526] TrainNewSkills: False
+[10:59:05 a. m.:526] LearnFlightPaths: True
+[10:59:05 a. m.:526] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[10:59:05 a. m.:526] MountDistance: 75
+[10:59:05 a. m.:526] RessAtSpiritHealers: False
+[10:59:05 a. m.:526] Please wait a few seconds while Honorbuddy initializes.
+[10:59:05 a. m.:526] Activity: Initializing.
+[10:59:05 a. m.:528] Activity: Loading memory management & tables
+[10:59:05 a. m.:559] Activity: Loading Spells
+[10:59:05 a. m.:577] Activity: Initializing Spell Manager
+[10:59:05 a. m.:598] Activity: Initializing Plugins
+[10:59:05 a. m.:608] 
+[10:59:06 a. m.:379] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[10:59:06 a. m.:379] Ignore this exception
+[10:59:07 a. m.:277] [WeightSet] Selected weight set: Mage-Arcane
+[10:59:07 a. m.:762] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[10:59:07 a. m.:768] ItemForAura: Active1=True
+[10:59:07 a. m.:768] ItemForAura: Active2=True
+[10:59:07 a. m.:768] ItemForAura: Active3=True
+[10:59:07 a. m.:768] ItemForAura: Active4=True
+[10:59:07 a. m.:768] ItemForAura: Active5=True
+[10:59:07 a. m.:768] ItemForAura: Active6=True
+[10:59:07 a. m.:768] ItemForAura: Item1=58165
+[10:59:07 a. m.:768] ItemForAura: Item2=38619
+[10:59:07 a. m.:768] ItemForAura: Item3=38512
+[10:59:07 a. m.:768] ItemForAura: Item4=38622
+[10:59:07 a. m.:768] ItemForAura: Item5=38623
+[10:59:07 a. m.:768] ItemForAura: Item6=38624
+[10:59:07 a. m.:768] ItemForAura: Aura1=79651
+[10:59:07 a. m.:768] ItemForAura: Aura2=54178
+[10:59:07 a. m.:768] ItemForAura: Aura3=54176
+[10:59:07 a. m.:768] ItemForAura: Aura4=51623
+[10:59:07 a. m.:768] ItemForAura: Aura5=51623
+[10:59:07 a. m.:768] ItemForAura: Aura6=51623
+[10:59:07 a. m.:768] ItemForAura: Quest11=0
+[10:59:07 a. m.:768] ItemForAura: Quest21=0
+[10:59:07 a. m.:768] ItemForAura: Quest31=0
+[10:59:07 a. m.:768] ItemForAura: Quest41=0
+[10:59:07 a. m.:768] ItemForAura: Quest51=0
+[10:59:07 a. m.:768] ItemForAura: Quest61=0
+[10:59:07 a. m.:768] ItemForAura: Quest12=0
+[10:59:07 a. m.:768] ItemForAura: Quest22=0
+[10:59:07 a. m.:768] ItemForAura: Quest32=0
+[10:59:07 a. m.:768] ItemForAura: Quest42=0
+[10:59:07 a. m.:768] ItemForAura: Quest52=0
+[10:59:07 a. m.:768] ItemForAura: Quest62=0
+[10:59:07 a. m.:768] ItemForAura: Quest13=0
+[10:59:07 a. m.:768] ItemForAura: Quest23=0
+[10:59:07 a. m.:768] ItemForAura: Quest33=0
+[10:59:07 a. m.:768] ItemForAura: Quest43=0
+[10:59:07 a. m.:768] ItemForAura: Quest53=0
+[10:59:07 a. m.:768] ItemForAura: Quest63=0
+[10:59:07 a. m.:768] ItemForAura: Combat1=False
+[10:59:07 a. m.:768] ItemForAura: Combat2=False
+[10:59:07 a. m.:768] ItemForAura: Combat3=False
+[10:59:07 a. m.:768] ItemForAura: Combat4=False
+[10:59:07 a. m.:768] ItemForAura: Combat5=False
+[10:59:07 a. m.:768] ItemForAura: Combat6=False
+[10:59:07 a. m.:768] ItemForAura - Questhelper - Version 2.0 Loaded.
+[10:59:07 a. m.:768] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[10:59:07 a. m.:768] ItemForAura: Active1=True
+[10:59:07 a. m.:768] ItemForAura: Active2=True
+[10:59:07 a. m.:768] ItemForAura: Active3=True
+[10:59:07 a. m.:768] ItemForAura: Active4=True
+[10:59:07 a. m.:768] ItemForAura: Active5=True
+[10:59:07 a. m.:768] ItemForAura: Active6=True
+[10:59:07 a. m.:768] ItemForAura: Item1=58165
+[10:59:07 a. m.:768] ItemForAura: Item2=38619
+[10:59:07 a. m.:768] ItemForAura: Item3=38512
+[10:59:07 a. m.:768] ItemForAura: Item4=38622
+[10:59:07 a. m.:768] ItemForAura: Item5=38623
+[10:59:07 a. m.:768] ItemForAura: Item6=38624
+[10:59:07 a. m.:768] ItemForAura: Aura1=79651
+[10:59:07 a. m.:768] ItemForAura: Aura2=54178
+[10:59:07 a. m.:768] ItemForAura: Aura3=54176
+[10:59:07 a. m.:768] ItemForAura: Aura4=51623
+[10:59:07 a. m.:768] ItemForAura: Aura5=51623
+[10:59:07 a. m.:768] ItemForAura: Aura6=51623
+[10:59:07 a. m.:768] ItemForAura: Quest11=0
+[10:59:07 a. m.:768] ItemForAura: Quest21=0
+[10:59:07 a. m.:768] ItemForAura: Quest31=0
+[10:59:07 a. m.:768] ItemForAura: Quest41=0
+[10:59:07 a. m.:768] ItemForAura: Quest51=0
+[10:59:07 a. m.:768] ItemForAura: Quest61=0
+[10:59:07 a. m.:768] ItemForAura: Quest12=0
+[10:59:07 a. m.:768] ItemForAura: Quest22=0
+[10:59:07 a. m.:768] ItemForAura: Quest32=0
+[10:59:07 a. m.:768] ItemForAura: Quest42=0
+[10:59:07 a. m.:768] ItemForAura: Quest52=0
+[10:59:07 a. m.:768] ItemForAura: Quest62=0
+[10:59:07 a. m.:768] ItemForAura: Quest13=0
+[10:59:07 a. m.:768] ItemForAura: Quest23=0
+[10:59:07 a. m.:768] ItemForAura: Quest33=0
+[10:59:07 a. m.:768] ItemForAura: Quest43=0
+[10:59:07 a. m.:768] ItemForAura: Quest53=0
+[10:59:07 a. m.:768] ItemForAura: Quest63=0
+[10:59:07 a. m.:768] ItemForAura: Combat1=False
+[10:59:07 a. m.:768] ItemForAura: Combat2=False
+[10:59:07 a. m.:768] ItemForAura: Combat3=False
+[10:59:07 a. m.:768] ItemForAura: Combat4=False
+[10:59:07 a. m.:768] ItemForAura: Combat5=False
+[10:59:07 a. m.:768] ItemForAura: Combat6=False
+[10:59:08 a. m.:624] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[10:59:08 a. m.:624] ItemForAura: Active1=True
+[10:59:08 a. m.:624] ItemForAura: Active2=True
+[10:59:08 a. m.:624] ItemForAura: Active3=True
+[10:59:08 a. m.:624] ItemForAura: Active4=True
+[10:59:08 a. m.:624] ItemForAura: Active5=True
+[10:59:08 a. m.:624] ItemForAura: Active6=True
+[10:59:08 a. m.:624] ItemForAura: Item1=58165
+[10:59:08 a. m.:624] ItemForAura: Item2=38619
+[10:59:08 a. m.:625] ItemForAura: Item3=38512
+[10:59:08 a. m.:625] ItemForAura: Item4=38622
+[10:59:08 a. m.:625] ItemForAura: Item5=38623
+[10:59:08 a. m.:625] ItemForAura: Item6=38624
+[10:59:08 a. m.:625] ItemForAura: Aura1=79651
+[10:59:08 a. m.:625] ItemForAura: Aura2=54178
+[10:59:08 a. m.:625] ItemForAura: Aura3=54176
+[10:59:08 a. m.:625] ItemForAura: Aura4=51623
+[10:59:08 a. m.:625] ItemForAura: Aura5=51623
+[10:59:08 a. m.:625] ItemForAura: Aura6=51623
+[10:59:08 a. m.:625] ItemForAura: Quest11=0
+[10:59:08 a. m.:625] ItemForAura: Quest21=0
+[10:59:08 a. m.:625] ItemForAura: Quest31=0
+[10:59:08 a. m.:625] ItemForAura: Quest41=0
+[10:59:08 a. m.:625] ItemForAura: Quest51=0
+[10:59:08 a. m.:625] ItemForAura: Quest61=0
+[10:59:08 a. m.:625] ItemForAura: Quest12=0
+[10:59:08 a. m.:625] ItemForAura: Quest22=0
+[10:59:08 a. m.:625] ItemForAura: Quest32=0
+[10:59:08 a. m.:625] ItemForAura: Quest42=0
+[10:59:08 a. m.:625] ItemForAura: Quest52=0
+[10:59:08 a. m.:625] ItemForAura: Quest62=0
+[10:59:08 a. m.:625] ItemForAura: Quest13=0
+[10:59:08 a. m.:625] ItemForAura: Quest23=0
+[10:59:08 a. m.:625] ItemForAura: Quest33=0
+[10:59:08 a. m.:625] ItemForAura: Quest43=0
+[10:59:08 a. m.:625] ItemForAura: Quest53=0
+[10:59:08 a. m.:625] ItemForAura: Quest63=0
+[10:59:08 a. m.:625] ItemForAura: Combat1=False
+[10:59:08 a. m.:625] ItemForAura: Combat2=False
+[10:59:08 a. m.:625] ItemForAura: Combat3=False
+[10:59:08 a. m.:625] ItemForAura: Combat4=False
+[10:59:08 a. m.:625] ItemForAura: Combat5=False
+[10:59:08 a. m.:625] ItemForAura: Combat6=False
+[10:59:08 a. m.:625] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[10:59:08 a. m.:625] ItemForAura: Active1=True
+[10:59:08 a. m.:625] ItemForAura: Active2=True
+[10:59:08 a. m.:625] ItemForAura: Active3=True
+[10:59:08 a. m.:625] ItemForAura: Active4=True
+[10:59:08 a. m.:625] ItemForAura: Active5=True
+[10:59:08 a. m.:625] ItemForAura: Active6=True
+[10:59:08 a. m.:625] ItemForAura: Item1=58165
+[10:59:08 a. m.:625] ItemForAura: Item2=38619
+[10:59:08 a. m.:625] ItemForAura: Item3=38512
+[10:59:08 a. m.:625] ItemForAura: Item4=38622
+[10:59:08 a. m.:625] ItemForAura: Item5=38623
+[10:59:08 a. m.:625] ItemForAura: Item6=38624
+[10:59:08 a. m.:625] ItemForAura: Aura1=79651
+[10:59:08 a. m.:625] ItemForAura: Aura2=54178
+[10:59:08 a. m.:625] ItemForAura: Aura3=54176
+[10:59:08 a. m.:625] ItemForAura: Aura4=51623
+[10:59:08 a. m.:625] ItemForAura: Aura5=51623
+[10:59:08 a. m.:625] ItemForAura: Aura6=51623
+[10:59:08 a. m.:625] ItemForAura: Quest11=0
+[10:59:08 a. m.:625] ItemForAura: Quest21=0
+[10:59:08 a. m.:625] ItemForAura: Quest31=0
+[10:59:08 a. m.:625] ItemForAura: Quest41=0
+[10:59:08 a. m.:625] ItemForAura: Quest51=0
+[10:59:08 a. m.:625] ItemForAura: Quest61=0
+[10:59:08 a. m.:625] ItemForAura: Quest12=0
+[10:59:08 a. m.:625] ItemForAura: Quest22=0
+[10:59:08 a. m.:625] ItemForAura: Quest32=0
+[10:59:08 a. m.:625] ItemForAura: Quest42=0
+[10:59:08 a. m.:625] ItemForAura: Quest52=0
+[10:59:08 a. m.:625] ItemForAura: Quest62=0
+[10:59:08 a. m.:625] ItemForAura: Quest13=0
+[10:59:08 a. m.:625] ItemForAura: Quest23=0
+[10:59:08 a. m.:625] ItemForAura: Quest33=0
+[10:59:08 a. m.:625] ItemForAura: Quest43=0
+[10:59:08 a. m.:625] ItemForAura: Quest53=0
+[10:59:08 a. m.:625] ItemForAura: Quest63=0
+[10:59:08 a. m.:625] ItemForAura: Combat1=False
+[10:59:08 a. m.:625] ItemForAura: Combat2=False
+[10:59:08 a. m.:625] ItemForAura: Combat3=False
+[10:59:08 a. m.:625] ItemForAura: Combat4=False
+[10:59:08 a. m.:625] ItemForAura: Combat5=False
+[10:59:08 a. m.:625] ItemForAura: Combat6=False
+[10:59:09 a. m.:029] Activity: Initializing Navigator
+[10:59:09 a. m.:029] Activity: Initializing Blackspot Manager
+[10:59:09 a. m.:037] Activity: Initializing Battlegrounds
+[10:59:09 a. m.:038] Activity: Initializing Flight Paths
+[10:59:09 a. m.:068] Activity: Initializing Routines
+[10:59:09 a. m.:070] Building spell book
+[10:59:09 a. m.:071] Spell book built
+[10:59:09 a. m.:079] Compiling D:\HB elmer\HB elmer 4.3.4\CustomClasses\ShamWOW
+[10:59:09 a. m.:760] Compiling D:\HB elmer\HB elmer 4.3.4\CustomClasses\Singular
+[10:59:11 a. m.:070] Activity: Initialization complete
+[10:59:11 a. m.:070] Initialization complete.
+[10:59:11 a. m.:070] Activity: Honorbuddy Startup Complete
+[10:59:11 a. m.:110] Downloaded tilemap Expansion01
+[10:59:11 a. m.:114] Changed tilemap to Expansion01, Tiled: True
+[10:59:11 a. m.:279] Changing current profile to [H - Quest] 1-5 Blood Elf [Kick]
+[10:59:11 a. m.:282] Starting the bot!
+[10:59:11 a. m.:405] Changing current profile to [H - Quest] 1-5 Blood Elf [Kick]
+[10:59:11 a. m.:802] Chose Singular v2 $Revision: 649 $ as your combat class!
+[10:59:11 a. m.:803] [Singular] Starting Singular v2.0.0.0
+[10:59:11 a. m.:803] [Singular] Determining talent spec.
+[10:59:11 a. m.:818] [Singular] Current spec is  Lowbie
+[10:59:11 a. m.:828] [Singular-DEBUG] Creating Combat behavior.
+[10:59:11 a. m.:829] [Singular] Building method list
+[10:59:11 a. m.:830] [Singular] Added 426 methods
+[10:59:11 a. m.:834] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[10:59:11 a. m.:834] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[10:59:11 a. m.:845] [Singular-DEBUG] Creating Pull behavior.
+[10:59:11 a. m.:846] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[10:59:11 a. m.:846] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[10:59:11 a. m.:847] [Singular-DEBUG] Creating Rest behavior.
+[10:59:11 a. m.:848] [Singular] Using default rest behavior.
+[10:59:11 a. m.:848] [Singular-DEBUG] Creating CombatBuffs behavior.
+[10:59:11 a. m.:849] [Singular-DEBUG] Creating Heal behavior.
+[10:59:11 a. m.:850] [Singular-DEBUG] Creating PullBuffs behavior.
+[10:59:11 a. m.:851] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[10:59:11 a. m.:852] [Singular-DEBUG] CreateMageBuffs is a match!
+[10:59:11 a. m.:852] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[10:59:11 a. m.:854] [Singular] Behaviors created!
+[10:59:11 a. m.:867] [Singular-DEBUG] Attached combat log
+[10:59:11 a. m.:964] Cleared POI
+[10:59:11 a. m.:965] Cleared POI - Reason Starting up
+[10:59:11 a. m.:965] Cleared POI
+[10:59:12 a. m.:024] Inserting CodeBot [Gossip, Questgiver] into the database!
+[10:59:12 a. m.:027] Inserting Halak Wizelfix [Gossip, Questgiver] into the database!
+[10:59:12 a. m.:034] Inserting Sunstrider Mana Tap Counter [Questgiver] into the database!
+[10:59:12 a. m.:040] Inserting Delios Silverblade [Gossip, Questgiver, Trainer] into the database!
+[10:59:12 a. m.:047] Inserting Yasmine Teli'Larien [Gossip] into the database!
+[10:59:12 a. m.:948] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:13 a. m.:037] Activity: Downloading Mesh...
+[10:59:13 a. m.:136] Downloaded Expansion01_43_12
+[10:59:13 a. m.:137] Activity: Honorbuddy Startup Complete
+[10:59:13 a. m.:139] Activity: Loading Tile/s
+[10:59:13 a. m.:139] Loading Expansion01_43_12
+[10:59:13 a. m.:286] Compiling quest behavior from 'D:\HB elmer\HB elmer 4.3.4\Quest Behaviors\UserSettings.cs'
+[10:59:13 a. m.:641] Picking up Reclaiming Sunstrider Isle : 8325
+[10:59:13 a. m.:641] Goal: Picking up Reclaiming Sunstrider Isle
+[10:59:13 a. m.:652] Changed POI to:Type: QuestPickUp
+[10:59:13 a. m.:759] Moving to Type: QuestPickUp
+[10:59:13 a. m.:887] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:13 a. m.:891] Moving to Type: QuestPickUp
+[10:59:13 a. m.:977] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:13 a. m.:980] Moving to Type: QuestPickUp
+[10:59:14 a. m.:075] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:14 a. m.:109] InteractDebug:275148712
+[10:59:14 a. m.:116] Interact Done:275148712
+[10:59:16 a. m.:415] [Singular-DEBUG] Switched targets!
+[10:59:16 a. m.:415] [Singular-DEBUG] Melee Distance: 5
+[10:59:16 a. m.:415] [Singular-DEBUG] Health: 100
+[10:59:16 a. m.:415] [Singular-DEBUG] Level: 5
+[10:59:17 a. m.:943] Cleared POI - Reason Quest Completed
+[10:59:17 a. m.:943] Cleared POI
+[10:59:18 a. m.:085] Goal: Goal: Kill Mana Wyrm x 6
+[10:59:18 a. m.:099] Activity: Moving to hotspot
+[10:59:18 a. m.:100] Activity: Downloading Mesh...
+[10:59:18 a. m.:144] Downloaded Expansion01_44_12
+[10:59:18 a. m.:144] Activity: Moving to hotspot
+[10:59:18 a. m.:144] Activity: Loading Tile/s
+[10:59:18 a. m.:144] Loading Expansion01_44_12
+[10:59:18 a. m.:175] Successfully generated path from {10353.24, -6362.698, 34.69079} to {10240.16, -6341.321, 30.84126} in 66 milliseconds
+[10:59:18 a. m.:305] Activity: Moving to hotspot
+[10:59:21 a. m.:111] Activity: Setting Mana Wyrm at 25 yards as your target
+[10:59:21 a. m.:397] [Singular-DEBUG] Switched targets!
+[10:59:21 a. m.:397] [Singular-DEBUG] Melee Distance: 5
+[10:59:21 a. m.:397] [Singular-DEBUG] Health: 41
+[10:59:21 a. m.:397] [Singular-DEBUG] Level: 1
+[10:59:21 a. m.:397] Changed POI to:Type: Kill, Name: Mana Wyrm
+[10:59:21 a. m.:630] [Singular] Casting Fireball on Mana Wyrm
+[10:59:21 a. m.:631] Spell_C::CastSpell(133, 0, 0xF1303BAA00000460, 0) [1]
+[10:59:21 a. m.:720] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:23 a. m.:444] [Singular] Casting Fireball on Mana Wyrm
+[10:59:23 a. m.:445] Spell_C::CastSpell(133, 0, 0xF1303BAA00000460, 0) [2]
+[10:59:23 a. m.:535] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:23 a. m.:910] [Singular] Casting Fireball on Mana Wyrm
+[10:59:23 a. m.:911] Spell_C::CastSpell(133, 0, 0xF1303BAA00000460, 0) [3]
+[10:59:24 a. m.:000] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:25 a. m.:737] [Singular] Casting Fireball on Mana Wyrm
+[10:59:25 a. m.:737] Spell_C::CastSpell(133, 0, 0xF1303BAA00000460, 0) [4]
+[10:59:25 a. m.:818] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:27 a. m.:908] Cleared POI - Reason POI is dead from Combat
+[10:59:27 a. m.:908] Cleared POI
+[10:59:28 a. m.:024] Changed POI to:Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:128] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:223] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:226] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:324] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:326] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:432] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:434] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:537] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:539] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:640] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:646] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:746] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:749] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:854] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:857] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:28 a. m.:972] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:28 a. m.:977] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:064] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:066] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:184] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:189] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:291] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:294] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:390] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:392] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:488] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:490] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:580] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:582] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:690] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:692] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:782] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:784] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:878] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:29 a. m.:880] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:29 a. m.:968] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:30 a. m.:136] InteractDebug:275189312
+[10:59:30 a. m.:138] Interact Done:275189312
+[10:59:30 a. m.:461] Looting Mana Wyrm Guid:0xF1303BAA00000460
+[10:59:30 a. m.:477] Cleared POI - Reason Waiting for loot flag
+[10:59:30 a. m.:477] Cleared POI
+[10:59:30 a. m.:733] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:30 a. m.:735] Changed POI to:Type: Loot, Name: Mana Wyrm
+[10:59:30 a. m.:824] Cleared POI - Reason Already looted
+[10:59:30 a. m.:824] Cleared POI
+[10:59:30 a. m.:922] Activity: Moving to hotspot
+[10:59:32 a. m.:597] Activity: Setting Mana Wyrm at 25 yards as your target
+[10:59:32 a. m.:871] [Singular-DEBUG] Switched targets!
+[10:59:32 a. m.:871] [Singular-DEBUG] Melee Distance: 5
+[10:59:32 a. m.:871] [Singular-DEBUG] Health: 41
+[10:59:32 a. m.:871] [Singular-DEBUG] Level: 1
+[10:59:32 a. m.:871] Changed POI to:Type: Kill, Name: Mana Wyrm
+[10:59:33 a. m.:084] [Singular] Casting Fireball on Mana Wyrm
+[10:59:33 a. m.:084] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [5]
+[10:59:33 a. m.:210] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:34 a. m.:396] [Singular] Casting Fireball on Mana Wyrm
+[10:59:34 a. m.:396] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [6]
+[10:59:34 a. m.:496] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:34 a. m.:508] [Singular] Casting Fireball on Mana Wyrm
+[10:59:34 a. m.:509] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [7]
+[10:59:34 a. m.:608] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:34 a. m.:626] [Singular] Casting Fireball on Mana Wyrm
+[10:59:34 a. m.:626] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [8]
+[10:59:34 a. m.:724] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:34 a. m.:736] [Singular] Casting Fireball on Mana Wyrm
+[10:59:34 a. m.:736] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [9]
+[10:59:34 a. m.:835] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:35 a. m.:848] [Singular] Casting Fireball on Mana Wyrm
+[10:59:35 a. m.:848] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [10]
+[10:59:35 a. m.:929] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:35 a. m.:938] [Singular] Casting Fireball on Mana Wyrm
+[10:59:35 a. m.:940] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [11]
+[10:59:36 a. m.:027] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:36 a. m.:036] [Singular] Casting Fireball on Mana Wyrm
+[10:59:36 a. m.:036] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [12]
+[10:59:36 a. m.:117] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:36 a. m.:126] [Singular] Casting Fireball on Mana Wyrm
+[10:59:36 a. m.:126] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [13]
+[10:59:36 a. m.:213] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:36 a. m.:223] [Singular] Casting Fireball on Mana Wyrm
+[10:59:36 a. m.:223] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [14]
+[10:59:36 a. m.:319] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:36 a. m.:327] [Singular] Casting Fireball on Mana Wyrm
+[10:59:36 a. m.:327] Spell_C::CastSpell(133, 0, 0xF1303BAA00000461, 0) [15]
+[10:59:36 a. m.:415] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:38 a. m.:585] Cleared POI - Reason POI is dead from Combat
+[10:59:38 a. m.:585] Cleared POI
+[10:59:38 a. m.:705] Changed POI to:Type: Loot, Name: Mana Wyrm
+[10:59:38 a. m.:808] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:38 a. m.:912] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:38 a. m.:915] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:009] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:011] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:099] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:101] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:197] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:199] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:286] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:287] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:384] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:386] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:473] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:475] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:565] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:567] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:661] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:663] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:751] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:753] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:849] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:851] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:39 a. m.:940] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:39 a. m.:941] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:40 a. m.:037] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:40 a. m.:039] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:40 a. m.:127] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:40 a. m.:128] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:40 a. m.:252] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:40 a. m.:254] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:40 a. m.:342] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:41 a. m.:015] InteractDebug:275183512
+[10:59:41 a. m.:018] Interact Done:275183512
+[10:59:41 a. m.:332] Looting Mana Wyrm Guid:0xF1303BAA00000461
+[10:59:41 a. m.:345] Cleared POI - Reason Waiting for loot flag
+[10:59:41 a. m.:345] Cleared POI
+[10:59:42 a. m.:107] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:42 a. m.:405] [Singular-DEBUG] Switched targets!
+[10:59:42 a. m.:405] [Singular-DEBUG] Melee Distance: 5
+[10:59:42 a. m.:405] [Singular-DEBUG] Health: 41
+[10:59:42 a. m.:405] [Singular-DEBUG] Level: 1
+[10:59:42 a. m.:405] Changed POI to:Type: Kill, Name: Mana Wyrm
+[10:59:42 a. m.:507] [Singular] Casting Fireball on Mana Wyrm
+[10:59:42 a. m.:508] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [16]
+[10:59:42 a. m.:606] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:43 a. m.:807] [Singular] Casting Fireball on Mana Wyrm
+[10:59:43 a. m.:807] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [17]
+[10:59:43 a. m.:907] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:43 a. m.:926] [Singular] Casting Fireball on Mana Wyrm
+[10:59:43 a. m.:926] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [18]
+[10:59:44 a. m.:017] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:44 a. m.:028] [Singular] Casting Fireball on Mana Wyrm
+[10:59:44 a. m.:029] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [19]
+[10:59:44 a. m.:128] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:44 a. m.:140] [Singular] Casting Fireball on Mana Wyrm
+[10:59:44 a. m.:141] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [20]
+[10:59:44 a. m.:241] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:44 a. m.:258] [Singular] Casting Fireball on Mana Wyrm
+[10:59:44 a. m.:258] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [21]
+[10:59:44 a. m.:348] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:45 a. m.:289] [Singular] Casting Fireball on Mana Wyrm
+[10:59:45 a. m.:290] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [22]
+[10:59:45 a. m.:374] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:45 a. m.:383] [Singular] Casting Fireball on Mana Wyrm
+[10:59:45 a. m.:383] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [23]
+[10:59:45 a. m.:464] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:45 a. m.:473] [Singular] Casting Fireball on Mana Wyrm
+[10:59:45 a. m.:473] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [24]
+[10:59:45 a. m.:556] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:45 a. m.:564] [Singular] Casting Fireball on Mana Wyrm
+[10:59:45 a. m.:564] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [25]
+[10:59:45 a. m.:653] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:45 a. m.:661] [Singular] Casting Fireball on Mana Wyrm
+[10:59:45 a. m.:662] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [26]
+[10:59:45 a. m.:742] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:45 a. m.:752] [Singular] Casting Fireball on Mana Wyrm
+[10:59:45 a. m.:752] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045E, 0) [27]
+[10:59:45 a. m.:840] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:47 a. m.:847] Cleared POI - Reason POI is dead from Combat
+[10:59:47 a. m.:847] Cleared POI
+[10:59:48 a. m.:011] Changed POI to:Type: Loot, Name: Mana Wyrm
+[10:59:48 a. m.:146] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:48 a. m.:349] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:48 a. m.:350] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:48 a. m.:478] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:48 a. m.:480] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:48 a. m.:614] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:48 a. m.:616] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:48 a. m.:777] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:48 a. m.:779] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:48 a. m.:912] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:48 a. m.:914] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:49 a. m.:049] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:49 a. m.:050] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:49 a. m.:179] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:49 a. m.:915] InteractDebug:275195112
+[10:59:49 a. m.:943] Interact Done:275195112
+[10:59:50 a. m.:459] Looting Mana Wyrm Guid:0xF1303BAA0000045E
+[10:59:50 a. m.:548] Cleared POI - Reason Waiting for loot flag
+[10:59:50 a. m.:548] Cleared POI
+[10:59:51 a. m.:339] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:51 a. m.:342] Activity: Moving to hotspot
+[10:59:52 a. m.:096] Activity: Setting Mana Wyrm at 24 yards as your target
+[10:59:52 a. m.:372] [Singular-DEBUG] Switched targets!
+[10:59:52 a. m.:372] [Singular-DEBUG] Melee Distance: 5
+[10:59:52 a. m.:372] [Singular-DEBUG] Health: 41
+[10:59:52 a. m.:372] [Singular-DEBUG] Level: 1
+[10:59:52 a. m.:372] Changed POI to:Type: Kill, Name: Mana Wyrm
+[10:59:52 a. m.:770] [Singular] Casting Fireball on Mana Wyrm
+[10:59:52 a. m.:771] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [28]
+[10:59:52 a. m.:907] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:54 a. m.:113] [Singular] Casting Fireball on Mana Wyrm
+[10:59:54 a. m.:114] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [29]
+[10:59:54 a. m.:253] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:54 a. m.:312] [Singular] Casting Fireball on Mana Wyrm
+[10:59:54 a. m.:313] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [30]
+[10:59:54 a. m.:446] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:54 a. m.:517] [Singular] Casting Fireball on Mana Wyrm
+[10:59:54 a. m.:517] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [31]
+[10:59:54 a. m.:614] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:55 a. m.:587] [Singular] Casting Fireball on Mana Wyrm
+[10:59:55 a. m.:588] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [32]
+[10:59:55 a. m.:686] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:55 a. m.:721] [Singular] Casting Fireball on Mana Wyrm
+[10:59:55 a. m.:722] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [33]
+[10:59:55 a. m.:821] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:55 a. m.:856] [Singular] Casting Fireball on Mana Wyrm
+[10:59:55 a. m.:857] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [34]
+[10:59:55 a. m.:955] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:55 a. m.:997] [Singular] Casting Fireball on Mana Wyrm
+[10:59:55 a. m.:998] Spell_C::CastSpell(133, 0, 0xF1303BAA0000045F, 0) [35]
+[10:59:56 a. m.:124] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:58 a. m.:343] Cleared POI - Reason POI is dead from Combat
+[10:59:58 a. m.:343] Cleared POI
+[10:59:58 a. m.:506] Changed POI to:Type: Loot, Name: Mana Wyrm
+[10:59:58 a. m.:636] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:58 a. m.:869] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:58 a. m.:871] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:004] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:006] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:138] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:140] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:278] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:280] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:408] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:410] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:544] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:546] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:677] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:679] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:810] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:812] Moving to Type: Loot, Name: Mana Wyrm
+[10:59:59 a. m.:946] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[10:59:59 a. m.:947] Moving to Type: Loot, Name: Mana Wyrm
+[11:00:00 a. m.:083] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:00 a. m.:085] Moving to Type: Loot, Name: Mana Wyrm
+[11:00:00 a. m.:247] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:00 a. m.:976] InteractDebug:275177712
+[11:00:00 a. m.:978] Interact Done:275177712
+[11:00:01 a. m.:450] Looting Mana Wyrm Guid:0xF1303BAA0000045F
+[11:00:01 a. m.:547] Cleared POI - Reason Waiting for loot flag
+[11:00:01 a. m.:547] Cleared POI
+[11:00:02 a. m.:386] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:02 a. m.:687] [Singular-DEBUG] Switched targets!
+[11:00:02 a. m.:687] [Singular-DEBUG] Melee Distance: 5
+[11:00:02 a. m.:687] [Singular-DEBUG] Health: 41
+[11:00:02 a. m.:687] [Singular-DEBUG] Level: 1
+[11:00:02 a. m.:688] Changed POI to:Type: Kill, Name: Mana Wyrm
+[11:00:02 a. m.:886] [Singular] Casting Fireball on Mana Wyrm
+[11:00:02 a. m.:886] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [36]
+[11:00:03 a. m.:023] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:04 a. m.:333] [Singular] Casting Fireball on Mana Wyrm
+[11:00:04 a. m.:334] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [37]
+[11:00:04 a. m.:468] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:04 a. m.:535] [Singular] Casting Fireball on Mana Wyrm
+[11:00:04 a. m.:535] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [38]
+[11:00:04 a. m.:672] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:05 a. m.:773] [Singular] Casting Fireball on Mana Wyrm
+[11:00:05 a. m.:773] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [39]
+[11:00:05 a. m.:870] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:05 a. m.:908] [Singular] Casting Fireball on Mana Wyrm
+[11:00:05 a. m.:909] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [40]
+[11:00:06 a. m.:004] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:06 a. m.:042] [Singular] Casting Fireball on Mana Wyrm
+[11:00:06 a. m.:043] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [41]
+[11:00:06 a. m.:139] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:06 a. m.:149] [Singular] Casting Fireball on Mana Wyrm
+[11:00:06 a. m.:149] Spell_C::CastSpell(133, 0, 0xF1303BAA0000043C, 0) [42]
+[11:00:06 a. m.:242] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:08 a. m.:150] Cleared POI - Reason POI is dead from Combat
+[11:00:08 a. m.:150] Cleared POI
+[11:00:08 a. m.:538] [Singular-DEBUG] Switched targets!
+[11:00:08 a. m.:538] [Singular-DEBUG] Melee Distance: 5
+[11:00:08 a. m.:538] [Singular-DEBUG] Health: 41
+[11:00:08 a. m.:538] [Singular-DEBUG] Level: 1
+[11:00:08 a. m.:538] Changed POI to:Type: Kill, Name: Mana Wyrm
+[11:00:08 a. m.:647] [Singular] Casting Fireball on Mana Wyrm
+[11:00:08 a. m.:648] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [43]
+[11:00:08 a. m.:738] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:08 a. m.:979] [Singular] Casting Fireball on Mana Wyrm
+[11:00:08 a. m.:980] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [44]
+[11:00:09 a. m.:087] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:10 a. m.:287] [Singular] Casting Fireball on Mana Wyrm
+[11:00:10 a. m.:287] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [45]
+[11:00:10 a. m.:371] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:10 a. m.:383] [Singular] Casting Fireball on Mana Wyrm
+[11:00:10 a. m.:383] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [46]
+[11:00:10 a. m.:482] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:10 a. m.:494] [Singular] Casting Fireball on Mana Wyrm
+[11:00:10 a. m.:494] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [47]
+[11:00:10 a. m.:594] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:10 a. m.:605] [Singular] Casting Fireball on Mana Wyrm
+[11:00:10 a. m.:606] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [48]
+[11:00:10 a. m.:705] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:10 a. m.:717] [Singular] Casting Fireball on Mana Wyrm
+[11:00:10 a. m.:718] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [49]
+[11:00:10 a. m.:807] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:11 a. m.:738] [Singular] Casting Fireball on Mana Wyrm
+[11:00:11 a. m.:739] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [50]
+[11:00:11 a. m.:825] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:11 a. m.:834] [Singular] Casting Fireball on Mana Wyrm
+[11:00:11 a. m.:834] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [51]
+[11:00:11 a. m.:916] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:11 a. m.:925] [Singular] Casting Fireball on Mana Wyrm
+[11:00:11 a. m.:926] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [52]
+[11:00:12 a. m.:013] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:12 a. m.:027] [Singular] Casting Fireball on Mana Wyrm
+[11:00:12 a. m.:028] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [53]
+[11:00:12 a. m.:102] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:12 a. m.:112] [Singular] Casting Fireball on Mana Wyrm
+[11:00:12 a. m.:112] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [54]
+[11:00:12 a. m.:201] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:12 a. m.:209] [Singular] Casting Fireball on Mana Wyrm
+[11:00:12 a. m.:210] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [55]
+[11:00:12 a. m.:304] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:13 a. m.:326] [Singular] Casting Fireball on Mana Wyrm
+[11:00:13 a. m.:328] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [56]
+[11:00:13 a. m.:408] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:13 a. m.:417] [Singular] Casting Fireball on Mana Wyrm
+[11:00:13 a. m.:417] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [57]
+[11:00:13 a. m.:507] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:13 a. m.:516] [Singular] Casting Fireball on Mana Wyrm
+[11:00:13 a. m.:517] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [58]
+[11:00:13 a. m.:596] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:13 a. m.:605] [Singular] Casting Fireball on Mana Wyrm
+[11:00:13 a. m.:605] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [59]
+[11:00:13 a. m.:693] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:13 a. m.:702] [Singular] Casting Fireball on Mana Wyrm
+[11:00:13 a. m.:703] Spell_C::CastSpell(133, 0, 0xF1303BAA00000462, 0) [60]
+[11:00:13 a. m.:784] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:13 a. m.:985] We leveled up! Checking if we need to switch profiles.
+[11:00:15 a. m.:498] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:15 a. m.:498] Cleared POI - Reason POI is dead from Combat
+[11:00:15 a. m.:498] Cleared POI
+[11:00:15 a. m.:609] Goal: Turning in Recuperar la Isla del Caminante del Sol
+[11:00:15 a. m.:626] Changed POI to:Type: QuestTurnIn
+[11:00:15 a. m.:718] Moving to Type: QuestTurnIn
+[11:00:15 a. m.:818] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:15 a. m.:821] Moving to Type: QuestTurnIn
+[11:00:15 a. m.:901] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:15 a. m.:905] Moving to Type: QuestTurnIn
+[11:00:15 a. m.:999] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:002] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:096] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:103] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:201] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:205] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:300] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:308] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:402] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:410] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:493] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:496] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:591] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:599] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:687] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:690] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:778] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:781] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:873] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:877] Moving to Type: QuestTurnIn
+[11:00:16 a. m.:964] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:16 a. m.:967] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:055] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:059] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:152] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:155] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:263] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:266] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:352] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:356] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:450] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:454] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:542] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:545] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:645] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:648] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:749] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:752] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:846] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:849] Moving to Type: QuestTurnIn
+[11:00:17 a. m.:929] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:17 a. m.:932] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:034] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:037] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:116] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:120] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:242] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:246] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:340] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:343] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:431] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:434] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:535] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:537] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:625] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:628] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:721] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:728] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:819] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:822] Moving to Type: QuestTurnIn
+[11:00:18 a. m.:915] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:18 a. m.:918] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:014] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:021] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:103] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:106] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:214] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:217] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:305] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:308] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:401] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:404] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:493] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:496] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:589] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:592] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:694] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:697] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:791] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:794] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:888] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:891] Moving to Type: QuestTurnIn
+[11:00:19 a. m.:978] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:19 a. m.:981] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:075] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:079] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:186] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:190] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:276] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:280] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:374] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:377] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:464] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:467] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:554] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:557] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:652] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:655] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:742] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:746] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:840] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:843] Moving to Type: QuestTurnIn
+[11:00:20 a. m.:930] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:20 a. m.:933] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:027] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:029] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:132] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:135] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:277] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:279] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:367] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:370] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:464] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:468] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:554] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:557] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:644] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:648] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:756] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:759] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:853] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:857] Moving to Type: QuestTurnIn
+[11:00:21 a. m.:943] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:21 a. m.:946] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:041] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:044] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:138] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:141] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:291] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:295] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:381] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:385] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:478] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:480] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:576] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:578] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:666] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:673] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:763] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:766] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:854] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:858] Moving to Type: QuestTurnIn
+[11:00:22 a. m.:950] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:22 a. m.:954] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:041] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:046] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:138] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:141] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:249] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:256] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:360] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:366] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:472] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:478] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:568] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:572] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:665] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:669] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:769] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:773] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:867] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:870] Moving to Type: QuestTurnIn
+[11:00:23 a. m.:957] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:23 a. m.:961] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:055] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:058] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:154] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:157] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:243] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:246] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:333] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:336] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:437] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:440] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:540] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:543] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:634] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:637] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:723] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:726] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:819] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:823] Moving to Type: QuestTurnIn
+[11:00:24 a. m.:908] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:24 a. m.:913] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:006] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:009] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:096] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:100] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:221] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:227] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:319] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:322] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:409] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:412] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:506] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:509] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:604] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:607] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:693] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:696] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:798] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:801] Moving to Type: QuestTurnIn
+[11:00:25 a. m.:894] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:25 a. m.:899] Moving to Type: QuestTurnIn
+[11:00:26 a. m.:044] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:26 a. m.:052] Moving to Type: QuestTurnIn
+[11:00:26 a. m.:213] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:26 a. m.:216] Moving to Type: QuestTurnIn
+[11:00:26 a. m.:482] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:26 a. m.:487] Moving to Type: QuestTurnIn
+[11:00:26 a. m.:616] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:26 a. m.:621] Moving to Type: QuestTurnIn
+[11:00:26 a. m.:751] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:26 a. m.:985] InteractDebug:275148712
+[11:00:27 a. m.:018] Interact Done:275148712
+[11:00:27 a. m.:623] [Singular-DEBUG] Switched targets!
+[11:00:27 a. m.:624] [Singular-DEBUG] Melee Distance: 5
+[11:00:27 a. m.:624] [Singular-DEBUG] Health: 100
+[11:00:27 a. m.:624] [Singular-DEBUG] Level: 5
+[11:00:29 a. m.:776] Choosing Fajín de vermis.
+[11:00:30 a. m.:908] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:31 a. m.:510] Cleared POI - Reason Quest Completed #2
+[11:00:31 a. m.:510] Cleared POI
+[11:00:31 a. m.:650] Picking up Unfortunate Measures : 8326
+[11:00:31 a. m.:650] Goal: Picking up Unfortunate Measures
+[11:00:31 a. m.:650] Changed POI to:Type: QuestPickUp
+[11:00:31 a. m.:951] InteractDebug:275148712
+[11:00:31 a. m.:983] Interact Done:275148712
+[11:00:34 a. m.:131] [Singular-DEBUG] Switched targets!
+[11:00:34 a. m.:131] [Singular-DEBUG] Melee Distance: 5
+[11:00:34 a. m.:131] [Singular-DEBUG] Health: 100
+[11:00:34 a. m.:131] [Singular-DEBUG] Level: 5
+[11:00:35 a. m.:603] Cleared POI - Reason Quest Completed
+[11:00:35 a. m.:603] Cleared POI
+[11:00:35 a. m.:764] Goal: Goal: Collect Collera de lince x 8
+[11:00:35 a. m.:785] Activity: Moving to hotspot
+[11:00:50 a. m.:027] Activity: Moving towards Springpaw Cub
+[11:00:50 a. m.:340] Activity: Setting Springpaw Cub at 24 yards as your target
+[11:00:50 a. m.:626] [Singular-DEBUG] Switched targets!
+[11:00:50 a. m.:626] [Singular-DEBUG] Melee Distance: 5
+[11:00:50 a. m.:626] [Singular-DEBUG] Health: 42
+[11:00:50 a. m.:626] [Singular-DEBUG] Level: 1
+[11:00:50 a. m.:626] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:00:50 a. m.:848] [Singular] Casting Fireball on Springpaw Cub
+[11:00:50 a. m.:848] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [61]
+[11:00:50 a. m.:938] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:52 a. m.:251] [Singular] Casting Fireball on Springpaw Cub
+[11:00:52 a. m.:252] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [62]
+[11:00:52 a. m.:341] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:52 a. m.:355] [Singular] Casting Fireball on Springpaw Cub
+[11:00:52 a. m.:355] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [63]
+[11:00:52 a. m.:466] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:52 a. m.:480] [Singular] Casting Fireball on Springpaw Cub
+[11:00:52 a. m.:480] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [64]
+[11:00:52 a. m.:578] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:52 a. m.:584] Activity: Moving towards Springpaw Cub
+[11:00:53 a. m.:696] [Singular] Casting Fireball on Springpaw Cub
+[11:00:53 a. m.:696] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [65]
+[11:00:53 a. m.:777] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:53 a. m.:786] [Singular] Casting Fireball on Springpaw Cub
+[11:00:53 a. m.:786] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [66]
+[11:00:53 a. m.:874] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:53 a. m.:883] [Singular] Casting Fireball on Springpaw Cub
+[11:00:53 a. m.:883] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [67]
+[11:00:53 a. m.:965] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:55 a. m.:161] [Singular] Casting Fireball on Springpaw Cub
+[11:00:55 a. m.:162] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [68]
+[11:00:55 a. m.:242] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:55 a. m.:251] [Singular] Casting Fireball on Springpaw Cub
+[11:00:55 a. m.:252] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [69]
+[11:00:55 a. m.:340] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:55 a. m.:349] [Singular] Casting Fireball on Springpaw Cub
+[11:00:55 a. m.:349] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [70]
+[11:00:55 a. m.:430] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:55 a. m.:438] [Singular] Casting Fireball on Springpaw Cub
+[11:00:55 a. m.:438] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [71]
+[11:00:55 a. m.:527] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:55 a. m.:536] [Singular] Casting Fireball on Springpaw Cub
+[11:00:55 a. m.:536] Spell_C::CastSpell(133, 0, 0xF1303C06000004DA, 0) [72]
+[11:00:55 a. m.:618] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:57 a. m.:507] Cleared POI - Reason POI is dead from Combat
+[11:00:57 a. m.:507] Cleared POI
+[11:00:57 a. m.:613] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:00:57 a. m.:711] Moving to Type: Loot, Name: Springpaw Cub
+[11:00:57 a. m.:807] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:57 a. m.:808] Moving to Type: Loot, Name: Springpaw Cub
+[11:00:57 a. m.:897] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:57 a. m.:899] Moving to Type: Loot, Name: Springpaw Cub
+[11:00:57 a. m.:996] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:57 a. m.:999] Moving to Type: Loot, Name: Springpaw Cub
+[11:00:58 a. m.:085] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:58 a. m.:086] Moving to Type: Loot, Name: Springpaw Cub
+[11:00:58 a. m.:181] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:00:58 a. m.:850] InteractDebug:281768368
+[11:00:58 a. m.:853] Interact Done:281768368
+[11:00:59 a. m.:223] Looting Springpaw Cub Guid:0xF1303C06000004DA
+[11:00:59 a. m.:243] Cleared POI - Reason Waiting for loot flag
+[11:00:59 a. m.:243] Cleared POI
+[11:01:00 a. m.:015] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:05 a. m.:290] Activity: Setting Springpaw Cub at 25 yards as your target
+[11:01:05 a. m.:569] [Singular-DEBUG] Switched targets!
+[11:01:05 a. m.:569] [Singular-DEBUG] Melee Distance: 5
+[11:01:05 a. m.:569] [Singular-DEBUG] Health: 42
+[11:01:05 a. m.:569] [Singular-DEBUG] Level: 1
+[11:01:05 a. m.:569] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:01:05 a. m.:772] [Singular] Casting Fireball on Springpaw Cub
+[11:01:05 a. m.:772] Spell_C::CastSpell(133, 0, 0xF1303C06000004BF, 0) [73]
+[11:01:05 a. m.:868] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:07 a. m.:257] [Singular] Casting Fireball on Springpaw Cub
+[11:01:07 a. m.:257] Spell_C::CastSpell(133, 0, 0xF1303C06000004BF, 0) [74]
+[11:01:07 a. m.:393] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:07 a. m.:459] [Singular] Casting Fireball on Springpaw Cub
+[11:01:07 a. m.:459] Spell_C::CastSpell(133, 0, 0xF1303C06000004BF, 0) [75]
+[11:01:07 a. m.:596] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:08 a. m.:766] [Singular] Casting Fireball on Springpaw Cub
+[11:01:08 a. m.:766] Spell_C::CastSpell(133, 0, 0xF1303C06000004BF, 0) [76]
+[11:01:08 a. m.:868] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:08 a. m.:904] [Singular] Casting Fireball on Springpaw Cub
+[11:01:08 a. m.:905] Spell_C::CastSpell(133, 0, 0xF1303C06000004BF, 0) [77]
+[11:01:09 a. m.:002] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:09 a. m.:037] [Singular] Casting Fireball on Springpaw Cub
+[11:01:09 a. m.:037] Spell_C::CastSpell(133, 0, 0xF1303C06000004BF, 0) [78]
+[11:01:09 a. m.:136] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:11 a. m.:349] Cleared POI - Reason POI is dead from Combat
+[11:01:11 a. m.:349] Cleared POI
+[11:01:11 a. m.:485] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:01:11 a. m.:615] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:11 a. m.:814] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:11 a. m.:816] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:11 a. m.:950] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:11 a. m.:952] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:12 a. m.:085] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:12 a. m.:087] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:12 a. m.:218] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:12 a. m.:220] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:12 a. m.:355] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:12 a. m.:358] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:12 a. m.:488] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:12 a. m.:490] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:12 a. m.:623] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:12 a. m.:625] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:12 a. m.:756] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:13 a. m.:480] InteractDebug:281785768
+[11:01:13 a. m.:494] Interact Done:281785768
+[11:01:13 a. m.:828] Looting Springpaw Cub Guid:0xF1303C06000004BF
+[11:01:13 a. m.:927] Cleared POI - Reason Waiting for loot flag
+[11:01:13 a. m.:927] Cleared POI
+[11:01:14 a. m.:770] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:14 a. m.:780] Activity: Moving towards Springpaw Cub
+[11:01:17 a. m.:847] Activity: Setting Springpaw Cub at 25 yards as your target
+[11:01:18 a. m.:118] [Singular-DEBUG] Switched targets!
+[11:01:18 a. m.:118] [Singular-DEBUG] Melee Distance: 5
+[11:01:18 a. m.:118] [Singular-DEBUG] Health: 42
+[11:01:18 a. m.:118] [Singular-DEBUG] Level: 1
+[11:01:18 a. m.:118] Changed POI to:Type: Kill, Name: Springpaw Cub
+[11:01:18 a. m.:520] [Singular] Casting Fireball on Springpaw Cub
+[11:01:18 a. m.:520] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [79]
+[11:01:18 a. m.:653] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:19 a. m.:931] [Singular] Casting Fireball on Springpaw Cub
+[11:01:19 a. m.:931] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [80]
+[11:01:20 a. m.:061] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:20 a. m.:130] [Singular] Casting Fireball on Springpaw Cub
+[11:01:20 a. m.:130] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [81]
+[11:01:20 a. m.:259] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:21 a. m.:499] [Singular] Casting Fireball on Springpaw Cub
+[11:01:21 a. m.:499] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [82]
+[11:01:21 a. m.:597] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:21 a. m.:633] [Singular] Casting Fireball on Springpaw Cub
+[11:01:21 a. m.:633] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [83]
+[11:01:21 a. m.:731] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:21 a. m.:768] [Singular] Casting Fireball on Springpaw Cub
+[11:01:21 a. m.:768] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [84]
+[11:01:21 a. m.:856] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:21 a. m.:866] [Singular] Casting Fireball on Springpaw Cub
+[11:01:21 a. m.:867] Spell_C::CastSpell(133, 0, 0xF1303C06000004C0, 0) [85]
+[11:01:21 a. m.:944] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:24 a. m.:168] Cleared POI - Reason POI is dead from Combat
+[11:01:24 a. m.:168] Cleared POI
+[11:01:24 a. m.:336] Changed POI to:Type: Loot, Name: Springpaw Cub
+[11:01:24 a. m.:470] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:24 a. m.:670] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:24 a. m.:672] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:24 a. m.:805] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:24 a. m.:808] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:24 a. m.:937] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:24 a. m.:938] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:068] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:25 a. m.:070] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:203] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:25 a. m.:205] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:341] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:25 a. m.:344] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:471] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:25 a. m.:473] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:606] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:25 a. m.:608] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:738] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:25 a. m.:740] Moving to Type: Loot, Name: Springpaw Cub
+[11:01:25 a. m.:872] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:26 a. m.:590] InteractDebug:281791568
+[11:01:26 a. m.:612] Interact Done:281791568
+[11:01:26 a. m.:950] Looting Springpaw Cub Guid:0xF1303C06000004C0
+[11:01:27 a. m.:048] Cleared POI - Reason Waiting for loot flag
+[11:01:27 a. m.:048] Cleared POI
+[11:01:27 a. m.:854] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[11:01:27 a. m.:858] Activity: Moving towards Springpaw Cub
+[11:01:34 a. m.:536] Stop called!
+[11:01:34 a. m.:565] Activity: Honorbuddy Stopped

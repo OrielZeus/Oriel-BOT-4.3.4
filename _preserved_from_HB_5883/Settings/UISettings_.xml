@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<UISettings>
+  <EnhancedMode>True</EnhancedMode>
+  <DevToolsWindowLocationX>-8</DevToolsWindowLocationX>
+  <DevToolsWindowLocationY>-8</DevToolsWindowLocationY>
+  <DevToolsWindowWidth>711</DevToolsWindowWidth>
+  <DevToolsWindowHeight>480</DevToolsWindowHeight>
+  <MainWindowLocationX>-32008</MainWindowLocationX>
+  <MainWindowLocationY>-32031</MainWindowLocationY>
+  <MainWindowWidth>825</MainWindowWidth>
+  <MainWindowHeight>708</MainWindowHeight>
+  <PluginsWindowLocationX>348</PluginsWindowLocationX>
+  <PluginsWindowLocationY>82</PluginsWindowLocationY>
+  <PluginsWindowWidth>301</PluginsWindowWidth>
+  <PluginsWindowHeight>324</PluginsWindowHeight>
+  <SettingsWindowLocationX>746</SettingsWindowLocationX>
+  <SettingsWindowLocationY>116</SettingsWindowLocationY>
+  <SettingsWindowWidth>508</SettingsWindowWidth>
+  <SettingsWindowHeight>313</SettingsWindowHeight>
+</UISettings>

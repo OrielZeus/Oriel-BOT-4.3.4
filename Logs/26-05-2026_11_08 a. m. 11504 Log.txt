@@ -1,0 +1,395 @@
+[11:08:26 a. m.:763] Logging in...
+[11:08:27 a. m.:128] Logged into local server
+[11:08:27 a. m.:500] Attached to WoW with ID 36032
+[11:08:27 a. m.:600] Honorbuddy v2.0.0.5999 started!
+[11:08:27 a. m.:601] Using WoW with process ID 36032
+[11:08:27 a. m.:601] Platform: Microsoft Windows NT 6.2.9200.0
+[11:08:27 a. m.:601] Executable Path: D:\HB elmer\HB elmer 4.3.4\Honorbuddy.exe
+[11:08:27 a. m.:610] Character is a level 80 BloodElf Mage
+[11:08:27 a. m.:610] Current zone is Cráter de Azshara
+[11:08:27 a. m.:621] New bot added!: ArchaeologyBuddy
+[11:08:27 a. m.:704] [Instancebuddy]: ----------------------------------------------------------------------
+[11:08:27 a. m.:707] [Instancebuddy]: Currently supported tanking dungeons :
+[11:08:27 a. m.:707] [Instancebuddy]: (This list will update itself automatically)
+[11:08:27 a. m.:707] [Instancebuddy]: 
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[11:08:27 a. m.:707] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[11:08:27 a. m.:707] [Instancebuddy]: ----------------------------------------------------------------------
+[11:08:27 a. m.:834] New bot added!: Instancebuddy
+[11:08:27 a. m.:836] New bot added!: BGBuddy
+[11:08:27 a. m.:944] New bot added!: DungeonBuddy
+[11:08:27 a. m.:961] New bot added!: Gatherbuddy2
+[11:08:27 a. m.:963] New bot added!: Grind Bot
+[11:08:27 a. m.:965] New bot added!: Questing
+[11:08:27 a. m.:984] New bot added!: Mixed Mode
+[11:08:27 a. m.:986] New bot added!: PartyBot
+[11:08:29 a. m.:622] H: 47-8D-48-B1-EF-C4-AB-91-0A-D5-56-4D-0C-2E-0B-38-B5-92-49-A6
+[11:08:29 a. m.:622] V: 2.0.0.5999
+[11:08:29 a. m.:624] New bot added!: Combat Bot
+[11:08:29 a. m.:624] New bot added!: Vitalic Bot
+[11:08:29 a. m.:624] New bot added!: AutoAngler
+[11:08:29 a. m.:624] New bot added!: LazyRaider
+[11:08:29 a. m.:624] New bot added!: MrFishIt [1.0.5]
+[11:08:29 a. m.:624] New bot added!: ProfessionBuddy
+[11:08:29 a. m.:629] MeshesFolderPath: C:\Users\Oriel\AppData\Local\HonorbuddyMeshes
+[11:08:29 a. m.:629] KillBetweenHotspots: True
+[11:08:29 a. m.:629] AdvancedSettingsMode: True
+[11:08:29 a. m.:629] LogoutForInactivity: True
+[11:08:29 a. m.:629] LogoutInactivityTimer: 10
+[11:08:29 a. m.:629] LogoutInactivityUseForceQuit: False
+[11:08:29 a. m.:629] ProfileDebuggingMode: False
+[11:08:29 a. m.:629] FoodAmount: 0
+[11:08:29 a. m.:629] DrinkAmount: 0
+[11:08:29 a. m.:629] EnabledPlugins:
+[11:08:29 a. m.:629]     AutoEquip2
+[11:08:29 a. m.:629]     Questhelper - ItemForAura
+[11:08:29 a. m.:629]     Refreshment Detection
+[11:08:29 a. m.:629]     Talented
+[11:08:29 a. m.:629] FormLocationX: -8
+[11:08:29 a. m.:629] FormLocationY: -8
+[11:08:29 a. m.:629] FormWidth: 396
+[11:08:29 a. m.:629] FormHeight: 302
+[11:08:29 a. m.:629] SelectedBotIndex: 13
+[11:08:29 a. m.:629] UseFlightPaths: False
+[11:08:29 a. m.:629] FindMountAutomatically: False
+[11:08:29 a. m.:629] UseRandomMount: False
+[11:08:29 a. m.:629] FoodName: 58268
+[11:08:29 a. m.:629] DrinkName: 58257
+[11:08:29 a. m.:629] MountName: 61447
+[11:08:29 a. m.:629] FlyingMountName: 93326
+[11:08:29 a. m.:629] LootMobs: True
+[11:08:29 a. m.:629] SkinMobs: False
+[11:08:29 a. m.:629] NinjaSkin: False
+[11:08:29 a. m.:629] LootChests: True
+[11:08:29 a. m.:629] HarvestMinerals: False
+[11:08:29 a. m.:629] HarvestHerbs: False
+[11:08:29 a. m.:629] UseMount: False
+[11:08:29 a. m.:629] PullDistance: 25
+[11:08:29 a. m.:629] LootRadius: 45
+[11:08:29 a. m.:629] FindVendorsAutomatically: True
+[11:08:29 a. m.:629] TrainNewSkills: True
+[11:08:29 a. m.:629] LearnFlightPaths: True
+[11:08:29 a. m.:629] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[11:08:29 a. m.:629] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[11:08:29 a. m.:629] MountDistance: 75
+[11:08:29 a. m.:629] RessAtSpiritHealers: False
+[11:08:29 a. m.:629] GroundMountFarmingMode: False
+[11:08:29 a. m.:629] FoodAmount: 0
+[11:08:29 a. m.:629] DrinkAmount: 0
+[11:08:29 a. m.:629] FormLocationX: -8
+[11:08:29 a. m.:629] FormLocationY: -8
+[11:08:29 a. m.:629] SelectedBotIndex: 13
+[11:08:29 a. m.:629] UseFlightPaths: False
+[11:08:29 a. m.:629] FindMountAutomatically: False
+[11:08:29 a. m.:629] UseRandomMount: False
+[11:08:29 a. m.:629] FoodName: 58268
+[11:08:29 a. m.:629] DrinkName: 58257
+[11:08:29 a. m.:629] MountName: 61447
+[11:08:29 a. m.:629] LootMobs: True
+[11:08:29 a. m.:629] SkinMobs: False
+[11:08:29 a. m.:629] NinjaSkin: False
+[11:08:29 a. m.:629] LootChests: True
+[11:08:29 a. m.:629] HarvestMinerals: False
+[11:08:29 a. m.:629] HarvestHerbs: False
+[11:08:29 a. m.:629] UseMount: False
+[11:08:29 a. m.:629] PullDistance: 25
+[11:08:29 a. m.:629] LootRadius: 45
+[11:08:29 a. m.:629] FindVendorsAutomatically: True
+[11:08:29 a. m.:629] TrainNewSkills: True
+[11:08:29 a. m.:629] LearnFlightPaths: True
+[11:08:29 a. m.:629] LastUsedPath: D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml
+[11:08:29 a. m.:629] MountDistance: 75
+[11:08:29 a. m.:629] RessAtSpiritHealers: False
+[11:08:29 a. m.:630] Please wait a few seconds while Honorbuddy initializes.
+[11:08:29 a. m.:631] Activity: Initializing.
+[11:08:29 a. m.:632] Activity: Loading memory management & tables
+[11:08:29 a. m.:652] Activity: Loading Spells
+[11:08:29 a. m.:663] Activity: Initializing Spell Manager
+[11:08:29 a. m.:678] Activity: Initializing Plugins
+[11:08:29 a. m.:687] 
+[11:08:30 a. m.:373] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[11:08:30 a. m.:373] Ignore this exception
+[11:08:31 a. m.:103] [WeightSet] Selected weight set: Mage-Arcane
+[11:08:31 a. m.:748] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:08:31 a. m.:748] ItemForAura: Active1=True
+[11:08:31 a. m.:748] ItemForAura: Active2=True
+[11:08:31 a. m.:748] ItemForAura: Active3=True
+[11:08:31 a. m.:748] ItemForAura: Active4=True
+[11:08:31 a. m.:748] ItemForAura: Active5=True
+[11:08:31 a. m.:748] ItemForAura: Active6=True
+[11:08:31 a. m.:748] ItemForAura: Item1=58165
+[11:08:31 a. m.:748] ItemForAura: Item2=38619
+[11:08:31 a. m.:748] ItemForAura: Item3=38512
+[11:08:31 a. m.:748] ItemForAura: Item4=38622
+[11:08:31 a. m.:748] ItemForAura: Item5=38623
+[11:08:31 a. m.:748] ItemForAura: Item6=38624
+[11:08:31 a. m.:748] ItemForAura: Aura1=79651
+[11:08:31 a. m.:748] ItemForAura: Aura2=54178
+[11:08:31 a. m.:748] ItemForAura: Aura3=54176
+[11:08:31 a. m.:748] ItemForAura: Aura4=51623
+[11:08:31 a. m.:748] ItemForAura: Aura5=51623
+[11:08:31 a. m.:748] ItemForAura: Aura6=51623
+[11:08:31 a. m.:748] ItemForAura: Quest11=0
+[11:08:31 a. m.:748] ItemForAura: Quest21=0
+[11:08:31 a. m.:748] ItemForAura: Quest31=0
+[11:08:31 a. m.:748] ItemForAura: Quest41=0
+[11:08:31 a. m.:748] ItemForAura: Quest51=0
+[11:08:31 a. m.:748] ItemForAura: Quest61=0
+[11:08:31 a. m.:748] ItemForAura: Quest12=0
+[11:08:31 a. m.:748] ItemForAura: Quest22=0
+[11:08:31 a. m.:748] ItemForAura: Quest32=0
+[11:08:31 a. m.:748] ItemForAura: Quest42=0
+[11:08:31 a. m.:748] ItemForAura: Quest52=0
+[11:08:31 a. m.:748] ItemForAura: Quest62=0
+[11:08:31 a. m.:748] ItemForAura: Quest13=0
+[11:08:31 a. m.:748] ItemForAura: Quest23=0
+[11:08:31 a. m.:748] ItemForAura: Quest33=0
+[11:08:31 a. m.:748] ItemForAura: Quest43=0
+[11:08:31 a. m.:748] ItemForAura: Quest53=0
+[11:08:31 a. m.:748] ItemForAura: Quest63=0
+[11:08:31 a. m.:748] ItemForAura: Combat1=False
+[11:08:31 a. m.:748] ItemForAura: Combat2=False
+[11:08:31 a. m.:748] ItemForAura: Combat3=False
+[11:08:31 a. m.:748] ItemForAura: Combat4=False
+[11:08:31 a. m.:748] ItemForAura: Combat5=False
+[11:08:31 a. m.:748] ItemForAura: Combat6=False
+[11:08:31 a. m.:749] ItemForAura - Questhelper - Version 2.0 Loaded.
+[11:08:31 a. m.:749] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:08:31 a. m.:749] ItemForAura: Active1=True
+[11:08:31 a. m.:749] ItemForAura: Active2=True
+[11:08:31 a. m.:749] ItemForAura: Active3=True
+[11:08:31 a. m.:749] ItemForAura: Active4=True
+[11:08:31 a. m.:749] ItemForAura: Active5=True
+[11:08:31 a. m.:749] ItemForAura: Active6=True
+[11:08:31 a. m.:749] ItemForAura: Item1=58165
+[11:08:31 a. m.:749] ItemForAura: Item2=38619
+[11:08:31 a. m.:749] ItemForAura: Item3=38512
+[11:08:31 a. m.:749] ItemForAura: Item4=38622
+[11:08:31 a. m.:749] ItemForAura: Item5=38623
+[11:08:31 a. m.:749] ItemForAura: Item6=38624
+[11:08:31 a. m.:749] ItemForAura: Aura1=79651
+[11:08:31 a. m.:749] ItemForAura: Aura2=54178
+[11:08:31 a. m.:749] ItemForAura: Aura3=54176
+[11:08:31 a. m.:749] ItemForAura: Aura4=51623
+[11:08:31 a. m.:749] ItemForAura: Aura5=51623
+[11:08:31 a. m.:749] ItemForAura: Aura6=51623
+[11:08:31 a. m.:749] ItemForAura: Quest11=0
+[11:08:31 a. m.:749] ItemForAura: Quest21=0
+[11:08:31 a. m.:749] ItemForAura: Quest31=0
+[11:08:31 a. m.:749] ItemForAura: Quest41=0
+[11:08:31 a. m.:749] ItemForAura: Quest51=0
+[11:08:31 a. m.:749] ItemForAura: Quest61=0
+[11:08:31 a. m.:749] ItemForAura: Quest12=0
+[11:08:31 a. m.:749] ItemForAura: Quest22=0
+[11:08:31 a. m.:749] ItemForAura: Quest32=0
+[11:08:31 a. m.:749] ItemForAura: Quest42=0
+[11:08:31 a. m.:749] ItemForAura: Quest52=0
+[11:08:31 a. m.:749] ItemForAura: Quest62=0
+[11:08:31 a. m.:749] ItemForAura: Quest13=0
+[11:08:31 a. m.:749] ItemForAura: Quest23=0
+[11:08:31 a. m.:749] ItemForAura: Quest33=0
+[11:08:31 a. m.:749] ItemForAura: Quest43=0
+[11:08:31 a. m.:749] ItemForAura: Quest53=0
+[11:08:31 a. m.:749] ItemForAura: Quest63=0
+[11:08:31 a. m.:749] ItemForAura: Combat1=False
+[11:08:31 a. m.:749] ItemForAura: Combat2=False
+[11:08:31 a. m.:749] ItemForAura: Combat3=False
+[11:08:31 a. m.:749] ItemForAura: Combat4=False
+[11:08:31 a. m.:749] ItemForAura: Combat5=False
+[11:08:31 a. m.:749] ItemForAura: Combat6=False
+[11:08:32 a. m.:795] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:08:32 a. m.:795] ItemForAura: Active1=True
+[11:08:32 a. m.:795] ItemForAura: Active2=True
+[11:08:32 a. m.:795] ItemForAura: Active3=True
+[11:08:32 a. m.:795] ItemForAura: Active4=True
+[11:08:32 a. m.:795] ItemForAura: Active5=True
+[11:08:32 a. m.:795] ItemForAura: Active6=True
+[11:08:32 a. m.:795] ItemForAura: Item1=58165
+[11:08:32 a. m.:795] ItemForAura: Item2=38619
+[11:08:32 a. m.:795] ItemForAura: Item3=38512
+[11:08:32 a. m.:795] ItemForAura: Item4=38622
+[11:08:32 a. m.:795] ItemForAura: Item5=38623
+[11:08:32 a. m.:795] ItemForAura: Item6=38624
+[11:08:32 a. m.:795] ItemForAura: Aura1=79651
+[11:08:32 a. m.:795] ItemForAura: Aura2=54178
+[11:08:32 a. m.:795] ItemForAura: Aura3=54176
+[11:08:32 a. m.:795] ItemForAura: Aura4=51623
+[11:08:32 a. m.:795] ItemForAura: Aura5=51623
+[11:08:32 a. m.:795] ItemForAura: Aura6=51623
+[11:08:32 a. m.:795] ItemForAura: Quest11=0
+[11:08:32 a. m.:795] ItemForAura: Quest21=0
+[11:08:32 a. m.:795] ItemForAura: Quest31=0
+[11:08:32 a. m.:795] ItemForAura: Quest41=0
+[11:08:32 a. m.:795] ItemForAura: Quest51=0
+[11:08:32 a. m.:795] ItemForAura: Quest61=0
+[11:08:32 a. m.:795] ItemForAura: Quest12=0
+[11:08:32 a. m.:795] ItemForAura: Quest22=0
+[11:08:32 a. m.:795] ItemForAura: Quest32=0
+[11:08:32 a. m.:795] ItemForAura: Quest42=0
+[11:08:32 a. m.:795] ItemForAura: Quest52=0
+[11:08:32 a. m.:795] ItemForAura: Quest62=0
+[11:08:32 a. m.:795] ItemForAura: Quest13=0
+[11:08:32 a. m.:795] ItemForAura: Quest23=0
+[11:08:32 a. m.:795] ItemForAura: Quest33=0
+[11:08:32 a. m.:795] ItemForAura: Quest43=0
+[11:08:32 a. m.:795] ItemForAura: Quest53=0
+[11:08:32 a. m.:795] ItemForAura: Quest63=0
+[11:08:32 a. m.:795] ItemForAura: Combat1=False
+[11:08:32 a. m.:795] ItemForAura: Combat2=False
+[11:08:32 a. m.:795] ItemForAura: Combat3=False
+[11:08:32 a. m.:795] ItemForAura: Combat4=False
+[11:08:32 a. m.:795] ItemForAura: Combat5=False
+[11:08:32 a. m.:795] ItemForAura: Combat6=False
+[11:08:32 a. m.:796] ItemForAura: Loading config file: D:\HB elmer\HB elmer 4.3.4\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[11:08:32 a. m.:796] ItemForAura: Active1=True
+[11:08:32 a. m.:796] ItemForAura: Active2=True
+[11:08:32 a. m.:796] ItemForAura: Active3=True
+[11:08:32 a. m.:796] ItemForAura: Active4=True
+[11:08:32 a. m.:796] ItemForAura: Active5=True
+[11:08:32 a. m.:796] ItemForAura: Active6=True
+[11:08:32 a. m.:796] ItemForAura: Item1=58165
+[11:08:32 a. m.:796] ItemForAura: Item2=38619
+[11:08:32 a. m.:796] ItemForAura: Item3=38512
+[11:08:32 a. m.:796] ItemForAura: Item4=38622
+[11:08:32 a. m.:796] ItemForAura: Item5=38623
+[11:08:32 a. m.:796] ItemForAura: Item6=38624
+[11:08:32 a. m.:796] ItemForAura: Aura1=79651
+[11:08:32 a. m.:796] ItemForAura: Aura2=54178
+[11:08:32 a. m.:796] ItemForAura: Aura3=54176
+[11:08:32 a. m.:796] ItemForAura: Aura4=51623
+[11:08:32 a. m.:796] ItemForAura: Aura5=51623
+[11:08:32 a. m.:796] ItemForAura: Aura6=51623
+[11:08:32 a. m.:796] ItemForAura: Quest11=0
+[11:08:32 a. m.:796] ItemForAura: Quest21=0
+[11:08:32 a. m.:796] ItemForAura: Quest31=0
+[11:08:32 a. m.:796] ItemForAura: Quest41=0
+[11:08:32 a. m.:796] ItemForAura: Quest51=0
+[11:08:32 a. m.:796] ItemForAura: Quest61=0
+[11:08:32 a. m.:796] ItemForAura: Quest12=0
+[11:08:32 a. m.:796] ItemForAura: Quest22=0
+[11:08:32 a. m.:796] ItemForAura: Quest32=0
+[11:08:32 a. m.:796] ItemForAura: Quest42=0
+[11:08:32 a. m.:796] ItemForAura: Quest52=0
+[11:08:32 a. m.:796] ItemForAura: Quest62=0
+[11:08:32 a. m.:796] ItemForAura: Quest13=0
+[11:08:32 a. m.:796] ItemForAura: Quest23=0
+[11:08:32 a. m.:796] ItemForAura: Quest33=0
+[11:08:32 a. m.:796] ItemForAura: Quest43=0
+[11:08:32 a. m.:796] ItemForAura: Quest53=0
+[11:08:32 a. m.:796] ItemForAura: Quest63=0
+[11:08:32 a. m.:796] ItemForAura: Combat1=False
+[11:08:32 a. m.:796] ItemForAura: Combat2=False
+[11:08:32 a. m.:796] ItemForAura: Combat3=False
+[11:08:32 a. m.:796] ItemForAura: Combat4=False
+[11:08:32 a. m.:796] ItemForAura: Combat5=False
+[11:08:32 a. m.:796] ItemForAura: Combat6=False
+[11:08:33 a. m.:190] Activity: Initializing Navigator
+[11:08:33 a. m.:190] Activity: Initializing Blackspot Manager
+[11:08:33 a. m.:200] Activity: Initializing Battlegrounds
+[11:08:33 a. m.:200] Activity: Initializing Flight Paths
+[11:08:33 a. m.:217] Activity: Initializing Routines
+[11:08:33 a. m.:218] Building spell book
+[11:08:33 a. m.:219] Spell book built
+[11:08:33 a. m.:227] Compiling D:\HB elmer\HB elmer 4.3.4\CustomClasses\ShamWOW
+[11:08:34 a. m.:250] Compiling D:\HB elmer\HB elmer 4.3.4\CustomClasses\Singular
+[11:08:34 a. m.:693] Activity: Initialization complete
+[11:08:34 a. m.:693] Initialization complete.
+[11:08:34 a. m.:693] Activity: Honorbuddy Startup Complete
+[11:08:34 a. m.:733] Downloaded tilemap PVPZone02
+[11:08:34 a. m.:735] Changed tilemap to PVPZone02, Tiled: True
+[11:08:34 a. m.:875] Changing current profile to [H - Quest] 1-5 Blood Elf [Kick]
+[11:08:34 a. m.:879] Starting the bot!
+[11:08:34 a. m.:891] Changing current profile to [H - Quest] 1-5 Blood Elf [Kick]
+[11:08:35 a. m.:287] Chose Singular v2 $Revision: 649 $ as your combat class!
+[11:08:35 a. m.:287] [Singular] Starting Singular v2.0.0.0
+[11:08:35 a. m.:287] [Singular] Determining talent spec.
+[11:08:35 a. m.:326] [Singular] Current spec is  Lowbie
+[11:08:35 a. m.:328] [Singular-DEBUG] Creating Combat behavior.
+[11:08:35 a. m.:329] [Singular] Building method list
+[11:08:35 a. m.:330] [Singular] Added 426 methods
+[11:08:35 a. m.:331] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[11:08:35 a. m.:331] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[11:08:35 a. m.:342] [Singular-DEBUG] Creating Pull behavior.
+[11:08:35 a. m.:343] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[11:08:35 a. m.:343] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[11:08:35 a. m.:343] [Singular-DEBUG] Creating Rest behavior.
+[11:08:35 a. m.:344] [Singular] Using default rest behavior.
+[11:08:35 a. m.:345] [Singular-DEBUG] Creating CombatBuffs behavior.
+[11:08:35 a. m.:346] [Singular-DEBUG] Creating Heal behavior.
+[11:08:35 a. m.:347] [Singular-DEBUG] Creating PullBuffs behavior.
+[11:08:35 a. m.:348] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[11:08:35 a. m.:348] [Singular-DEBUG] CreateMageBuffs is a match!
+[11:08:35 a. m.:348] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[11:08:35 a. m.:349] [Singular] Behaviors created!
+[11:08:35 a. m.:478] Cleared POI
+[11:08:35 a. m.:478] Cleared POI - Reason Starting up
+[11:08:35 a. m.:478] Cleared POI
+[11:08:35 a. m.:549] Inserting Darkspear Headhunter [Gossip] into the database!
+[11:08:35 a. m.:554] Inserting Bwonsamdi [Gossip] into the database!
+[11:08:35 a. m.:561] Inserting Gila Kurzschluss [Gossip] into the database!
+[11:08:35 a. m.:568] Inserting Coach Crosscheck [Gossip, Questgiver] into the database!
+[11:08:35 a. m.:967] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.InvalidOperationException: Cannot run injection routines while not in game! (Crash Prevention)
+   at Styx.StyxWoW.[](UInt32 , CallingConvention , Object[] )
+   at Styx.StyxWoW.[](UInt32 , CallingConvention , Object[] )
+   at Styx.WoWInternals.WoWObjects.WoWUnit.GetReactionTowards(WoWUnit otherUnit)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_MyReaction()
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_IsFriendly()
+   at Styx.Logic.Targeting.DefaultRemoveTargetsFilter(List`1 units)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.(Delegate , Object[] )
+[11:08:35 a. m.:981] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.InvalidOperationException: Cannot run injection routines while not in game! (Crash Prevention)
+   at Styx.StyxWoW.[](UInt32 , CallingConvention , Object[] )
+   at Styx.StyxWoW.[](UInt32 , CallingConvention , Object[] )
+   at Styx.WoWInternals.WoWObjects.WoWUnit.GetReactionTowards(WoWUnit otherUnit)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.GetAggroRange(WoWUnit to)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_MyAggroRange()
+   at Styx.Helpers.WoWMathHelper.IsInPath(WoWUnit unit, WoWPoint start, WoWPoint destination)
+   at Bots.Quest.QuestBot.QuestIncludeTargetsFilter(List`1 incomingUnits, HashSet`1 outgoingUnits)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.(Delegate , Object[] )
+[11:08:36 a. m.:072] Cleared POI - Reason Player Died
+[11:08:36 a. m.:072] Cleared POI
+[11:08:36 a. m.:093] Plugin Refreshment Detection threw an exception in 'Pulse'! Exception:
+[11:08:36 a. m.:100] System.NullReferenceException: Object reference not set to an instance of an object.
+   at BlueMagic.Memory.ReadStruct[T](UInt32 dwAddress)
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_Inventory()
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_BagItemGuids()
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_BagItems()
+   at Styx.Logic.Inventory.Consumable.GetDrinks()
+   at Styx.Logic.Inventory.Consumable.GetBestDrink(Boolean includeSpecialtyItems)
+   at QuickPlugins.RefreshmentDetector.Pulse() in d:\HB elmer\HB elmer 4.3.4\Plugins\Apoc Refreshment.cs:line 17
+   at Styx.Plugins.PluginWrapper.Pulse()
+[11:08:36 a. m.:211] Activity: Releasing from corpse
+[11:08:36 a. m.:220] Activity: Releasing corpse
+[11:08:36 a. m.:220] I died!
+[11:08:36 a. m.:397] Activity: Releasing from corpse
+[11:08:36 a. m.:471] Not in game
+[11:08:40 a. m.:700] Stopping the bot!
+[11:08:40 a. m.:700] Stop called!
+[11:08:40 a. m.:706] Not in game
+[11:08:40 a. m.:709] Activity: Honorbuddy Stopped
+[11:18:16 a. m.:030] Wow exited, Honorbuddy stopped!
+[11:18:16 a. m.:030] Stop called!

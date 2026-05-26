@@ -1,0 +1,1212 @@
+[12:48:45 PM:533] Logging in...
+[12:48:46 PM:549] Logged into CodeDeception local server
+[12:48:46 PM:972] Attached to WoW with ID 10352
+[12:48:47 PM:037] Honorbuddy v2.0.0.5883 started!
+[12:48:47 PM:038] Using WoW with process ID 10352
+[12:48:47 PM:038] Platform: Microsoft Windows NT 6.2.9200.0
+[12:48:47 PM:038] Executable Path: E:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[12:48:47 PM:040] Character is a level 85 BloodElf Priest
+[12:48:47 PM:040] Current zone is Orgrimmar
+[12:48:47 PM:046] New bot added!: ArchaeologyBuddy
+[12:48:47 PM:169] [Instancebuddy]: ----------------------------------------------------------------------
+[12:48:47 PM:170] [Instancebuddy]: Currently supported tanking dungeons :
+[12:48:47 PM:171] [Instancebuddy]: (This list will update itself automatically)
+[12:48:47 PM:171] [Instancebuddy]: 
+[12:48:47 PM:171] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[12:48:47 PM:171] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[12:48:47 PM:171] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[12:48:47 PM:171] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[12:48:47 PM:171] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[12:48:47 PM:171] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[12:48:47 PM:171] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[12:48:47 PM:171] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[12:48:47 PM:171] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[12:48:47 PM:171] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[12:48:47 PM:171] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[12:48:47 PM:171] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[12:48:47 PM:171] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[12:48:47 PM:171] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[12:48:47 PM:171] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[12:48:47 PM:171] [Instancebuddy]: ----------------------------------------------------------------------
+[12:48:47 PM:422] New bot added!: Instancebuddy
+[12:48:47 PM:424] New bot added!: BGBuddy
+[12:48:47 PM:443] New bot added!: Gatherbuddy2
+[12:48:47 PM:445] New bot added!: Grind Bot
+[12:48:47 PM:446] New bot added!: Questing
+[12:48:47 PM:449] New bot added!: Mixed Mode
+[12:48:47 PM:451] New bot added!: PartyBot
+[12:48:48 PM:666] New bot added!: Combat Bot
+[12:48:48 PM:666] New bot added!: ProfessionBuddy
+[12:48:48 PM:677] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[12:48:48 PM:677] KillBetweenHotspots: True
+[12:48:48 PM:677] AdvancedSettingsMode: True
+[12:48:48 PM:677] LogoutForInactivity: True
+[12:48:48 PM:677] LogoutInactivityTimer: 10
+[12:48:48 PM:677] LogoutInactivityUseForceQuit: False
+[12:48:48 PM:677] ProfileDebuggingMode: False
+[12:48:48 PM:677] FoodAmount: 0
+[12:48:48 PM:677] DrinkAmount: 0
+[12:48:48 PM:677] EnabledPlugins:
+[12:48:48 PM:677]     Bug Submitter
+[12:48:48 PM:677]     Refreshment Detection
+[12:48:48 PM:677]     Talented
+[12:48:48 PM:677] FormLocationX: -32008
+[12:48:48 PM:677] FormLocationY: -32031
+[12:48:48 PM:677] FormWidth: 396
+[12:48:48 PM:677] FormHeight: 302
+[12:48:48 PM:677] SelectedBotIndex: 1
+[12:48:48 PM:677] UseFlightPaths: False
+[12:48:48 PM:677] FindMountAutomatically: True
+[12:48:48 PM:677] UseRandomMount: True
+[12:48:48 PM:677] FoodName: 58268
+[12:48:48 PM:677] DrinkName: 58257
+[12:48:48 PM:677] MountName: 61447
+[12:48:48 PM:677] FlyingMountName: 93326
+[12:48:48 PM:677] LootMobs: True
+[12:48:48 PM:677] SkinMobs: False
+[12:48:48 PM:677] NinjaSkin: False
+[12:48:48 PM:677] LootChests: True
+[12:48:48 PM:677] HarvestMinerals: False
+[12:48:48 PM:677] HarvestHerbs: False
+[12:48:48 PM:677] UseMount: True
+[12:48:48 PM:677] PullDistance: 45
+[12:48:48 PM:677] LootRadius: 45
+[12:48:48 PM:677] FindVendorsAutomatically: False
+[12:48:48 PM:677] TrainNewSkills: False
+[12:48:48 PM:677] LearnFlightPaths: True
+[12:48:48 PM:677] LastUsedPath has no value yet!
+[12:48:48 PM:677] MountDistance: 75
+[12:48:48 PM:677] RessAtSpiritHealers: False
+[12:48:48 PM:677] GroundMountFarmingMode: False
+[12:48:48 PM:677] FoodAmount: 0
+[12:48:48 PM:677] DrinkAmount: 0
+[12:48:48 PM:677] FormLocationX: -32008
+[12:48:48 PM:677] FormLocationY: -32031
+[12:48:48 PM:677] SelectedBotIndex: 1
+[12:48:48 PM:677] UseFlightPaths: False
+[12:48:48 PM:677] FindMountAutomatically: True
+[12:48:48 PM:677] UseRandomMount: True
+[12:48:48 PM:677] FoodName: 58268
+[12:48:48 PM:677] DrinkName: 58257
+[12:48:48 PM:677] MountName: 61447
+[12:48:48 PM:677] LootMobs: True
+[12:48:48 PM:677] SkinMobs: False
+[12:48:48 PM:677] NinjaSkin: False
+[12:48:48 PM:677] LootChests: True
+[12:48:48 PM:677] HarvestMinerals: False
+[12:48:48 PM:677] HarvestHerbs: False
+[12:48:48 PM:677] UseMount: True
+[12:48:48 PM:677] PullDistance: 45
+[12:48:48 PM:677] LootRadius: 45
+[12:48:48 PM:677] FindVendorsAutomatically: False
+[12:48:48 PM:677] TrainNewSkills: False
+[12:48:48 PM:677] LearnFlightPaths: True
+[12:48:48 PM:677] LastUsedPath has no value yet!
+[12:48:48 PM:677] MountDistance: 75
+[12:48:48 PM:677] RessAtSpiritHealers: False
+[12:48:48 PM:677] Please wait a few seconds while Honorbuddy initializes.
+[12:48:48 PM:678] Activity: Initializing.
+[12:48:48 PM:678] Activity: Loading memory management & tables
+[12:48:48 PM:691] Activity: Loading Spells
+[12:48:48 PM:720] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[12:48:48 PM:720] V: 2.0.0.5883
+[12:48:48 PM:722] Activity: Initializing Spell Manager
+[12:48:48 PM:734] Activity: Initializing Plugins
+[12:48:48 PM:739] 
+[12:48:49 PM:795] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[12:48:49 PM:795] Ignore this exception
+[12:48:50 PM:541] [WeigtSet] Selected weight set: Priest-Discipline
+[12:48:51 PM:532] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[12:48:51 PM:533] Root element is missing.
+[12:48:51 PM:533] ItemForAura: Continuing with Default Config Values
+[12:48:51 PM:534] ItemForAura - Questhelper - Version 2.0 Loaded.
+[12:48:51 PM:534] Root element is missing.
+[12:48:51 PM:534] ItemForAura: Continuing with Default Config Values
+[12:48:51 PM:914] Activity: Initializing Navigator
+[12:48:51 PM:979] Activity: Initializing Blackspot Manager
+[12:48:51 PM:981] Activity: Initializing Battlegrounds
+[12:48:51 PM:982] Activity: Initializing Flight Paths
+[12:48:52 PM:007] Activity: Initializing Routines
+[12:48:52 PM:009] Building spell book
+[12:48:52 PM:013] Spell book built
+[12:48:52 PM:014] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[12:48:53 PM:021] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[12:48:53 PM:956] Activity: Initialization complete
+[12:48:53 PM:956] Initialization complete.
+[12:48:53 PM:957] Activity: Honorbuddy Startup Complete
+[12:48:53 PM:972] Starting the bot!
+[12:48:54 PM:020] Downloaded tilemap Kalimdor
+[12:48:54 PM:023] Changed tilemap to Kalimdor, Tiled: True
+[12:48:54 PM:037] Changing current profile to Empty Profile
+[12:48:54 PM:063] Chose Singular v2 $Revision: 605 $ as your combat class!
+[12:48:54 PM:063] [Singular] Starting Singular v2.0.0.0
+[12:48:54 PM:063] [Singular] Determining talent spec.
+[12:48:54 PM:153] [Singular-DEBUG] [Talents] Best Tree: 35
+[12:48:54 PM:153] [Singular] Current spec is  Discipline Priest
+[12:48:54 PM:155] [Singular-DEBUG] Creating Combat behavior.
+[12:48:54 PM:159] [Singular] Building method list
+[12:48:54 PM:162] [Singular] Added 377 methods
+[12:48:54 PM:165] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:48:54 PM:165] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Combat (Priority: 0)
+[12:48:54 PM:178] [Singular-DEBUG] Creating Pull behavior.
+[12:48:54 PM:179] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:48:54 PM:179] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Pull (Priority: 0)
+[12:48:54 PM:181] [Singular-DEBUG] Creating Rest behavior.
+[12:48:54 PM:182] [Singular-DEBUG] CreateDiscHealRest is a match!
+[12:48:54 PM:182] [Singular]  Using CreateDiscHealRest for Discipline Priest - Rest (Priority: 0)
+[12:48:54 PM:192] [Singular-DEBUG] Creating CombatBuffs behavior.
+[12:48:54 PM:195] [Singular-DEBUG] Creating Heal behavior.
+[12:48:54 PM:196] [Singular-DEBUG] CreateDiscHealComposite is a match!
+[12:48:54 PM:196] [Singular]  Using CreateDiscHealComposite for Discipline Priest - Heal (Priority: 0)
+[12:48:54 PM:198] [Singular-DEBUG] Creating PullBuffs behavior.
+[12:48:54 PM:201] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[12:48:54 PM:202] [Singular-DEBUG] CreatePriestPreCombatBuffs is a match!
+[12:48:54 PM:202] [Singular]  Using CreatePriestPreCombatBuffs for Discipline Priest - PreCombatBuffs (Priority: 0)
+[12:48:54 PM:205] [Singular] Behaviors created!
+[12:48:54 PM:225] [Singular-DEBUG] Attached combat log
+[12:48:54 PM:291] Cleared POI
+[12:48:54 PM:291] Cleared POI - Reason Starting up
+[12:48:54 PM:291] Cleared POI
+[12:48:55 PM:989] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:48:55 PM:989] Cleared POI - Reason Exception in Root.Tick()
+[12:48:55 PM:989] Cleared POI
+[12:48:56 PM:281] Activity: Loading Tile/s
+[12:48:56 PM:281] Loading Kalimdor_39_28
+[12:48:56 PM:459] Loading Kalimdor_39_29
+[12:48:56 PM:613] [BGBuddy]: Queueing up for RandomBattleground
+[12:48:57 PM:440] Loading Kalimdor_40_29
+[12:48:57 PM:569] Loading Kalimdor_40_28
+[12:49:21 PM:890] [Singular] Casting Fear Ward on Myself
+[12:49:21 PM:894] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [1]
+[12:49:25 PM:694] [Singular-DEBUG] Switched targets!
+[12:49:25 PM:694] [Singular-DEBUG] Melee Distance: 3.5
+[12:49:25 PM:694] [Singular-DEBUG] Health: 147786
+[12:49:25 PM:694] [Singular-DEBUG] Level: 85
+[12:49:48 PM:554] [BGBuddy]: Accepting battleground join in 4 seconds.
+[12:50:02 PM:781] Downloaded tilemap PVPZone04
+[12:50:02 PM:789] Changed tilemap to PVPZone04, Tiled: True
+[12:50:02 PM:792] [Singular-DEBUG] Detached combat log
+[12:50:02 PM:812] [Singular] Context changed. New context: Battlegrounds. Rebuilding behaviors.
+[12:50:02 PM:812] [Singular-DEBUG] Creating Combat behavior.
+[12:50:02 PM:813] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:50:02 PM:813] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Combat (Priority: 0)
+[12:50:02 PM:815] [Singular-DEBUG] Creating Pull behavior.
+[12:50:02 PM:816] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:50:02 PM:816] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Pull (Priority: 0)
+[12:50:02 PM:818] [Singular-DEBUG] Creating Rest behavior.
+[12:50:02 PM:819] [Singular-DEBUG] CreateDiscHealRest is a match!
+[12:50:02 PM:819] [Singular]  Using CreateDiscHealRest for Discipline Priest - Rest (Priority: 0)
+[12:50:02 PM:821] [Singular-DEBUG] Creating CombatBuffs behavior.
+[12:50:02 PM:824] [Singular-DEBUG] Creating Heal behavior.
+[12:50:02 PM:825] [Singular-DEBUG] CreateDiscHealComposite is a match!
+[12:50:02 PM:825] [Singular]  Using CreateDiscHealComposite for Discipline Priest - Heal (Priority: 0)
+[12:50:02 PM:827] [Singular-DEBUG] Creating PullBuffs behavior.
+[12:50:02 PM:829] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[12:50:02 PM:831] [Singular-DEBUG] CreatePriestPreCombatBuffs is a match!
+[12:50:02 PM:831] [Singular]  Using CreatePriestPreCombatBuffs for Discipline Priest - PreCombatBuffs (Priority: 0)
+[12:50:02 PM:841] [BGBuddy]: Starting Arathi Basin
+[12:50:02 PM:869] Loading PVPZone04_30_30
+[12:50:03 PM:060] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:50:03 PM:060] Cleared POI - Reason Exception in Root.Tick()
+[12:50:03 PM:060] Cleared POI
+[12:50:03 PM:290] [Singular] Casting Shadow Protection on Myself
+[12:50:03 PM:293] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [2]
+[12:50:05 PM:693] Path randomized
+[12:50:05 PM:861] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [3]
+[12:50:07 PM:079] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [4]
+[12:50:07 PM:280] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [5]
+[12:50:07 PM:616] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [6]
+[12:50:07 PM:983] Mounting: Mamut de tundra de viajero
+[12:50:08 PM:220] Spell_C::CastSpell(61447, 0, 0x0, 0) [7]
+[12:51:01 PM:913] Stop and dismount... Reason: Casting spell
+[12:51:02 PM:576] [Singular] Casting Heal on Paladin
+[12:51:02 PM:579] Spell_C::CastSpell(2050, 0, 0x2C3F12, 0) [8]
+[12:51:05 PM:467] [Singular] Casting Prayer of Mending on Paladin
+[12:51:05 PM:470] Spell_C::CastSpell(33076, 0, 0x2C3F12, 0) [9]
+[12:51:05 PM:813] Mounting: Raptor fosilizado
+[12:51:06 PM:036] Spell_C::CastSpell(84751, 0, 0x0, 0) [10]
+[12:51:39 PM:484] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip()
+[12:51:50 PM:263] Changed POI to:Type: Hotspot, Loc: <791.6324, 881.1498, -55.38671>
+[12:51:50 PM:263] [BGBuddy]: Moving to Farm [Reason: Start of game]
+[12:52:04 PM:325] [BGBuddy]: Moving to interact with flag
+[12:52:06 PM:433] InteractDebug:211391776
+[12:52:06 PM:435] Interact Done:211391776
+[12:52:13 PM:894] [Singular] Casting Shadow Protection on Myself
+[12:52:13 PM:896] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [11]
+[12:52:19 PM:511] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip()
+[12:52:22 PM:887] [Singular] Casting Fear Ward on Myself
+[12:52:22 PM:889] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [12]
+[12:52:23 PM:292] Loading PVPZone04_29_30
+[12:52:23 PM:406] Changed POI to:Type: Hotspot, Loc: <873.4807, 1180.353, 11.16261>
+[12:52:23 PM:406] [BGBuddy]: Moving to biggest fight
+[12:52:23 PM:567] Mounting: Oso marrón acorazado
+[12:52:23 PM:787] Spell_C::CastSpell(60116, 0, 0x0, 0) [13]
+[12:52:26 PM:069] Path randomized
+[12:52:45 PM:627] Loading PVPZone04_29_29
+[12:52:46 PM:802] Stop and dismount... Reason: Casting spell
+[12:52:47 PM:400] [Singular] Casting Power Word: Shield on Warlock
+[12:52:47 PM:403] Spell_C::CastSpell(17, 0, 0x3A406D, 0) [14]
+[12:52:48 PM:020] Changed POI to:Type: Kill, Name: Jamx
+[12:52:48 PM:250] [Singular-DEBUG] Switched targets!
+[12:52:48 PM:250] [Singular-DEBUG] Melee Distance: 3.5
+[12:52:48 PM:250] [Singular-DEBUG] Health: 157909
+[12:52:48 PM:250] [Singular-DEBUG] Level: 85
+[12:52:48 PM:592] [Singular] Casting Prayer of Mending on Warlock
+[12:52:48 PM:594] Spell_C::CastSpell(33076, 0, 0x3A406D, 0) [15]
+[12:52:48 PM:911] Spell_C::CastSpell(33076, 0, 0x3A406D, 0) [16]
+[12:52:52 PM:169] [Singular] Casting Power Word: Shield on DeathKnight
+[12:52:52 PM:172] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [17]
+[12:52:55 PM:155] Cleared POI - Reason Target being cleared.
+[12:52:55 PM:155] Cleared POI
+[12:52:55 PM:768] Changed POI to:Type: Kill, Name: Midariam
+[12:52:56 PM:030] [Singular-DEBUG] Switched targets!
+[12:52:56 PM:030] [Singular-DEBUG] Melee Distance: 3.5
+[12:52:56 PM:030] [Singular-DEBUG] Health: 157447
+[12:52:56 PM:030] [Singular-DEBUG] Level: 85
+[12:52:56 PM:398] [Singular] Casting Heal on Warlock
+[12:52:56 PM:401] Spell_C::CastSpell(2050, 0, 0x3A406D, 0) [18]
+[12:52:59 PM:118] [Singular] Casting Power Word: Shield on Warlock
+[12:52:59 PM:121] Spell_C::CastSpell(17, 0, 0x3A406D, 0) [19]
+[12:53:00 PM:517] [Singular] Casting Heal on Warlock
+[12:53:00 PM:520] Spell_C::CastSpell(2050, 0, 0x3A406D, 0) [20]
+[12:53:02 PM:010] Spell_C::CastSpell(2050, 0, 0x3A406D, 0) [21]
+[12:53:06 PM:491] [Singular] Casting Power Word: Shield on Warlock
+[12:53:06 PM:494] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [22]
+[12:53:06 PM:871] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [23]
+[12:53:07 PM:306] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [24]
+[12:53:07 PM:696] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [25]
+[12:53:08 PM:049] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [26]
+[12:53:08 PM:350] [Singular] Casting Power Word: Shield on Myself
+[12:53:08 PM:353] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [27]
+[12:53:09 PM:541] [Singular] Casting Penance on Myself
+[12:53:09 PM:543] Spell_C::CastSpell(47540, 0, 0x362B4A, 0) [28]
+[12:53:10 PM:222] Cleared POI - Reason Player Died
+[12:53:10 PM:222] Cleared POI
+[12:53:10 PM:638] [Singular-DEBUG] Switched targets!
+[12:53:10 PM:638] [Singular-DEBUG] Melee Distance: 3.5
+[12:53:10 PM:638] [Singular-DEBUG] Health: 182669
+[12:53:10 PM:638] [Singular-DEBUG] Level: 85
+[12:53:12 PM:541] Cleared POI - Reason Died
+[12:53:12 PM:541] Cleared POI
+[12:53:13 PM:863] Cleared POI - Reason Died
+[12:53:13 PM:863] Cleared POI
+[12:53:22 PM:381] [Singular] Casting Power Word: Fortitude on Myself
+[12:53:22 PM:384] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [29]
+[12:53:22 PM:819] Loading PVPZone04_30_29
+[12:53:22 PM:920] Changed POI to:Type: Hotspot, Loc: <866.9601, 1176.724, 11.10915>
+[12:53:22 PM:920] [BGBuddy]: Moving to biggest fight
+[12:53:23 PM:072] Mounting: Jinete del viento azul acorazado
+[12:53:23 PM:292] Spell_C::CastSpell(61230, 0, 0x0, 0) [30]
+[12:53:25 PM:467] Path randomized
+[12:53:49 PM:031] Stop and dismount... Reason: Casting spell
+[12:53:49 PM:696] [Singular] Casting Power Word: Shield on Mage
+[12:53:49 PM:699] Spell_C::CastSpell(17, 0, 0x353A14, 0) [31]
+[12:53:50 PM:514] Changed POI to:Type: Kill, Name: Sántana
+[12:53:50 PM:851] [Singular-DEBUG] Switched targets!
+[12:53:50 PM:851] [Singular-DEBUG] Melee Distance: 3.5
+[12:53:50 PM:851] [Singular-DEBUG] Health: 172589
+[12:53:50 PM:851] [Singular-DEBUG] Level: 85
+[12:53:50 PM:955] [Singular] Casting Heal on Mage
+[12:53:50 PM:958] Spell_C::CastSpell(2050, 0, 0x353A14, 0) [32]
+[12:53:52 PM:256] [Singular] Casting Greater Heal on Mage
+[12:53:52 PM:259] Spell_C::CastSpell(2060, 0, 0x353A14, 0) [33]
+[12:53:54 PM:341] [Singular] Casting Heal on Mage
+[12:53:54 PM:344] Spell_C::CastSpell(2050, 0, 0x353A14, 0) [34]
+[12:53:56 PM:874] Cleared POI - Reason Target being cleared.
+[12:53:56 PM:874] Cleared POI
+[12:53:56 PM:906] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:53:56 PM:906] Cleared POI
+[12:53:57 PM:473] [Singular] Casting Power Word: Shield on Mage
+[12:53:57 PM:476] Spell_C::CastSpell(17, 0, 0x353A14, 0) [35]
+[12:53:58 PM:643] Unloading tiles!
+[12:53:58 PM:645] Loading PVPZone04_29_30
+[12:53:58 PM:750] Loading PVPZone04_30_30
+[12:53:58 PM:878] Changed POI to:Type: Hotspot, Loc: <810.6298, 1137.745, 10.63818>
+[12:53:58 PM:878] [BGBuddy]: Moving to biggest fight
+[12:53:58 PM:904] Path randomized
+[12:54:00 PM:545] Changed POI to:Type: Kill, Name: Labeya
+[12:54:00 PM:871] [Singular-DEBUG] Switched targets!
+[12:54:00 PM:871] [Singular-DEBUG] Melee Distance: 3.5
+[12:54:00 PM:871] [Singular-DEBUG] Health: 173853
+[12:54:00 PM:871] [Singular-DEBUG] Level: 85
+[12:54:01 PM:190] [Singular] Casting Renew on Mage
+[12:54:01 PM:193] Spell_C::CastSpell(139, 0, 0x353A14, 0) [36]
+[12:54:02 PM:205] [Singular] Casting Heal on Mage
+[12:54:02 PM:208] Spell_C::CastSpell(2050, 0, 0x353A14, 0) [37]
+[12:54:03 PM:523] [Singular] Casting Prayer of Mending on Mage
+[12:54:03 PM:526] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [38]
+[12:54:03 PM:943] Cleared POI - Reason Target being cleared.
+[12:54:03 PM:943] Cleared POI
+[12:54:03 PM:968] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:54:03 PM:968] Cleared POI
+[12:54:07 PM:395] [Singular] Casting Heal on Mage
+[12:54:07 PM:398] Spell_C::CastSpell(2050, 0, 0x353A14, 0) [39]
+[12:54:10 PM:146] Changed POI to:Type: Kill, Name: Sántana
+[12:54:10 PM:499] [Singular-DEBUG] Switched targets!
+[12:54:10 PM:499] [Singular-DEBUG] Melee Distance: 3.5
+[12:54:10 PM:499] [Singular-DEBUG] Health: 172589
+[12:54:10 PM:499] [Singular-DEBUG] Level: 85
+[12:54:10 PM:590] [Singular] Casting Power Word: Shield on Mage
+[12:54:10 PM:593] Spell_C::CastSpell(17, 0, 0x353A14, 0) [40]
+[12:54:13 PM:503] [Singular] Casting Prayer of Mending on Mage
+[12:54:13 PM:505] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [41]
+[12:54:13 PM:743] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [42]
+[12:54:16 PM:194] [Singular] Casting Shadow Protection on Myself
+[12:54:16 PM:196] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [43]
+[12:54:16 PM:353] Cleared POI - Reason Target being cleared.
+[12:54:16 PM:353] Cleared POI
+[12:54:16 PM:372] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:54:16 PM:372] Cleared POI
+[12:54:16 PM:647] Changed POI to:Type: Hotspot, Loc: <839.7766, 1149.837, 11.509>
+[12:54:16 PM:647] [BGBuddy]: Moving to biggest fight
+[12:54:20 PM:389] Changed POI to:Type: Kill, Name: Linkarl
+[12:54:20 PM:695] [Singular-DEBUG] Switched targets!
+[12:54:20 PM:695] [Singular-DEBUG] Melee Distance: 3.5
+[12:54:20 PM:695] [Singular-DEBUG] Health: 219998
+[12:54:20 PM:695] [Singular-DEBUG] Level: 85
+[12:54:21 PM:777] [Singular] Casting Inner Fire on Myself
+[12:54:21 PM:780] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [44]
+[12:54:22 PM:267] Mounting: Jinete del viento azul acorazado
+[12:54:22 PM:552] Spell_C::CastSpell(61230, 0, 0x0, 0) [45]
+[12:54:26 PM:720] Stop and dismount... Reason: Casting spell
+[12:54:27 PM:401] [Singular] Casting Power Word: Shield on DeathKnight
+[12:54:27 PM:404] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [46]
+[12:54:28 PM:578] [Singular] Casting Prayer of Mending on DeathKnight
+[12:54:28 PM:581] Spell_C::CastSpell(33076, 0, 0x1ED4A3, 0) [47]
+[12:54:28 PM:833] Spell_C::CastSpell(33076, 0, 0x1ED4A3, 0) [48]
+[12:54:36 PM:885] [Singular] Casting Power Word: Shield on Warrior
+[12:54:36 PM:887] Spell_C::CastSpell(17, 0, 0x3B242A, 0) [49]
+[12:54:37 PM:310] [Singular] Casting Penance on Warrior
+[12:54:37 PM:313] Spell_C::CastSpell(47540, 0, 0x3B242A, 0) [50]
+[12:54:38 PM:109] Cleared POI - Reason Target being cleared.
+[12:54:38 PM:109] Cleared POI
+[12:54:38 PM:736] Changed POI to:Type: Hotspot, Loc: <862.7438, 1173.479, 11.04485>
+[12:54:38 PM:736] [BGBuddy]: Moving to biggest fight
+[12:54:38 PM:936] Mounting: Mamut de tundra de viajero
+[12:54:39 PM:195] Spell_C::CastSpell(61447, 0, 0x0, 0) [51]
+[12:54:46 PM:263] Stop and dismount... Reason: Casting spell
+[12:54:46 PM:876] [Singular] Casting Power Word: Shield on Warrior
+[12:54:46 PM:879] Spell_C::CastSpell(17, 0, 0x259D82, 0) [52]
+[12:54:47 PM:240] Spell_C::CastSpell(17, 0, 0x259D82, 0) [53]
+[12:54:47 PM:883] Mounting: Raptor fosilizado
+[12:54:48 PM:129] Spell_C::CastSpell(84751, 0, 0x0, 0) [54]
+[12:54:51 PM:453] Stop and dismount... Reason: Casting spell
+[12:54:52 PM:142] [Singular] Casting Power Word: Shield on Paladin
+[12:54:52 PM:145] Spell_C::CastSpell(17, 0, 0x2C3F12, 0) [55]
+[12:54:52 PM:507] Changed POI to:Type: Kill, Name: Labeya
+[12:54:52 PM:974] [Singular-DEBUG] Switched targets!
+[12:54:52 PM:974] [Singular-DEBUG] Melee Distance: 3.5
+[12:54:52 PM:974] [Singular-DEBUG] Health: 173078
+[12:54:52 PM:974] [Singular-DEBUG] Level: 85
+[12:54:53 PM:205] [Singular] Casting Heal on Paladin
+[12:54:53 PM:208] Spell_C::CastSpell(2050, 0, 0x2C3F12, 0) [56]
+[12:54:54 PM:875] Spell_C::CastSpell(2050, 0, 0x2C3F12, 0) [57]
+[12:54:55 PM:912] [Singular-DEBUG] Switched targets!
+[12:54:55 PM:912] [Singular-DEBUG] Melee Distance: 3.5
+[12:54:55 PM:912] [Singular-DEBUG] Health: 172589
+[12:54:55 PM:912] [Singular-DEBUG] Level: 85
+[12:54:57 PM:413] Changed POI to:Type: Kill, Name: Sántana
+[12:54:57 PM:776] [Singular] Casting Prayer of Mending on Paladin
+[12:54:57 PM:779] Spell_C::CastSpell(33076, 0, 0x2C3F12, 0) [58]
+[12:54:59 PM:419] [Singular] Casting Power Word: Shield on Shaman
+[12:54:59 PM:422] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [59]
+[12:55:00 PM:579] [Singular] Casting Heal on Shaman
+[12:55:00 PM:582] Spell_C::CastSpell(2050, 0, 0x3C0895, 0) [60]
+[12:55:02 PM:014] Spell_C::CastSpell(2050, 0, 0x3C0895, 0) [61]
+[12:55:04 PM:451] Changed POI to:Type: Kill, Name: Pixeles
+[12:55:04 PM:758] [Singular-DEBUG] Switched targets!
+[12:55:04 PM:758] [Singular-DEBUG] Melee Distance: 3.5
+[12:55:04 PM:758] [Singular-DEBUG] Health: 122810
+[12:55:04 PM:758] [Singular-DEBUG] Level: 85
+[12:55:08 PM:064] [Singular] Casting Prayer of Mending on Shaman
+[12:55:08 PM:067] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [62]
+[12:55:08 PM:939] Changed POI to:Type: Kill, Name: Linkarl
+[12:55:09 PM:217] [Singular-DEBUG] Switched targets!
+[12:55:09 PM:217] [Singular-DEBUG] Melee Distance: 3.5
+[12:55:09 PM:217] [Singular-DEBUG] Health: 149463
+[12:55:09 PM:217] [Singular-DEBUG] Level: 85
+[12:55:16 PM:173] [Singular] Casting Power Word: Shield on Myself
+[12:55:16 PM:175] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [63]
+[12:55:28 PM:138] Cleared POI - Reason Target being cleared.
+[12:55:28 PM:138] Cleared POI
+[12:55:28 PM:174] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:55:28 PM:174] Cleared POI
+[12:55:29 PM:817] Changed POI to:Type: Kill, Name: Linkarl
+[12:55:30 PM:072] [Singular-DEBUG] Switched targets!
+[12:55:30 PM:072] [Singular-DEBUG] Melee Distance: 3.5
+[12:55:30 PM:072] [Singular-DEBUG] Health: 147702
+[12:55:30 PM:072] [Singular-DEBUG] Level: 85
+[12:55:30 PM:282] Cleared POI - Reason Target being cleared.
+[12:55:30 PM:282] Cleared POI
+[12:55:30 PM:382] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:55:30 PM:382] Cleared POI
+[12:55:31 PM:227] [Singular] Casting Fear Ward on Myself
+[12:55:31 PM:230] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [64]
+[12:55:31 PM:647] Changed POI to:Type: Hotspot, Loc: <817.5872, 885.0375, -58.05301>
+[12:55:31 PM:647] [BGBuddy]: Moving to biggest fight
+[12:55:31 PM:839] Mounting: Oso marrón acorazado
+[12:55:32 PM:081] Spell_C::CastSpell(60116, 0, 0x0, 0) [65]
+[12:55:55 PM:225] Stop and dismount... Reason: Casting spell
+[12:55:55 PM:902] [Singular] Casting Renew on Mage
+[12:55:55 PM:905] Spell_C::CastSpell(139, 0, 0x352C6A, 0) [66]
+[12:55:57 PM:130] [Singular] Casting Prayer of Mending on Mage
+[12:55:57 PM:133] Spell_C::CastSpell(33076, 0, 0x352C6A, 0) [67]
+[12:55:57 PM:413] Spell_C::CastSpell(33076, 0, 0x352C6A, 0) [68]
+[12:56:00 PM:184] Changed POI to:Type: Hotspot, Loc: <917.408, 999.8484, -57.13666>
+[12:56:00 PM:184] [BGBuddy]: Moving to biggest fight
+[12:56:00 PM:364] Mounting: Meca-jarly
+[12:56:00 PM:593] Spell_C::CastSpell(55531, 0, 0x0, 0) [69]
+[12:56:12 PM:447] Stop and dismount... Reason: Casting spell
+[12:56:13 PM:101] [Singular] Casting Power Word: Shield on DeathKnight
+[12:56:13 PM:104] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [70]
+[12:56:13 PM:722] Changed POI to:Type: Kill, Name: Khaldrogö
+[12:56:14 PM:118] [Singular-DEBUG] Switched targets!
+[12:56:14 PM:118] [Singular-DEBUG] Melee Distance: 3.5
+[12:56:14 PM:118] [Singular-DEBUG] Health: 182669
+[12:56:14 PM:118] [Singular-DEBUG] Level: 85
+[12:56:14 PM:426] [Singular] Casting Power Word: Shield on Shaman
+[12:56:14 PM:429] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [71]
+[12:56:14 PM:907] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [72]
+[12:56:15 PM:855] Changed POI to:Type: Kill, Name: Sisuko
+[12:56:16 PM:158] [Singular-DEBUG] Switched targets!
+[12:56:16 PM:158] [Singular-DEBUG] Melee Distance: 3.5
+[12:56:16 PM:158] [Singular-DEBUG] Health: 164798
+[12:56:16 PM:158] [Singular-DEBUG] Level: 85
+[12:56:16 PM:731] Cleared POI - Reason Target being cleared.
+[12:56:16 PM:731] Cleared POI
+[12:56:16 PM:756] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:56:16 PM:756] Cleared POI
+[12:56:17 PM:319] Changed POI to:Type: Hotspot, Loc: <932.7366, 1012.96, -51.25609>
+[12:56:17 PM:319] [BGBuddy]: Moving to biggest fight
+[12:56:18 PM:417] Changed POI to:Type: Kill, Name: Sisuko
+[12:56:18 PM:742] [Singular-DEBUG] Switched targets!
+[12:56:18 PM:742] [Singular-DEBUG] Melee Distance: 3.5
+[12:56:18 PM:742] [Singular-DEBUG] Health: 164798
+[12:56:18 PM:742] [Singular-DEBUG] Level: 85
+[12:56:20 PM:364] Mounting: Montura de El Jinete decapitado
+[12:56:20 PM:582] Spell_C::CastSpell(48025, 0, 0x0, 0) [73]
+[12:56:22 PM:811] Stop and dismount... Reason: Casting spell
+[12:56:23 PM:415] [Singular] Casting Power Word: Shield on Warrior
+[12:56:23 PM:417] Spell_C::CastSpell(17, 0, 0x37118C, 0) [74]
+[12:56:23 PM:874] Changed POI to:Type: Kill, Name: Pixeles
+[12:56:24 PM:192] [Singular-DEBUG] Switched targets!
+[12:56:24 PM:192] [Singular-DEBUG] Melee Distance: 3.5
+[12:56:24 PM:192] [Singular-DEBUG] Health: 131798
+[12:56:24 PM:192] [Singular-DEBUG] Level: 85
+[12:56:28 PM:065] Changed POI to:Type: Kill, Name: Midariam
+[12:56:28 PM:369] [Singular-DEBUG] Switched targets!
+[12:56:28 PM:369] [Singular-DEBUG] Melee Distance: 3.5
+[12:56:28 PM:369] [Singular-DEBUG] Health: 157447
+[12:56:28 PM:369] [Singular-DEBUG] Level: 85
+[12:56:30 PM:254] [Singular] Casting Power Word: Shield on Myself
+[12:56:30 PM:257] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [75]
+[12:56:30 PM:524] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [76]
+[12:56:30 PM:833] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [77]
+[12:56:31 PM:090] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [78]
+[12:56:31 PM:294] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [79]
+[12:56:31 PM:524] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [80]
+[12:56:31 PM:775] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [81]
+[12:56:32 PM:056] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [82]
+[12:56:33 PM:281] [Singular] Casting Prayer of Mending on Myself
+[12:56:33 PM:283] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [83]
+[12:56:33 PM:684] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [84]
+[12:56:36 PM:370] [Singular] Casting Heal on Myself
+[12:56:36 PM:373] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [85]
+[12:56:41 PM:765] [Singular] Casting Greater Heal on Myself
+[12:56:41 PM:768] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [86]
+[12:56:43 PM:072] [Singular] Casting Penance on Myself
+[12:56:43 PM:074] Spell_C::CastSpell(47540, 0, 0x362B4A, 0) [87]
+[12:56:43 PM:844] Spell_C::CastSpell(47540, 0, 0x362B4A, 0) [88]
+[12:56:44 PM:477] Cleared POI - Reason Player Died
+[12:56:44 PM:477] Cleared POI
+[12:56:45 PM:592] Cleared POI - Reason Died
+[12:56:45 PM:592] Cleared POI
+[12:56:46 PM:985] Cleared POI - Reason Died
+[12:56:46 PM:985] Cleared POI
+[12:56:48 PM:263] Cleared POI - Reason Died
+[12:56:48 PM:263] Cleared POI
+[12:56:54 PM:946] Cleared POI - Reason Died
+[12:56:54 PM:946] Cleared POI
+[12:56:55 PM:201] [Singular] Casting Power Word: Fortitude on Myself
+[12:56:55 PM:204] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [89]
+[12:56:55 PM:640] Changed POI to:Type: Hotspot, Loc: <853.0607, 1155.749, 11.68972>
+[12:56:55 PM:640] [BGBuddy]: Moving to LumberMill [Reason: Nothing else to do. Defending]
+[12:56:55 PM:767] Mounting: Jinete del viento azul acorazado
+[12:56:55 PM:986] Spell_C::CastSpell(61230, 0, 0x0, 0) [90]
+[12:57:00 PM:266] Loading PVPZone04_29_29
+[12:57:02 PM:764] Loading PVPZone04_30_29
+[12:57:06 PM:396] Changed POI to:Type: Hotspot, Loc: <995.5523, 1065.167, -44.77361>
+[12:57:06 PM:396] [BGBuddy]: Moving to biggest fight
+[12:57:06 PM:398] Path randomized
+[12:57:23 PM:836] Stop and dismount... Reason: Casting spell
+[12:57:24 PM:524] [Singular] Casting Power Word: Shield on Shaman
+[12:57:24 PM:527] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [91]
+[12:57:25 PM:680] [Singular] Casting Prayer of Mending on Shaman
+[12:57:25 PM:683] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [92]
+[12:57:25 PM:882] [Singular] Casting Flash Heal on Shaman
+[12:57:25 PM:885] Spell_C::CastSpell(2061, 0, 0x3C0895, 0) [93]
+[12:57:27 PM:143] Changed POI to:Type: Kill, Name: Khaldrogö
+[12:57:27 PM:446] [Singular-DEBUG] Switched targets!
+[12:57:27 PM:446] [Singular-DEBUG] Melee Distance: 3.5
+[12:57:27 PM:446] [Singular-DEBUG] Health: 182669
+[12:57:27 PM:446] [Singular-DEBUG] Level: 85
+[12:57:29 PM:884] [Singular] Casting Shadow Protection on Myself
+[12:57:29 PM:887] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [94]
+[12:57:31 PM:155] [Singular] Casting Power Word: Shield on Warrior
+[12:57:31 PM:157] Spell_C::CastSpell(17, 0, 0x37118C, 0) [95]
+[12:57:32 PM:406] [Singular] Casting Flash Heal on Warrior
+[12:57:32 PM:409] Spell_C::CastSpell(2061, 0, 0x37118C, 0) [96]
+[12:57:33 PM:696] [Singular] Casting Penance on Warrior
+[12:57:33 PM:698] Spell_C::CastSpell(47540, 0, 0x37118C, 0) [97]
+[12:57:36 PM:123] [Singular] Casting Flash Heal on Warrior
+[12:57:36 PM:126] Spell_C::CastSpell(2061, 0, 0x37118C, 0) [98]
+[12:57:37 PM:385] Changed POI to:Type: Kill, Name: Midariam
+[12:57:37 PM:704] [Singular-DEBUG] Switched targets!
+[12:57:37 PM:704] [Singular-DEBUG] Melee Distance: 3.5
+[12:57:37 PM:704] [Singular-DEBUG] Health: 157447
+[12:57:37 PM:704] [Singular-DEBUG] Level: 85
+[12:57:38 PM:485] [Singular] Casting Power Word: Shield on Myself
+[12:57:38 PM:488] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [99]
+[12:57:39 PM:628] [Singular] Casting Prayer of Mending on Myself
+[12:57:39 PM:630] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [100]
+[12:57:39 PM:991] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [101]
+[12:57:42 PM:784] [Singular] Casting Heal on Myself
+[12:57:42 PM:787] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [102]
+[12:57:47 PM:990] [Singular] Casting Flash Heal on Myself
+[12:57:47 PM:993] Spell_C::CastSpell(2061, 0, 0x362B4A, 0) [103]
+[12:57:48 PM:566] Cleared POI - Reason Player Died
+[12:57:48 PM:566] Cleared POI
+[12:57:48 PM:692] [Singular-DEBUG] Switched targets!
+[12:57:48 PM:692] [Singular-DEBUG] Melee Distance: 3.5
+[12:57:48 PM:692] [Singular-DEBUG] Health: 182669
+[12:57:48 PM:692] [Singular-DEBUG] Level: 85
+[12:57:50 PM:461] Cleared POI - Reason Died
+[12:57:50 PM:461] Cleared POI
+[12:57:52 PM:853] Cleared POI - Reason Died
+[12:57:52 PM:853] Cleared POI
+[12:57:54 PM:419] [Singular] Casting Power Word: Fortitude on Myself
+[12:57:54 PM:421] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [104]
+[12:57:54 PM:855] Changed POI to:Type: Hotspot, Loc: <1149.418, 1179.428, -55.72123>
+[12:57:54 PM:855] [BGBuddy]: Moving to biggest fight
+[12:57:56 PM:054] [Singular] Casting Power Word: Shield on Mage
+[12:57:56 PM:057] Spell_C::CastSpell(17, 0, 0x352C6A, 0) [105]
+[12:57:57 PM:336] [Singular] Casting Power Word: Shield on Myself
+[12:57:57 PM:339] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [106]
+[12:57:57 PM:535] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [107]
+[12:57:57 PM:764] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [108]
+[12:58:01 PM:606] [Singular] Casting Inner Fire on Myself
+[12:58:01 PM:608] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [109]
+[12:58:04 PM:145] Mounting: Raptor fosilizado
+[12:58:04 PM:394] Spell_C::CastSpell(84751, 0, 0x0, 0) [110]
+[12:58:26 PM:595] Stop and dismount... Reason: Casting spell
+[12:58:27 PM:221] [Singular] Casting Power Word: Shield on Paladin
+[12:58:27 PM:224] Spell_C::CastSpell(17, 0, 0x2C3F12, 0) [111]
+[12:58:28 PM:162] Changed POI to:Type: Kill, Name: Khaldrogö
+[12:58:28 PM:419] [Singular] Casting Flash Heal on Paladin
+[12:58:28 PM:422] Spell_C::CastSpell(2061, 0, 0x2C3F12, 0) [112]
+[12:58:29 PM:686] Spell_C::CastSpell(2061, 0, 0x2C3F12, 0) [113]
+[12:58:34 PM:054] Spell_C::CastSpell(2061, 0, 0x2C3F12, 0) [114]
+[12:58:35 PM:953] Cleared POI - Reason Target being cleared.
+[12:58:35 PM:953] Cleared POI
+[12:58:35 PM:986] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:58:35 PM:986] Cleared POI
+[12:58:36 PM:967] Changed POI to:Type: Hotspot, Loc: <1158.077, 1205.33, -55.70199>
+[12:58:36 PM:967] [BGBuddy]: Moving to Stables [Reason: Battle]
+[12:58:37 PM:776] [Singular] Casting Renew on Paladin
+[12:58:37 PM:779] Spell_C::CastSpell(139, 0, 0x2C3F12, 0) [115]
+[12:58:38 PM:198] Changed POI to:Type: Kill, Name: Khaldrogö
+[12:58:38 PM:464] [Singular-DEBUG] Switched targets!
+[12:58:38 PM:464] [Singular-DEBUG] Melee Distance: 3.5
+[12:58:38 PM:464] [Singular-DEBUG] Health: 182669
+[12:58:38 PM:464] [Singular-DEBUG] Level: 85
+[12:58:38 PM:967] [Singular] Casting Greater Heal on Paladin
+[12:58:38 PM:970] Spell_C::CastSpell(2060, 0, 0x2C3F12, 0) [116]
+[12:58:40 PM:633] [Singular] Casting Power Word: Shield on Myself
+[12:58:40 PM:636] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [117]
+[12:58:40 PM:984] Changed POI to:Type: Kill, Name: Labeya
+[12:58:41 PM:322] [Singular-DEBUG] Switched targets!
+[12:58:41 PM:322] [Singular-DEBUG] Melee Distance: 3.5
+[12:58:41 PM:322] [Singular-DEBUG] Health: 182948
+[12:58:41 PM:322] [Singular-DEBUG] Level: 85
+[12:58:41 PM:867] [Singular] Casting Prayer of Mending on Myself
+[12:58:41 PM:870] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [118]
+[12:58:42 PM:102] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [119]
+[12:58:42 PM:491] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [120]
+[12:58:47 PM:900] [Singular] Casting Heal on Myself
+[12:58:47 PM:903] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [121]
+[12:58:51 PM:203] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [122]
+[12:58:54 PM:438] [Singular] Casting Power Word: Shield on Myself
+[12:58:54 PM:441] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [123]
+[12:58:55 PM:714] [Singular] Casting Greater Heal on Myself
+[12:58:55 PM:716] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [124]
+[12:58:58 PM:159] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[12:58:58 PM:161] Cleared POI - Reason Target being cleared.
+[12:58:58 PM:161] Cleared POI
+[12:58:58 PM:691] Unloading tiles!
+[12:58:58 PM:694] Loading PVPZone04_29_30
+[12:58:58 PM:780] Loading PVPZone04_30_30
+[12:58:58 PM:917] Changed POI to:Type: Kill, Name: Labeya
+[12:58:59 PM:271] [Singular-DEBUG] Switched targets!
+[12:58:59 PM:271] [Singular-DEBUG] Melee Distance: 3.5
+[12:58:59 PM:271] [Singular-DEBUG] Health: 182948
+[12:58:59 PM:271] [Singular-DEBUG] Level: 85
+[12:58:59 PM:372] [Singular] Casting Heal on Myself
+[12:58:59 PM:375] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [125]
+[12:59:02 PM:185] [Singular] Casting Prayer of Mending on Myself
+[12:59:02 PM:188] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [126]
+[12:59:02 PM:481] Path randomized
+[12:59:03 PM:487] [Singular] Casting Fear Ward on Myself
+[12:59:03 PM:490] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [127]
+[12:59:03 PM:794] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [128]
+[12:59:09 PM:332] [Singular] Casting Power Word: Shield on Priest
+[12:59:09 PM:335] Spell_C::CastSpell(17, 0, 0x3BCAEA, 0) [129]
+[12:59:11 PM:128] [Singular] Casting Heal on Priest
+[12:59:11 PM:131] Spell_C::CastSpell(2050, 0, 0x3BCAEA, 0) [130]
+[12:59:13 PM:747] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[12:59:13 PM:747] Cleared POI - Reason Target being cleared.
+[12:59:13 PM:747] Cleared POI
+[12:59:14 PM:305] Changed POI to:Type: Kill, Name: Sántana
+[12:59:14 PM:594] [Singular-DEBUG] Switched targets!
+[12:59:14 PM:594] [Singular-DEBUG] Melee Distance: 3.5
+[12:59:14 PM:594] [Singular-DEBUG] Health: 182459
+[12:59:14 PM:594] [Singular-DEBUG] Level: 85
+[12:59:14 PM:882] [Singular] Casting Greater Heal on Priest
+[12:59:14 PM:885] Spell_C::CastSpell(2060, 0, 0x3BCAEA, 0) [131]
+[12:59:16 PM:960] [Singular] Casting Power Word: Shield on Myself
+[12:59:16 PM:962] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [132]
+[12:59:18 PM:964] [Singular] Casting Prayer of Mending on Shaman
+[12:59:18 PM:966] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [133]
+[12:59:23 PM:475] [Singular] Casting Flash Heal on Shaman
+[12:59:23 PM:478] Spell_C::CastSpell(2061, 0, 0x3C0895, 0) [134]
+[12:59:25 PM:635] Spell_C::CastSpell(2061, 0, 0x3C0895, 0) [135]
+[12:59:28 PM:968] Spell_C::CastSpell(2061, 0, 0x3C0895, 0) [136]
+[12:59:29 PM:108] [Singular-DEBUG] Switched targets!
+[12:59:29 PM:108] [Singular-DEBUG] Melee Distance: 3.5
+[12:59:29 PM:108] [Singular-DEBUG] Health: 182459
+[12:59:29 PM:108] [Singular-DEBUG] Level: 85
+[12:59:31 PM:304] Spell_C::CastSpell(2061, 0, 0x3C0895, 0) [137]
+[12:59:33 PM:658] [Singular] Casting Power Word: Shield on Shaman
+[12:59:33 PM:661] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [138]
+[12:59:34 PM:905] [Singular] Casting Renew on Shaman
+[12:59:34 PM:908] Spell_C::CastSpell(139, 0, 0x3C0895, 0) [139]
+[12:59:35 PM:162] Spell_C::CastSpell(139, 0, 0x3C0895, 0) [140]
+[12:59:36 PM:152] [Singular] Casting Heal on Shaman
+[12:59:36 PM:155] Spell_C::CastSpell(2050, 0, 0x3C0895, 0) [141]
+[12:59:37 PM:512] Spell_C::CastSpell(2050, 0, 0x3C0895, 0) [142]
+[12:59:38 PM:366] [BGBuddy]: We've gotten to far away from the original target spot. Blacklisting target for 5s and clearing.
+[12:59:38 PM:366] Cleared POI - Reason Target being cleared.
+[12:59:38 PM:366] Cleared POI
+[12:59:38 PM:897] Changed POI to:Type: Kill, Name: Sántana
+[12:59:39 PM:290] [Singular-DEBUG] Switched targets!
+[12:59:39 PM:290] [Singular-DEBUG] Melee Distance: 3.5
+[12:59:39 PM:290] [Singular-DEBUG] Health: 182459
+[12:59:39 PM:290] [Singular-DEBUG] Level: 85
+[12:59:39 PM:472] [Singular] Casting Prayer of Mending on Shaman
+[12:59:39 PM:475] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [143]
+[12:59:40 PM:582] [Singular] Casting Heal on Shaman
+[12:59:40 PM:585] Spell_C::CastSpell(2050, 0, 0x3C0895, 0) [144]
+[12:59:41 PM:961] Spell_C::CastSpell(2050, 0, 0x3C0895, 0) [145]
+[12:59:44 PM:012] Cleared POI - Reason Target being cleared.
+[12:59:44 PM:012] Cleared POI
+[12:59:44 PM:027] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:59:44 PM:027] Cleared POI
+[12:59:45 PM:027] Loading PVPZone04_29_29
+[12:59:45 PM:113] Changed POI to:Type: Hotspot, Loc: <1162.163, 1193.449, -56.36466>
+[12:59:45 PM:114] [BGBuddy]: Moving to Stables [Reason: Battle]
+[12:59:45 PM:277] Mounting: Oso marrón acorazado
+[12:59:45 PM:522] Spell_C::CastSpell(60116, 0, 0x0, 0) [146]
+[12:59:47 PM:978] Path randomized
+[12:59:50 PM:692] Stop and dismount... Reason: Casting spell
+[12:59:51 PM:345] [Singular] Casting Power Word: Shield on Shaman
+[12:59:51 PM:348] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [147]
+[12:59:51 PM:931] Changed POI to:Type: Kill, Name: Sántana
+[12:59:52 PM:319] [Singular-DEBUG] Switched targets!
+[12:59:52 PM:319] [Singular-DEBUG] Melee Distance: 3.5
+[12:59:52 PM:319] [Singular-DEBUG] Health: 183346
+[12:59:52 PM:319] [Singular-DEBUG] Level: 85
+[12:59:52 PM:563] [Singular] Casting Prayer of Mending on Shaman
+[12:59:52 PM:566] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [148]
+[12:59:52 PM:840] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [149]
+[12:59:53 PM:485] Cleared POI - Reason Target being cleared.
+[12:59:53 PM:485] Cleared POI
+[12:59:53 PM:566] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[12:59:53 PM:566] Cleared POI
+[12:59:58 PM:529] Changed POI to:Type: Hotspot, Loc: <1158.149, 1202.007, -55.91277>
+[12:59:58 PM:529] [BGBuddy]: Moving to Stables [Reason: Battle]
+[12:59:58 PM:676] Mounting: Halcón zancudo azul
+[12:59:58 PM:916] Spell_C::CastSpell(35020, 0, 0x0, 0) [150]
+[1:00:01 PM:237] Stop and dismount... Reason: Casting spell
+[1:00:01 PM:909] [Singular] Casting Power Word: Shield on Warrior
+[1:00:01 PM:911] Spell_C::CastSpell(17, 0, 0x259D82, 0) [151]
+[1:00:03 PM:278] [Singular] Casting Penance on Warrior
+[1:00:03 PM:281] Spell_C::CastSpell(47540, 0, 0x259D82, 0) [152]
+[1:00:04 PM:071] Spell_C::CastSpell(47540, 0, 0x259D82, 0) [153]
+[1:00:06 PM:398] [Singular] Casting Flash Heal on Warrior
+[1:00:06 PM:401] Spell_C::CastSpell(2061, 0, 0x259D82, 0) [154]
+[1:00:08 PM:267] [Singular] Casting Greater Heal on Warrior
+[1:00:08 PM:270] Spell_C::CastSpell(2060, 0, 0x259D82, 0) [155]
+[1:00:10 PM:757] [Singular] Casting Heal on Warrior
+[1:00:10 PM:760] Spell_C::CastSpell(2050, 0, 0x259D82, 0) [156]
+[1:00:13 PM:914] Spell_C::CastSpell(2050, 0, 0x259D82, 0) [157]
+[1:00:17 PM:066] Spell_C::CastSpell(2050, 0, 0x259D82, 0) [158]
+[1:00:20 PM:176] [Singular] Casting Power Word: Shield on Mage
+[1:00:20 PM:179] Spell_C::CastSpell(17, 0, 0x353A14, 0) [159]
+[1:00:20 PM:854] Changed POI to:Type: Kill, Name: Sántana
+[1:00:21 PM:148] [Singular-DEBUG] Switched targets!
+[1:00:21 PM:148] [Singular-DEBUG] Melee Distance: 3.5
+[1:00:21 PM:148] [Singular-DEBUG] Health: 182459
+[1:00:21 PM:148] [Singular-DEBUG] Level: 85
+[1:00:21 PM:507] [Singular] Casting Power Word: Shield on Warlock
+[1:00:21 PM:509] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [160]
+[1:00:21 PM:871] Spell_C::CastSpell(17, 0, 0x3A9267, 0) [161]
+[1:00:22 PM:951] [Singular] Casting Greater Heal on Mage
+[1:00:22 PM:954] Spell_C::CastSpell(2060, 0, 0x353A14, 0) [162]
+[1:00:24 PM:302] Spell_C::CastSpell(2060, 0, 0x353A14, 0) [163]
+[1:00:27 PM:075] Changed POI to:Type: Kill, Name: Khaldrogö
+[1:00:27 PM:517] [Singular-DEBUG] Switched targets!
+[1:00:27 PM:517] [Singular-DEBUG] Melee Distance: 3.5
+[1:00:27 PM:517] [Singular-DEBUG] Health: 185924
+[1:00:27 PM:517] [Singular-DEBUG] Level: 85
+[1:00:27 PM:684] [Singular] Casting Prayer of Mending on Mage
+[1:00:27 PM:686] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [164]
+[1:00:30 PM:182] [Singular] Casting Power Word: Shield on Myself
+[1:00:30 PM:184] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [165]
+[1:00:32 PM:112] [Singular] Casting Heal on Mage
+[1:00:32 PM:115] Spell_C::CastSpell(2050, 0, 0x353A14, 0) [166]
+[1:00:36 PM:322] [Singular] Casting Renew on DeathKnight
+[1:00:36 PM:325] Spell_C::CastSpell(139, 0, 0x1ED4A3, 0) [167]
+[1:00:37 PM:829] [Singular] Casting Penance on DeathKnight
+[1:00:37 PM:832] Spell_C::CastSpell(47540, 0, 0x1ED4A3, 0) [168]
+[1:00:38 PM:975] [Singular] Casting Prayer of Mending on Mage
+[1:00:38 PM:978] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [169]
+[1:00:39 PM:391] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [170]
+[1:00:39 PM:788] Spell_C::CastSpell(33076, 0, 0x353A14, 0) [171]
+[1:00:40 PM:166] [Singular] Casting Binding Heal on Mage
+[1:00:40 PM:169] Spell_C::CastSpell(32546, 0, 0x353A14, 0) [172]
+[1:00:41 PM:670] Spell_C::CastSpell(32546, 0, 0x353A14, 0) [173]
+[1:00:43 PM:196] [Singular] Casting Flash Heal on Mage
+[1:00:43 PM:199] Spell_C::CastSpell(2061, 0, 0x353A14, 0) [174]
+[1:00:45 PM:594] [Singular] Casting Power Word: Shield on Mage
+[1:00:45 PM:597] Spell_C::CastSpell(17, 0, 0x353A14, 0) [175]
+[1:00:46 PM:816] [Singular] Casting Binding Heal on Mage
+[1:00:46 PM:818] Spell_C::CastSpell(32546, 0, 0x353A14, 0) [176]
+[1:00:48 PM:209] Spell_C::CastSpell(32546, 0, 0x353A14, 0) [177]
+[1:00:50 PM:433] [Singular] Casting Power Word: Shield on Myself
+[1:00:50 PM:436] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [178]
+[1:00:51 PM:593] [Singular] Casting Prayer of Mending on Myself
+[1:00:51 PM:596] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [179]
+[1:00:51 PM:823] [Singular] Casting Greater Heal on Myself
+[1:00:51 PM:826] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [180]
+[1:00:53 PM:087] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [181]
+[1:00:56 PM:272] [Singular] Casting Binding Heal on Mage
+[1:00:56 PM:275] Spell_C::CastSpell(32546, 0, 0x353A14, 0) [182]
+[1:00:57 PM:984] [Singular] Casting Penance on Myself
+[1:00:57 PM:987] Spell_C::CastSpell(47540, 0, 0x362B4A, 0) [183]
+[1:01:02 PM:452] [Singular] Casting Power Word: Shield on Myself
+[1:01:02 PM:454] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [184]
+[1:01:02 PM:824] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [185]
+[1:01:04 PM:047] [Singular] Casting Flash Heal on Myself
+[1:01:04 PM:050] Spell_C::CastSpell(2061, 0, 0x362B4A, 0) [186]
+[1:01:04 PM:832] Cleared POI - Reason Player Died
+[1:01:04 PM:832] Cleared POI
+[1:01:06 PM:480] Cleared POI - Reason Died
+[1:01:06 PM:480] Cleared POI
+[1:01:08 PM:758] Cleared POI - Reason Died
+[1:01:08 PM:758] Cleared POI
+[1:01:26 PM:182] [Singular] Casting Power Word: Fortitude on Myself
+[1:01:26 PM:185] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [187]
+[1:01:26 PM:593] Changed POI to:Type: Hotspot, Loc: <1164.465, 1198.99, -56.35222>
+[1:01:26 PM:593] [BGBuddy]: Moving to Stables [Reason: Battle]
+[1:01:26 PM:798] Mounting: Mamut de tundra de viajero
+[1:01:27 PM:032] Spell_C::CastSpell(61447, 0, 0x0, 0) [188]
+[1:01:54 PM:634] [Singular-DEBUG] Switched targets!
+[1:01:54 PM:634] [Singular-DEBUG] Melee Distance: 3.5
+[1:01:54 PM:634] [Singular-DEBUG] Health: 182459
+[1:01:54 PM:634] [Singular-DEBUG] Level: 85
+[1:01:55 PM:216] Stop and dismount... Reason: Casting spell
+[1:01:55 PM:918] [Singular] Casting Power Word: Shield on Myself
+[1:01:55 PM:921] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [189]
+[1:01:56 PM:118] Changed POI to:Type: Kill, Name: Sántana
+[1:02:05 PM:252] [Singular] Casting Prayer of Mending on Myself
+[1:02:05 PM:255] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [190]
+[1:02:06 PM:502] [Singular] Casting Heal on Myself
+[1:02:06 PM:504] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [191]
+[1:02:07 PM:713] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [192]
+[1:02:11 PM:096] [Singular] Casting Power Word: Shield on Myself
+[1:02:11 PM:099] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [193]
+[1:02:12 PM:216] [Singular] Casting Renew on Myself
+[1:02:12 PM:219] Spell_C::CastSpell(139, 0, 0x362B4A, 0) [194]
+[1:02:12 PM:453] [Singular] Casting Heal on Myself
+[1:02:12 PM:456] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [195]
+[1:02:13 PM:777] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [196]
+[1:02:17 PM:635] [Singular] Casting Renew on Myself
+[1:02:17 PM:638] Spell_C::CastSpell(139, 0, 0x362B4A, 0) [197]
+[1:02:18 PM:007] [Singular] Casting Greater Heal on Myself
+[1:02:18 PM:010] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [198]
+[1:02:23 PM:289] [Singular] Casting Flash Heal on Myself
+[1:02:23 PM:292] Spell_C::CastSpell(2061, 0, 0x362B4A, 0) [199]
+[1:02:26 PM:484] Cleared POI - Reason Player Died
+[1:02:26 PM:484] Cleared POI
+[1:02:27 PM:601] Cleared POI - Reason Died
+[1:02:27 PM:601] Cleared POI
+[1:02:28 PM:922] Cleared POI - Reason Died
+[1:02:28 PM:922] Cleared POI
+[1:02:56 PM:831] [Singular] Casting Power Word: Fortitude on Myself
+[1:02:56 PM:834] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [200]
+[1:02:57 PM:216] Changed POI to:Type: Hotspot, Loc: <1163.544, 1198.601, -56.40417>
+[1:02:57 PM:216] [BGBuddy]: Moving to Stables [Reason: Battle]
+[1:02:57 PM:348] Mounting: Jinete del viento azul acorazado
+[1:02:57 PM:585] Spell_C::CastSpell(61230, 0, 0x0, 0) [201]
+[1:03:29 PM:984] [STUCK] Got stuck at <1126.099, 1222.529, -43.35786> on map 529
+[1:03:30 PM:014] [STUCK][HITTEST] LD/LU: False
+[1:03:30 PM:014] [STUCK][HITTEST] Left: False
+[1:03:30 PM:014] [STUCK][HITTEST] RD/RU: False
+[1:03:30 PM:014] [STUCK][HITTEST] Right: False
+[1:03:30 PM:014] [STUCK][HITTEST] Behind: False
+[1:03:30 PM:014] [STUCK][HITTEST] Behind Left: False
+[1:03:30 PM:014] [STUCK][HITTEST] Behind Right: False
+[1:03:30 PM:014] Stop and dismount... Reason: [STUCK] Dismounting
+[1:03:31 PM:077] [STUCK] Moving Forward for 750ms.
+[1:03:31 PM:875] [STUCK][DISMOUNT] Moved 0. Need: 2.25. Result: False
+[1:03:36 PM:321] [STUCK] Strafing worked!
+[1:03:36 PM:572] [Singular] Casting Shadow Protection on Myself
+[1:03:36 PM:575] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [202]
+[1:03:39 PM:931] Changed POI to:Type: Kill, Name: Kidagakäsh
+[1:03:40 PM:249] [Singular-DEBUG] Switched targets!
+[1:03:40 PM:249] [Singular-DEBUG] Melee Distance: 3.5
+[1:03:40 PM:249] [Singular-DEBUG] Health: 121615
+[1:03:40 PM:249] [Singular-DEBUG] Level: 85
+[1:03:41 PM:994] [Singular] Casting Inner Fire on Myself
+[1:03:41 PM:997] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [203]
+[1:03:43 PM:241] [Singular] Casting Power Word: Shield on DeathKnight
+[1:03:43 PM:244] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [204]
+[1:03:43 PM:510] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [205]
+[1:03:43 PM:814] [Singular] Casting Fear Ward on Myself
+[1:03:43 PM:817] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [206]
+[1:03:45 PM:047] [Singular] Casting Power Word: Shield on DeathKnight
+[1:03:45 PM:050] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [207]
+[1:03:45 PM:378] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [208]
+[1:03:48 PM:959] [Singular] Casting Prayer of Mending on DeathKnight
+[1:03:48 PM:961] Spell_C::CastSpell(33076, 0, 0x1ED4A3, 0) [209]
+[1:03:52 PM:057] [Singular] Casting Power Word: Shield on Myself
+[1:03:52 PM:060] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [210]
+[1:03:53 PM:283] [Singular] Casting Renew on DeathKnight
+[1:03:53 PM:286] Spell_C::CastSpell(139, 0, 0x1ED4A3, 0) [211]
+[1:03:53 PM:632] [Singular] Casting Heal on DeathKnight
+[1:03:53 PM:635] Spell_C::CastSpell(2050, 0, 0x1ED4A3, 0) [212]
+[1:03:56 PM:381] [Singular] Casting Flash Heal on DeathKnight
+[1:03:56 PM:384] Spell_C::CastSpell(2061, 0, 0x1ED4A3, 0) [213]
+[1:03:58 PM:761] Spell_C::CastSpell(2061, 0, 0x1ED4A3, 0) [214]
+[1:04:01 PM:100] [Singular] Casting Penance on Mage
+[1:04:01 PM:103] Spell_C::CastSpell(47540, 0, 0x352C6A, 0) [215]
+[1:04:03 PM:924] [Singular] Casting Flash Heal on Mage
+[1:04:03 PM:927] Spell_C::CastSpell(2061, 0, 0x352C6A, 0) [216]
+[1:04:05 PM:703] [Singular] Casting Heal on Myself
+[1:04:05 PM:706] Spell_C::CastSpell(2050, 0, 0x362B4A, 0) [217]
+[1:04:11 PM:815] Cleared POI - Reason Player Died
+[1:04:11 PM:815] Cleared POI
+[1:04:13 PM:085] Cleared POI - Reason Died
+[1:04:13 PM:085] Cleared POI
+[1:04:14 PM:483] Cleared POI - Reason Died
+[1:04:14 PM:483] Cleared POI
+[1:04:19 PM:683] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip()
+[1:04:27 PM:864] [Singular] Casting Power Word: Fortitude on Myself
+[1:04:27 PM:868] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [218]
+[1:04:28 PM:415] Unloading tiles!
+[1:04:28 PM:417] Loading PVPZone04_29_30
+[1:04:28 PM:496] Loading PVPZone04_29_29
+[1:04:28 PM:599] Changed POI to:Type: Hotspot, Loc: <1161.079, 1206.238, -55.85851>
+[1:04:28 PM:599] [BGBuddy]: Moving to Stables [Reason: Battle]
+[1:04:28 PM:677] Mounting: Meca-jarly
+[1:04:28 PM:919] Spell_C::CastSpell(55531, 0, 0x0, 0) [219]
+[1:04:31 PM:232] Path randomized
+[1:05:02 PM:871] Stop and dismount... Reason: Casting spell
+[1:05:03 PM:550] [Singular] Casting Power Word: Shield on Myself
+[1:05:03 PM:552] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [220]
+[1:05:03 PM:719] Changed POI to:Type: Kill, Name: Kidagakäsh
+[1:05:04 PM:032] [Singular-DEBUG] Switched targets!
+[1:05:04 PM:032] [Singular-DEBUG] Melee Distance: 3.5
+[1:05:04 PM:032] [Singular-DEBUG] Health: 121615
+[1:05:04 PM:032] [Singular-DEBUG] Level: 85
+[1:05:09 PM:068] Changed POI to:Type: Kill, Name: Labeya
+[1:05:09 PM:381] [Singular-DEBUG] Switched targets!
+[1:05:09 PM:381] [Singular-DEBUG] Melee Distance: 3.5
+[1:05:09 PM:381] [Singular-DEBUG] Health: 182948
+[1:05:09 PM:381] [Singular-DEBUG] Level: 85
+[1:05:15 PM:581] Changed POI to:Type: Kill, Name: Estor
+[1:05:15 PM:877] [Singular-DEBUG] Switched targets!
+[1:05:15 PM:877] [Singular-DEBUG] Melee Distance: 3.5
+[1:05:15 PM:877] [Singular-DEBUG] Health: 169556
+[1:05:15 PM:877] [Singular-DEBUG] Level: 85
+[1:05:16 PM:165] [Singular] Casting Prayer of Mending on Myself
+[1:05:16 PM:168] Spell_C::CastSpell(33076, 0, 0x362B4A, 0) [221]
+[1:05:16 PM:569] [Singular] Casting Prayer of Mending on Mage
+[1:05:16 PM:572] Spell_C::CastSpell(33076, 0, 0x352C6A, 0) [222]
+[1:05:19 PM:085] [Singular] Casting Power Word: Shield on Myself
+[1:05:19 PM:088] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [223]
+[1:05:19 PM:384] Changed POI to:Type: Kill, Name: Sántana
+[1:05:19 PM:733] [Singular-DEBUG] Switched targets!
+[1:05:19 PM:733] [Singular-DEBUG] Melee Distance: 3.5
+[1:05:19 PM:733] [Singular-DEBUG] Health: 182459
+[1:05:19 PM:734] [Singular-DEBUG] Level: 85
+[1:05:20 PM:745] [Singular] Casting Heal on Mage
+[1:05:20 PM:748] Spell_C::CastSpell(2050, 0, 0x352C6A, 0) [224]
+[1:05:22 PM:867] Changed POI to:Type: Kill, Name: Kidagakäsh
+[1:05:23 PM:471] [Singular-DEBUG] Switched targets!
+[1:05:23 PM:471] [Singular-DEBUG] Melee Distance: 3.5
+[1:05:23 PM:471] [Singular-DEBUG] Health: 121615
+[1:05:23 PM:471] [Singular-DEBUG] Level: 85
+[1:05:25 PM:351] [Singular] Casting Greater Heal on Mage
+[1:05:25 PM:354] Spell_C::CastSpell(2060, 0, 0x352C6A, 0) [225]
+[1:05:26 PM:767] [Singular] Casting Binding Heal on Mage
+[1:05:26 PM:769] Spell_C::CastSpell(32546, 0, 0x352C6A, 0) [226]
+[1:05:29 PM:371] [Singular] Casting Penance on Mage
+[1:05:29 PM:373] Spell_C::CastSpell(47540, 0, 0x352C6A, 0) [227]
+[1:05:30 PM:473] [Singular] Casting Renew on Myself
+[1:05:30 PM:476] Spell_C::CastSpell(139, 0, 0x362B4A, 0) [228]
+[1:05:30 PM:793] Spell_C::CastSpell(139, 0, 0x362B4A, 0) [229]
+[1:05:31 PM:186] [Singular] Casting Power Word: Shield on Priest
+[1:05:31 PM:189] Spell_C::CastSpell(17, 0, 0x3BCAEA, 0) [230]
+[1:05:32 PM:333] [Singular] Casting Power Word: Shield on Myself
+[1:05:32 PM:335] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [231]
+[1:05:32 PM:612] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [232]
+[1:05:32 PM:965] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [233]
+[1:05:33 PM:219] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [234]
+[1:05:34 PM:215] [Singular] Casting Greater Heal on Myself
+[1:05:34 PM:219] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [235]
+[1:05:35 PM:496] Spell_C::CastSpell(2060, 0, 0x362B4A, 0) [236]
+[1:05:38 PM:829] Cleared POI - Reason Player Died
+[1:05:38 PM:829] Cleared POI
+[1:05:40 PM:934] Cleared POI - Reason Died
+[1:05:40 PM:934] Cleared POI
+[1:05:42 PM:138] Cleared POI - Reason Died
+[1:05:42 PM:138] Cleared POI
+[1:05:43 PM:415] Cleared POI - Reason Died
+[1:05:43 PM:415] Cleared POI
+[1:05:58 PM:521] [Singular] Casting Power Word: Fortitude on Myself
+[1:05:58 PM:524] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [237]
+[1:05:58 PM:969] Changed POI to:Type: Hotspot, Loc: <1158.536, 1205.761, -55.65207>
+[1:05:58 PM:969] [BGBuddy]: Moving to Stables [Reason: Battle]
+[1:05:59 PM:113] Mounting: Jinete del viento azul acorazado
+[1:05:59 PM:337] Spell_C::CastSpell(61230, 0, 0x0, 0) [238]
+[1:06:02 PM:032] Loading PVPZone04_30_30
+[1:06:02 PM:151] Successfully generated path from {772.7557, 1213.114, 15.79739} to {1158.536, 1205.761, -55.65207} in 118 milliseconds
+[1:06:02 PM:151] Path randomized
+[1:06:32 PM:259] Loading PVPZone04_30_29
+[1:06:32 PM:341] Changed POI to:Type: Hotspot, Loc: <841.0087, 1150.877, 11.50406>
+[1:06:32 PM:341] [BGBuddy]: Moving to LumberMill [Reason: Nothing else to do. Defending]
+[1:06:32 PM:342] Path randomized
+[1:06:57 PM:987] Changed POI to:Type: Hotspot, Loc: <981.0314, 1057.057, -44.09038>
+[1:06:57 PM:987] [BGBuddy]: Moving to biggest fight
+[1:07:06 PM:905] Stop and dismount... Reason: Casting spell
+[1:07:07 PM:622] [Singular] Casting Prayer of Mending on DeathKnight
+[1:07:07 PM:625] Spell_C::CastSpell(33076, 0, 0x3BD041, 0) [239]
+[1:07:08 PM:947] [Singular] Casting Inner Fire on Myself
+[1:07:08 PM:950] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [240]
+[1:07:09 PM:265] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [241]
+[1:07:09 PM:851] Mounting: Oso marrón acorazado
+[1:07:10 PM:063] Spell_C::CastSpell(60116, 0, 0x0, 0) [242]
+[1:07:26 PM:742] Stop and dismount... Reason: Casting spell
+[1:07:27 PM:394] [Singular] Casting Power Word: Shield on Shaman
+[1:07:27 PM:396] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [243]
+[1:07:28 PM:307] Mounting: Montura de El Jinete decapitado
+[1:07:28 PM:530] Spell_C::CastSpell(48025, 0, 0x0, 0) [244]
+[1:07:30 PM:861] Stop and dismount... Reason: Casting spell
+[1:07:31 PM:550] [Singular] Casting Prayer of Mending on Shaman
+[1:07:31 PM:553] Spell_C::CastSpell(33076, 0, 0x3C0895, 0) [245]
+[1:07:36 PM:059] Changed POI to:Type: Kill, Name: Sántana
+[1:07:36 PM:341] [Singular-DEBUG] Switched targets!
+[1:07:36 PM:341] [Singular-DEBUG] Melee Distance: 3.5
+[1:07:36 PM:341] [Singular-DEBUG] Health: 182459
+[1:07:36 PM:341] [Singular-DEBUG] Level: 85
+[1:07:37 PM:293] [Singular] Casting Fear Ward on Myself
+[1:07:37 PM:296] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [246]
+[1:07:37 PM:780] Mounting: Jinete del viento azul acorazado
+[1:07:37 PM:992] Spell_C::CastSpell(61230, 0, 0x0, 0) [247]
+[1:07:40 PM:944] Cleared POI - Reason Target being cleared.
+[1:07:40 PM:944] Cleared POI
+[1:07:40 PM:953] Cleared POI - Reason BGBuddy Sanity Check #4 [No Target+Type=Kill]
+[1:07:40 PM:953] Cleared POI
+[1:07:41 PM:778] Stop and dismount... Reason: Casting spell
+[1:07:42 PM:544] [Singular] Casting Power Word: Shield on Paladin
+[1:07:42 PM:547] Spell_C::CastSpell(17, 0, 0x2388E0, 0) [248]
+[1:07:42 PM:912] Changed POI to:Type: Kill, Name: Sisuko
+[1:07:43 PM:317] [Singular-DEBUG] Switched targets!
+[1:07:43 PM:317] [Singular-DEBUG] Melee Distance: 3.5
+[1:07:43 PM:317] [Singular-DEBUG] Health: 170463
+[1:07:43 PM:317] [Singular-DEBUG] Level: 85
+[1:07:43 PM:599] [Singular] Casting Prayer of Mending on Paladin
+[1:07:43 PM:602] Spell_C::CastSpell(33076, 0, 0x2388E0, 0) [249]
+[1:07:43 PM:988] [Singular] Casting Greater Heal on Paladin
+[1:07:43 PM:991] Spell_C::CastSpell(2060, 0, 0x2388E0, 0) [250]
+[1:07:45 PM:847] [Singular] Casting Heal on Paladin
+[1:07:45 PM:850] Spell_C::CastSpell(2050, 0, 0x2388E0, 0) [251]
+[1:07:47 PM:519] Changed POI to:Type: Kill, Name: Estor
+[1:07:47 PM:870] [Singular-DEBUG] Switched targets!
+[1:07:47 PM:870] [Singular-DEBUG] Melee Distance: 3.5
+[1:07:47 PM:870] [Singular-DEBUG] Health: 169556
+[1:07:47 PM:870] [Singular-DEBUG] Level: 85
+[1:07:48 PM:269] [Singular] Casting Power Word: Shield on DeathKnight
+[1:07:48 PM:272] Spell_C::CastSpell(17, 0, 0x1ED4A3, 0) [252]
+[1:07:49 PM:269] [Singular] Casting Heal on DeathKnight
+[1:07:49 PM:274] Spell_C::CastSpell(2050, 0, 0x1ED4A3, 0) [253]
+[1:07:50 PM:669] Spell_C::CastSpell(2050, 0, 0x1ED4A3, 0) [254]
+[1:07:52 PM:449] [Singular] Casting Power Word: Shield on Shaman
+[1:07:52 PM:453] Spell_C::CastSpell(17, 0, 0x3C0895, 0) [255]
+[1:07:53 PM:593] [Singular] Casting Flash Heal on Paladin
+[1:07:53 PM:596] Spell_C::CastSpell(2061, 0, 0x2388E0, 0) [256]
+[1:07:54 PM:988] Spell_C::CastSpell(2061, 0, 0x2388E0, 0) [257]
+[1:08:00 PM:993] [Singular] Casting Power Word: Shield on Myself
+[1:08:00 PM:995] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [258]
+[1:08:01 PM:259] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [259]
+[1:08:01 PM:553] Spell_C::CastSpell(17, 0, 0x362B4A, 0) [260]
+[1:08:01 PM:839] Cleared POI - Reason Player Died
+[1:08:01 PM:839] Cleared POI
+[1:08:03 PM:768] Cleared POI - Reason Died
+[1:08:03 PM:768] Cleared POI
+[1:08:05 PM:077] Cleared POI - Reason Died
+[1:08:05 PM:077] Cleared POI
+[1:08:07 PM:321] Cleared POI - Reason Died
+[1:08:07 PM:321] Cleared POI
+[1:08:29 PM:532] [Singular] Casting Power Word: Fortitude on Myself
+[1:08:29 PM:534] Spell_C::CastSpell(21562, 0, 0x362B4A, 0) [261]
+[1:08:29 PM:977] Changed POI to:Type: Hotspot, Loc: <844.057, 1156.979, 11.30773>
+[1:08:29 PM:977] [BGBuddy]: Moving to LumberMill [Reason: Nothing else to do. Defending]
+[1:08:30 PM:696] [Singular] Casting Shadow Protection on Myself
+[1:08:30 PM:699] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [262]
+[1:08:31 PM:001] [Singular] Casting Renew on DeathKnight
+[1:08:31 PM:004] Spell_C::CastSpell(139, 0, 0x3BD041, 0) [263]
+[1:08:32 PM:202] Mounting: Halcón zancudo azul
+[1:08:32 PM:426] Spell_C::CastSpell(35020, 0, 0x0, 0) [264]
+[1:08:34 PM:658] Stop and dismount... Reason: Casting spell
+[1:08:35 PM:334] [Singular] Casting Heal on DeathKnight
+[1:08:35 PM:337] Spell_C::CastSpell(2050, 0, 0x3BD041, 0) [265]
+[1:08:37 PM:414] [Singular] Casting Shadow Protection on Myself
+[1:08:37 PM:417] Spell_C::CastSpell(27683, 0, 0x362B4A, 0) [266]
+[1:08:38 PM:787] [Singular] Casting Inner Fire on Myself
+[1:08:38 PM:790] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [267]
+[1:08:39 PM:325] Spell_C::CastSpell(588, 0, 0x362B4A, 0) [268]
+[1:08:39 PM:925] Mounting: Raptor fosilizado
+[1:08:40 PM:162] Spell_C::CastSpell(84751, 0, 0x0, 0) [269]
+[1:08:47 PM:678] Stop and dismount... Reason: Casting spell
+[1:08:48 PM:381] [Singular] Casting Prayer of Mending on Paladin
+[1:08:48 PM:384] Spell_C::CastSpell(33076, 0, 0x2388E0, 0) [270]
+[1:08:48 PM:828] Mounting: Halcón zancudo azul
+[1:08:49 PM:080] Spell_C::CastSpell(35020, 0, 0x0, 0) [271]
+[1:09:02 PM:799] [BGBuddy]: Battleground ended. We lost :(
+[1:09:05 PM:803] [BGBuddy]: Leaving battleground.
+[1:09:16 PM:143] Changed tilemap to Kalimdor, Tiled: True
+[1:09:16 PM:149] [Singular] ERROR: Could not add combat log event filter! - Performance may be horrible, and things may not work properly!
+[1:09:16 PM:149] [Singular-DEBUG] Attached combat log
+[1:09:16 PM:149] [Singular] Context changed. New context: Normal. Rebuilding behaviors.
+[1:09:16 PM:149] [Singular-DEBUG] Creating Combat behavior.
+[1:09:16 PM:150] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[1:09:16 PM:150] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Combat (Priority: 0)
+[1:09:16 PM:152] [Singular-DEBUG] Creating Pull behavior.
+[1:09:16 PM:153] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[1:09:16 PM:153] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Pull (Priority: 0)
+[1:09:16 PM:155] [Singular-DEBUG] Creating Rest behavior.
+[1:09:16 PM:157] [Singular-DEBUG] CreateDiscHealRest is a match!
+[1:09:16 PM:157] [Singular]  Using CreateDiscHealRest for Discipline Priest - Rest (Priority: 0)
+[1:09:16 PM:158] [Singular-DEBUG] Creating CombatBuffs behavior.
+[1:09:16 PM:161] [Singular-DEBUG] Creating Heal behavior.
+[1:09:16 PM:163] [Singular-DEBUG] CreateDiscHealComposite is a match!
+[1:09:16 PM:163] [Singular]  Using CreateDiscHealComposite for Discipline Priest - Heal (Priority: 0)
+[1:09:16 PM:165] [Singular-DEBUG] Creating PullBuffs behavior.
+[1:09:16 PM:168] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[1:09:16 PM:169] [Singular-DEBUG] CreatePriestPreCombatBuffs is a match!
+[1:09:16 PM:169] [Singular]  Using CreatePriestPreCombatBuffs for Discipline Priest - PreCombatBuffs (Priority: 0)
+[1:09:16 PM:199] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[1:09:16 PM:199] Cleared POI - Reason Exception in Root.Tick()
+[1:09:16 PM:199] Cleared POI
+[1:09:18 PM:486] Updating repair cost for current equipped items. New value: [0g31s20c]
+[1:09:18 PM:544] [BGBuddy]: Queueing up for RandomBattleground
+[1:09:22 PM:795] [BGBuddy]: Accepting battleground join in 4 seconds.
+[1:09:36 PM:940] Changed tilemap to PVPZone04, Tiled: True
+[1:09:36 PM:942] [Singular-DEBUG] Detached combat log
+[1:09:36 PM:967] [Singular] Context changed. New context: Battlegrounds. Rebuilding behaviors.
+[1:09:36 PM:967] [Singular-DEBUG] Creating Combat behavior.
+[1:09:36 PM:968] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[1:09:36 PM:968] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Combat (Priority: 0)
+[1:09:36 PM:970] [Singular-DEBUG] Creating Pull behavior.
+[1:09:36 PM:971] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[1:09:36 PM:971] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Pull (Priority: 0)
+[1:09:36 PM:973] [Singular-DEBUG] Creating Rest behavior.
+[1:09:36 PM:974] [Singular-DEBUG] CreateDiscHealRest is a match!
+[1:09:36 PM:974] [Singular]  Using CreateDiscHealRest for Discipline Priest - Rest (Priority: 0)
+[1:09:36 PM:976] [Singular-DEBUG] Creating CombatBuffs behavior.
+[1:09:36 PM:979] [Singular-DEBUG] Creating Heal behavior.
+[1:09:36 PM:981] [Singular-DEBUG] CreateDiscHealComposite is a match!
+[1:09:36 PM:981] [Singular]  Using CreateDiscHealComposite for Discipline Priest - Heal (Priority: 0)
+[1:09:36 PM:982] [Singular-DEBUG] Creating PullBuffs behavior.
+[1:09:36 PM:985] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[1:09:36 PM:986] [Singular-DEBUG] CreatePriestPreCombatBuffs is a match!
+[1:09:36 PM:986] [Singular]  Using CreatePriestPreCombatBuffs for Discipline Priest - PreCombatBuffs (Priority: 0)
+[1:09:36 PM:990] [BGBuddy]: Starting Arathi Basin
+[1:09:36 PM:991] Loading PVPZone04_30_30
+[1:09:37 PM:113] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[1:09:37 PM:113] Cleared POI - Reason Exception in Root.Tick()
+[1:09:37 PM:113] Cleared POI
+[1:09:37 PM:261] Path randomized
+[1:09:40 PM:009] Mounting: Halcón zancudo azul
+[1:09:40 PM:295] Spell_C::CastSpell(35020, 0, 0x0, 0) [272]
+[1:10:59 PM:775] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   at HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip()
+[1:11:24 PM:242] Changed POI to:Type: Hotspot, Loc: <794.8909, 880.7802, -54.96233>
+[1:11:24 PM:242] [BGBuddy]: Moving to Farm [Reason: Start of game]
+[1:11:38 PM:146] [BGBuddy]: Moving to interact with flag
+[1:11:40 PM:288] InteractDebug:427884784
+[1:11:40 PM:319] Interact Done:427884784
+[1:11:47 PM:792] [Singular] Casting Fear Ward on Myself
+[1:11:47 PM:795] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [273]
+[1:12:23 PM:477] Stop called!
+[1:12:26 PM:285] Wow exited, Honorbuddy stopped!
+[1:12:32 PM:210] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.WoWObjects.WoWSubObject.CanUse()
+   at Styx.WoWInternals.WoWObjects.WoWGameObject.CanUse()
+   at Bots.BGBuddy.Battleground.smethod_36(WoWGameObject o)
+   at System.Linq.Enumerable.FirstOrDefault[TSource](IEnumerable`1 source, Func`2 predicate)
+   at Bots.BGBuddy.Battleground.smethod_24(Object ctx)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[1:12:32 PM:210] Cleared POI - Reason Exception in Root.Tick()
+[1:12:32 PM:210] Cleared POI
+[1:12:32 PM:287] Not in game
+[1:12:33 PM:485] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   at BlueMagic.ExecutorRand.GrabFrame()
+   at Styx.Logic.BehaviorTree.TreeRoot.Stop()

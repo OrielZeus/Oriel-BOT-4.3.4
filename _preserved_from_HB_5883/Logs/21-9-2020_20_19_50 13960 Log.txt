@@ -1,0 +1,194 @@
+[20:19:50:707] Logging in...
+[20:19:51:556] Logged into CodeDeception local server
+[20:19:52:007] Attached to WoW with ID 2196
+[20:19:52:085] Honorbuddy v2.0.0.5883 started!
+[20:19:52:085] Using WoW with process ID 2196
+[20:19:52:085] Platform: Microsoft Windows NT 6.2.9200.0
+[20:19:52:085] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[20:19:52:087] Character is a level 1 Troll Mage
+[20:19:52:088] Current zone is Durotar
+[20:19:52:093] New bot added!: ArchaeologyBuddy
+[20:19:52:257] [Instancebuddy]: ----------------------------------------------------------------------
+[20:19:52:259] [Instancebuddy]: Currently supported tanking dungeons :
+[20:19:52:259] [Instancebuddy]: (This list will update itself automatically)
+[20:19:52:259] [Instancebuddy]: 
+[20:19:52:259] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[20:19:52:259] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[20:19:52:259] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[20:19:52:259] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[20:19:52:259] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[20:19:52:259] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[20:19:52:259] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[20:19:52:259] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[20:19:52:259] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[20:19:52:259] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[20:19:52:259] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[20:19:52:259] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[20:19:52:259] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[20:19:52:259] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[20:19:52:259] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[20:19:52:259] [Instancebuddy]: ----------------------------------------------------------------------
+[20:19:52:764] New bot added!: Instancebuddy
+[20:19:52:768] New bot added!: BGBuddy
+[20:19:52:803] New bot added!: Gatherbuddy2
+[20:19:52:805] New bot added!: Grind Bot
+[20:19:52:807] New bot added!: Questing
+[20:19:52:810] New bot added!: Mixed Mode
+[20:19:52:812] New bot added!: PartyBot
+[20:19:55:101] New bot added!: Combat Bot
+[20:19:55:101] New bot added!: ProfessionBuddy
+[20:19:55:112] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[20:19:55:112] KillBetweenHotspots: True
+[20:19:55:112] AdvancedSettingsMode: False
+[20:19:55:112] LogoutForInactivity: True
+[20:19:55:112] LogoutInactivityTimer: 10
+[20:19:55:112] LogoutInactivityUseForceQuit: False
+[20:19:55:112] ProfileDebuggingMode: False
+[20:19:55:112] FoodAmount: 0
+[20:19:55:112] DrinkAmount: 0
+[20:19:55:112] FormLocationX: -32008
+[20:19:55:112] FormLocationY: -32031
+[20:19:55:112] FormWidth: 396
+[20:19:55:112] FormHeight: 302
+[20:19:55:112] SelectedBotIndex: 4
+[20:19:55:112] UseFlightPaths: False
+[20:19:55:112] FindMountAutomatically: True
+[20:19:55:112] UseRandomMount: True
+[20:19:55:112] FoodName has no value yet!
+[20:19:55:112] DrinkName has no value yet!
+[20:19:55:112] MountName has no value yet!
+[20:19:55:112] FlyingMountName has no value yet!
+[20:19:55:112] LootMobs: True
+[20:19:55:112] SkinMobs: False
+[20:19:55:112] NinjaSkin: False
+[20:19:55:112] LootChests: True
+[20:19:55:112] HarvestMinerals: False
+[20:19:55:112] HarvestHerbs: False
+[20:19:55:112] UseMount: True
+[20:19:55:112] PullDistance: 45
+[20:19:55:112] LootRadius: 45
+[20:19:55:112] FindVendorsAutomatically: False
+[20:19:55:112] TrainNewSkills: False
+[20:19:55:112] LearnFlightPaths: True
+[20:19:55:112] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[20:19:55:112] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[20:19:55:112] MountDistance: 75
+[20:19:55:112] RessAtSpiritHealers: False
+[20:19:55:112] GroundMountFarmingMode: False
+[20:19:55:112] FoodAmount: 0
+[20:19:55:112] DrinkAmount: 0
+[20:19:55:112] FormLocationX: -32008
+[20:19:55:112] FormLocationY: -32031
+[20:19:55:112] SelectedBotIndex: 4
+[20:19:55:112] UseFlightPaths: False
+[20:19:55:112] FindMountAutomatically: True
+[20:19:55:112] UseRandomMount: True
+[20:19:55:112] FoodName has no value yet!
+[20:19:55:112] DrinkName has no value yet!
+[20:19:55:112] MountName has no value yet!
+[20:19:55:112] LootMobs: True
+[20:19:55:112] SkinMobs: False
+[20:19:55:112] NinjaSkin: False
+[20:19:55:112] LootChests: True
+[20:19:55:112] HarvestMinerals: False
+[20:19:55:112] HarvestHerbs: False
+[20:19:55:112] UseMount: True
+[20:19:55:112] PullDistance: 45
+[20:19:55:112] LootRadius: 45
+[20:19:55:112] FindVendorsAutomatically: False
+[20:19:55:112] TrainNewSkills: False
+[20:19:55:112] LearnFlightPaths: True
+[20:19:55:112] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[20:19:55:112] MountDistance: 75
+[20:19:55:112] RessAtSpiritHealers: False
+[20:19:55:113] Please wait a few seconds while Honorbuddy initializes.
+[20:19:55:113] Activity: Initializing.
+[20:19:55:114] Activity: Loading memory management & tables
+[20:19:55:126] Activity: Loading Spells
+[20:19:55:195] Activity: Initializing Spell Manager
+[20:19:55:211] Activity: Initializing Plugins
+[20:19:55:215] 
+[20:19:55:229] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[20:19:55:230] V: 2.0.0.5883
+[20:19:56:127] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[20:19:56:127] Ignore this exception
+[20:19:57:074] [WeigtSet] Selected weight set: Mage-Arcane
+[20:19:58:281] ItemForAura: Loading config file: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[20:19:58:285] Falta el elemento raíz.
+[20:19:58:285] ItemForAura: Continuing with Default Config Values
+[20:19:58:285] ItemForAura - Questhelper - Version 2.0 Loaded.
+[20:19:58:285] Falta el elemento raíz.
+[20:19:58:285] ItemForAura: Continuing with Default Config Values
+[20:19:58:683] Activity: Initializing Navigator
+[20:19:58:738] Activity: Initializing Blackspot Manager
+[20:19:58:740] Activity: Initializing Battlegrounds
+[20:19:58:741] Activity: Initializing Flight Paths
+[20:19:58:799] Activity: Initializing Routines
+[20:19:58:801] Building spell book
+[20:19:58:803] Spell book built
+[20:19:58:803] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[20:19:59:554] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[20:20:01:596] Activity: Initialization complete
+[20:20:01:596] Initialization complete.
+[20:20:01:597] Activity: Honorbuddy Startup Complete
+[20:20:01:643] Downloaded tilemap Kalimdor
+[20:20:01:646] Changed tilemap to Kalimdor, Tiled: True
+[20:20:01:835] Changing current profile to [H - Quest] 1-5 Troll [Kick]
+[20:20:01:846] Starting the bot!
+[20:20:01:882] Changing current profile to [H - Quest] 1-5 Troll [Kick]
+[20:20:02:359] Chose Singular v2 $Revision: 605 $ as your combat class!
+[20:20:02:360] [Singular] Starting Singular v2.0.0.0
+[20:20:02:360] [Singular] Determining talent spec.
+[20:20:02:406] [Singular] Current spec is  Lowbie
+[20:20:02:432] [Singular-DEBUG] Creating Combat behavior.
+[20:20:02:439] [Singular] Building method list
+[20:20:02:445] [Singular] Added 377 methods
+[20:20:02:452] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:20:02:453] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[20:20:02:471] [Singular-DEBUG] Creating Pull behavior.
+[20:20:02:473] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:20:02:473] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[20:20:02:474] [Singular-DEBUG] Creating Rest behavior.
+[20:20:02:477] [Singular] Using default rest behavior.
+[20:20:02:479] [Singular-DEBUG] Creating CombatBuffs behavior.
+[20:20:02:481] [Singular-DEBUG] Creating Heal behavior.
+[20:20:02:484] [Singular-DEBUG] Creating PullBuffs behavior.
+[20:20:02:487] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[20:20:02:489] [Singular-DEBUG] CreateMageBuffs is a match!
+[20:20:02:489] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[20:20:02:492] [Singular] Behaviors created!
+[20:20:02:536] [Singular-DEBUG] Attached combat log
+[20:20:02:700] Cleared POI
+[20:20:02:700] Cleared POI - Reason Starting up
+[20:20:02:701] Cleared POI
+[20:20:03:970] Activity: Loading Tile/s
+[20:20:03:970] Loading Kalimdor_41_33
+[20:20:04:080] Updating repair cost for current equipped items. New value: [0g0s13c]
+[20:20:04:096] Compiling quest behavior from 'C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Quest Behaviors\RunMacro.cs'
+[20:20:04:723] Goal: Running Macro
+[20:20:04:725] [RunMacro-v217(debug) @line 173]: Running macro 1 times
+[20:20:04:725] Activity: RunMacro 1/1 Times
+[20:20:05:759] Compiling quest behavior from 'C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Quest Behaviors\UserDialog.cs'
+[20:20:06:289] Goal: User Attention Required...
+[20:20:06:289] Activity: Waiting for user dialog to close
+[20:20:15:526] Activity: Continuing profile due to User request
+[20:20:15:535] [UserDialog-v217(user response) @line 174]: Continuing profile due to User request
+[20:20:15:683] Compiling quest behavior from 'C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Quest Behaviors\UserSettings.cs'
+[20:20:16:491] [UserSettings-v217(error)]: BEHAVIOR MAINTENANCE PROBLEM: Object reference not set to an instance of an object.
+FROM HERE:
+   at BuddyWiki.CustomBehavior.UserSettings.UserSettings.UtilBuildPresetChangeRequests(Dictionary`2 configurationSettings, ConfigSnapshot originalConfiguration) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Quest Behaviors\UserSettings.cs:line 59
+   at BuddyWiki.CustomBehavior.UserSettings.UserSettings..ctor(Dictionary`2 args) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Quest Behaviors\UserSettings.cs:line 133
+
+[20:20:16:492] [UserSettings-v217(warning) @line 175]: Attribute 'LearnFlightPaths' is not recognized by this behavior--ignoring it.
+[20:20:16:492] [UserSettings-v217(warning) @line 175]: Attribute 'LootMobs' is not recognized by this behavior--ignoring it.
+[20:20:16:492] [UserSettings-v217(warning) @line 175]: Attribute 'PullDistance' is not recognized by this behavior--ignoring it.
+[20:20:16:492] [UserSettings-v217(warning) @line 175]: Attribute 'TrainNewSkills' is not recognized by this behavior--ignoring it.
+[20:20:16:492] [UserSettings-v217(warning) @line 175]: Attribute 'UseFlightPaths' is not recognized by this behavior--ignoring it.
+[20:20:16:492] [UserSettings-v217(error) @line 175]: Stopping Honorbuddy.  Please repair the profile!
+[20:20:16:492] Stop called!
+[20:20:16:527] Activity: Honorbuddy Stopped
+[20:20:17:532] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[20:20:17:533] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()

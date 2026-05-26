@@ -1,0 +1,64 @@
+[06/29/2022 23:00:42] HBRelog Version 1.0.0.93
+[06/30/2022 00:02:52] easymago03: ********* Tasks ***********
+[06/30/2022 00:02:52] easymago03: ********* End of Task list ***********
+[06/30/2022 00:02:52] easymago03: starting D:\World of Warcraft\Wow.exe
+[06/30/2022 00:02:59] easymago03: Installing Endscene hook
+[06/30/2022 00:03:04] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:04] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:05] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:06] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:07] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:08] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:09] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:10] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:11] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:12] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:13] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:14] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:15] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:16] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:17] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:18] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:19] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:20] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:21] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:22] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:23] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:24] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:25] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:26] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:27] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:28] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:29] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:30] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:31] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:32] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:33] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:34] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:35] easymago03: WoW process was terminated. Restarting
+[06/30/2022 00:03:35] easymago03: starting D:\World of Warcraft\Wow.exe
+[06/30/2022 00:03:39] easymago03: Installing Endscene hook
+[06/30/2022 00:03:42] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:43] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:43] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:45] easymago03: GlueStatus: Disconnected
+[06/30/2022 00:03:46] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:47] easymago03: GlueStatus: CharacterSelection
+[06/30/2022 00:03:48] easymago03: Login sequence complete. Removing hook
+[06/30/2022 00:03:57] easymago03: starting D:\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\Honorbuddy.exe
+[06/30/2022 00:04:54] easymago03: Honorbuddy process was terminated. Restarting
+[06/30/2022 00:04:55] easymago03: starting D:\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\Honorbuddy.exe
+[06/30/2022 00:05:09] easymago03: Honorbuddy process was terminated. Restarting
+[06/30/2022 00:05:10] easymago03: starting D:\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\HonorBuddy-2.0.0.5999-WoW-4.3.4-main\Honorbuddy.exe
+[06/30/2022 00:05:44] easymago03: Honorbuddy process was terminated. Restarting
+[06/30/2022 00:05:45] easymago03: starting D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[06/30/2022 00:05:54] easymago03:  WoW and HB startup sequence complete
+[06/30/2022 00:07:05] easymago03: Honorbuddy process was terminated. Restarting
+[06/30/2022 00:07:06] easymago03: starting D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[06/30/2022 00:07:11] easymago03:  WoW and HB startup sequence complete
+[06/30/2022 00:07:40] easymago03: Honorbuddy process was terminated. Restarting
+[06/30/2022 00:07:41] easymago03: starting D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[06/30/2022 00:07:46] easymago03: Attempting to close Wow
+[06/30/2022 00:07:46] easymago03: Attempting to close Honorbuddy
+[06/30/2022 00:07:47] easymago03: Successfully closed Wow
+[06/30/2022 00:07:47] easymago03: Successfully closed Honorbuddy

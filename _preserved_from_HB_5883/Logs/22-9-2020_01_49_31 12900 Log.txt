@@ -1,0 +1,249 @@
+[01:49:32:266] Logging in...
+[01:49:33:642] Logged into CodeDeception local server
+[01:49:34:423] Attached to WoW with ID 8044
+[01:49:34:570] Honorbuddy v2.0.0.5883 started!
+[01:49:34:571] Using WoW with process ID 8044
+[01:49:34:571] Platform: Microsoft Windows NT 6.2.9200.0
+[01:49:34:571] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[01:49:34:581] Character is a level 13 Troll Mage
+[01:49:34:582] Current zone is Los Baldíos del Norte
+[01:49:34:585] New bot added!: ArchaeologyBuddy
+[01:49:34:744] [Instancebuddy]: ----------------------------------------------------------------------
+[01:49:34:745] [Instancebuddy]: Currently supported tanking dungeons :
+[01:49:34:745] [Instancebuddy]: (This list will update itself automatically)
+[01:49:34:745] [Instancebuddy]: 
+[01:49:34:745] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[01:49:34:745] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[01:49:34:745] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[01:49:34:745] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[01:49:34:745] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[01:49:34:745] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[01:49:34:745] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[01:49:34:745] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[01:49:34:745] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[01:49:34:745] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[01:49:34:745] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[01:49:34:745] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[01:49:34:745] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[01:49:34:745] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[01:49:34:745] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[01:49:34:745] [Instancebuddy]: ----------------------------------------------------------------------
+[01:49:34:995] New bot added!: Instancebuddy
+[01:49:34:997] New bot added!: BGBuddy
+[01:49:35:029] New bot added!: Gatherbuddy2
+[01:49:35:031] New bot added!: Grind Bot
+[01:49:35:033] New bot added!: Questing
+[01:49:35:036] New bot added!: Mixed Mode
+[01:49:35:038] New bot added!: PartyBot
+[01:49:37:842] New bot added!: Combat Bot
+[01:49:37:842] New bot added!: ProfessionBuddy
+[01:49:37:854] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[01:49:37:854] KillBetweenHotspots: True
+[01:49:37:854] AdvancedSettingsMode: False
+[01:49:37:854] LogoutForInactivity: True
+[01:49:37:854] LogoutInactivityTimer: 10
+[01:49:37:854] LogoutInactivityUseForceQuit: False
+[01:49:37:854] ProfileDebuggingMode: False
+[01:49:37:854] FoodAmount: 0
+[01:49:37:854] DrinkAmount: 0
+[01:49:37:854] EnabledPlugins:
+[01:49:37:854]     AutoEquip2
+[01:49:37:854]     Refreshment Detection
+[01:49:37:854] FormLocationX: -32008
+[01:49:37:854] FormLocationY: -32031
+[01:49:37:854] FormWidth: 396
+[01:49:37:854] FormHeight: 302
+[01:49:37:854] SelectedBotIndex: 4
+[01:49:37:854] UseFlightPaths: False
+[01:49:37:854] FindMountAutomatically: True
+[01:49:37:854] UseRandomMount: True
+[01:49:37:854] FoodName has no value yet!
+[01:49:37:854] DrinkName has no value yet!
+[01:49:37:854] MountName has no value yet!
+[01:49:37:854] FlyingMountName has no value yet!
+[01:49:37:854] LootMobs: True
+[01:49:37:854] SkinMobs: False
+[01:49:37:854] NinjaSkin: False
+[01:49:37:854] LootChests: True
+[01:49:37:854] HarvestMinerals: False
+[01:49:37:854] HarvestHerbs: False
+[01:49:37:854] UseMount: True
+[01:49:37:854] PullDistance: 45
+[01:49:37:854] LootRadius: 45
+[01:49:37:854] FindVendorsAutomatically: False
+[01:49:37:854] TrainNewSkills: False
+[01:49:37:854] LearnFlightPaths: True
+[01:49:37:854] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[01:49:37:854] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[01:49:37:854] MountDistance: 75
+[01:49:37:854] RessAtSpiritHealers: False
+[01:49:37:854] GroundMountFarmingMode: False
+[01:49:37:854] FoodAmount: 0
+[01:49:37:854] DrinkAmount: 0
+[01:49:37:854] FormLocationX: -32008
+[01:49:37:854] FormLocationY: -32031
+[01:49:37:854] SelectedBotIndex: 4
+[01:49:37:854] UseFlightPaths: False
+[01:49:37:854] FindMountAutomatically: True
+[01:49:37:854] UseRandomMount: True
+[01:49:37:854] FoodName has no value yet!
+[01:49:37:854] DrinkName has no value yet!
+[01:49:37:854] MountName has no value yet!
+[01:49:37:854] LootMobs: True
+[01:49:37:854] SkinMobs: False
+[01:49:37:854] NinjaSkin: False
+[01:49:37:854] LootChests: True
+[01:49:37:854] HarvestMinerals: False
+[01:49:37:854] HarvestHerbs: False
+[01:49:37:854] UseMount: True
+[01:49:37:854] PullDistance: 45
+[01:49:37:854] LootRadius: 45
+[01:49:37:854] FindVendorsAutomatically: False
+[01:49:37:854] TrainNewSkills: False
+[01:49:37:854] LearnFlightPaths: True
+[01:49:37:854] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[01:49:37:854] MountDistance: 75
+[01:49:37:854] RessAtSpiritHealers: False
+[01:49:37:854] Please wait a few seconds while Honorbuddy initializes.
+[01:49:37:854] Activity: Initializing.
+[01:49:37:855] Activity: Loading memory management & tables
+[01:49:37:867] Activity: Loading Spells
+[01:49:38:127] Activity: Initializing Spell Manager
+[01:49:38:140] Activity: Initializing Plugins
+[01:49:38:202] 
+[01:49:38:222] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[01:49:38:223] V: 2.0.0.5883
+[01:49:39:470] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[01:49:39:470] Ignore this exception
+[01:49:40:552] [WeigtSet] Selected weight set: Mage-Frost
+[01:49:41:565] ItemForAura: Loading config file: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[01:49:41:586] Falta el elemento raíz.
+[01:49:41:586] ItemForAura: Continuing with Default Config Values
+[01:49:41:587] ItemForAura - Questhelper - Version 2.0 Loaded.
+[01:49:41:587] Falta el elemento raíz.
+[01:49:41:587] ItemForAura: Continuing with Default Config Values
+[01:49:42:037] Activity: Initializing Navigator
+[01:49:42:216] Activity: Initializing Blackspot Manager
+[01:49:42:217] Activity: Initializing Battlegrounds
+[01:49:42:218] Activity: Initializing Flight Paths
+[01:49:42:227] Activity: Initializing Routines
+[01:49:42:249] Building spell book
+[01:49:42:251] Spell book built
+[01:49:42:252] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[01:49:43:132] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[01:49:45:392] Activity: Initialization complete
+[01:49:45:393] Initialization complete.
+[01:49:45:420] Activity: Honorbuddy Startup Complete
+[01:49:45:530] Downloaded tilemap Kalimdor
+[01:49:45:533] Changed tilemap to Kalimdor, Tiled: True
+[01:49:45:886] Changing current profile to Crossroads 13-15
+[01:49:45:945] Starting the bot!
+[01:49:45:978] Changing current profile to Crossroads 13-15
+[01:49:46:022] Chose Singular v2 $Revision: 605 $ as your combat class!
+[01:49:46:023] [Singular] Starting Singular v2.0.0.0
+[01:49:46:023] [Singular] Determining talent spec.
+[01:49:46:127] [Singular-DEBUG] [Talents] Best Tree: 3
+[01:49:46:141] [Singular] Current spec is  Frost Mage
+[01:49:46:143] [Singular-DEBUG] Creating Combat behavior.
+[01:49:46:146] [Singular] Building method list
+[01:49:46:150] [Singular] Added 377 methods
+[01:49:46:154] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[01:49:46:154] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[01:49:46:168] [Singular-DEBUG] Creating Pull behavior.
+[01:49:46:170] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[01:49:46:170] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[01:49:46:172] [Singular-DEBUG] Creating Rest behavior.
+[01:49:46:175] [Singular] Using default rest behavior.
+[01:49:46:176] [Singular-DEBUG] Creating CombatBuffs behavior.
+[01:49:46:179] [Singular-DEBUG] Creating Heal behavior.
+[01:49:46:182] [Singular-DEBUG] Creating PullBuffs behavior.
+[01:49:46:185] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[01:49:46:187] [Singular-DEBUG] CreateMageBuffs is a match!
+[01:49:46:187] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[01:49:46:190] [Singular] Behaviors created!
+[01:49:46:207] [Singular-DEBUG] Attached combat log
+[01:49:46:291] Cleared POI
+[01:49:46:292] Cleared POI - Reason Starting up
+[01:49:46:292] Cleared POI
+[01:49:47:624] [AutoEquip]: Equipping Holdable "Orbe ancestral" instead of "Bastón doblado" - it scored 50 while the old scored 0
+[01:49:48:177] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[01:49:49:468] Activity: Loading Tile/s
+[01:49:49:468] Loading Kalimdor_37_32
+[01:49:49:579] Loading Kalimdor_36_32
+[01:49:49:654] Updating repair cost for current equipped items. New value: [0g0s56c]
+[01:49:49:710] Activity: Moving to hotspot
+[01:49:49:711] Activity: Loading Tile/s
+[01:49:49:711] Loading Kalimdor_37_33
+[01:49:49:742] Loading Kalimdor_36_33
+[01:49:49:821] Successfully generated path from {-462.4904, -2696.054, 96.7179} to {-616.2578, -2743.792, 93.04259} in 78 milliseconds
+[01:49:49:990] Activity: Moving to hotspot
+[01:49:56:497] [Singular-DEBUG] Switched targets!
+[01:49:56:498] [Singular-DEBUG] Melee Distance: 5
+[01:49:56:498] [Singular-DEBUG] Health: 247
+[01:49:56:498] [Singular-DEBUG] Level: 12
+[01:49:56:502] Changed POI to:Type: Kill, Name: Zancudo de llanura superior
+[01:49:56:731] [Singular] [Pet] Casting Attack
+[01:49:57:648] [AutoEquip]: Equipping Holdable "Orbe ancestral" instead of "Bastón doblado" - it scored 50 while the old scored 0
+[01:50:02:064] [Singular] [Pet] Casting Freeze
+[01:50:44:821] [Singular] [Pet] Casting Attack
+[01:50:44:995] Cleared POI - Reason POI is dead from Combat
+[01:50:44:995] Cleared POI
+[01:50:48:435] [AutoEquip]: Equipping Holdable "Orbe ancestral" instead of "Bastón doblado" - it scored 50 while the old scored 0
+[01:50:51:113] [Singular-DEBUG] Switched targets!
+[01:50:51:113] [Singular-DEBUG] Melee Distance: 5
+[01:50:51:113] [Singular-DEBUG] Health: 273
+[01:50:51:113] [Singular-DEBUG] Level: 13
+[01:50:51:114] Changed POI to:Type: Kill, Name: Galopador zhebra
+[01:50:51:311] [Singular] [Pet] Casting Attack
+[01:50:57:001] [Singular] [Pet] Casting Freeze
+[01:52:01:542] Cleared POI - Reason Player Died
+[01:52:01:542] Cleared POI
+[01:52:01:543] Activity: Releasing from corpse
+[01:52:01:544] Activity: Releasing corpse
+[01:52:01:544] I died!
+[01:52:01:600] Activity: Releasing from corpse
+[01:52:02:958] Activity: Moving to corpse
+[01:52:14:089] There are 1 hostile mobs.
+[01:52:14:093] Changed POI to:Type: Corpse, Loc: <-555.9813, -2733.241, 91.66689>
+[01:52:14:094] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:099] Activity: Grabbing corpse
+[01:52:14:099] Clicking corpse popup...
+[01:52:14:132] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:132] Cleared POI - Reason Grabbed our corpse.
+[01:52:14:132] Cleared POI
+[01:52:14:133] Activity: Moving to instance portal, since we died inside!
+[01:52:14:231] There are 1 hostile mobs.
+[01:52:14:232] Changed POI to:Type: Corpse, Loc: <-555.9813, -2733.241, 91.66689>
+[01:52:14:232] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:263] Activity: Grabbing corpse
+[01:52:14:263] Clicking corpse popup...
+[01:52:14:299] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:299] Cleared POI - Reason Grabbed our corpse.
+[01:52:14:299] Cleared POI
+[01:52:14:299] Activity: Moving to instance portal, since we died inside!
+[01:52:14:402] There are 1 hostile mobs.
+[01:52:14:403] Changed POI to:Type: Corpse, Loc: <-555.9813, -2733.241, 91.66689>
+[01:52:14:403] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:432] Activity: Grabbing corpse
+[01:52:14:432] Clicking corpse popup...
+[01:52:14:465] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:466] Cleared POI - Reason Grabbed our corpse.
+[01:52:14:466] Cleared POI
+[01:52:14:466] Activity: Moving to instance portal, since we died inside!
+[01:52:14:568] There are 1 hostile mobs.
+[01:52:14:568] Changed POI to:Type: Corpse, Loc: <-555.9813, -2733.241, 91.66689>
+[01:52:14:568] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:598] Activity: Grabbing corpse
+[01:52:14:598] Clicking corpse popup...
+[01:52:14:631] Activity: Safespot is invalid! Grabbing corpse!!
+[01:52:14:631] Cleared POI - Reason Grabbed our corpse.
+[01:52:14:631] Cleared POI
+[01:52:14:633] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[01:52:19:075] [AutoEquip]: Equipping Holdable "Orbe ancestral" instead of "Bastón doblado" - it scored 50 while the old scored 0
+[01:52:19:593] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[01:52:29:122] [AutoEquip]: Equipping Holdable "Orbe ancestral" instead of "Bastón doblado" - it scored 50 while the old scored 0
+[01:52:29:641] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[01:52:34:567] Activity: Moving to hotspot
+[01:52:39:151] [AutoEquip]: Equipping Holdable "Orbe ancestral" instead of "Bastón doblado" - it scored 50 while the old scored 0
+[01:52:44:263] Stop called!
+[01:52:44:286] Activity: Honorbuddy Stopped

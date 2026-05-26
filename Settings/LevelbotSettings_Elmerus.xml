@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LevelbotSettings>
+  <GroundMountFarmingMode>False</GroundMountFarmingMode>
+  <FoodAmount>0</FoodAmount>
+  <DrinkAmount>0</DrinkAmount>
+  <FormLocationX>-8</FormLocationX>
+  <FormLocationY>-8</FormLocationY>
+  <SelectedBotIndex>13</SelectedBotIndex>
+  <UseFlightPaths>False</UseFlightPaths>
+  <FindMountAutomatically>False</FindMountAutomatically>
+  <UseRandomMount>False</UseRandomMount>
+  <MailRecipient></MailRecipient>
+  <FoodName>58268</FoodName>
+  <DrinkName>58257</DrinkName>
+  <MountName>61447</MountName>
+  <LootMobs>True</LootMobs>
+  <SkinMobs>False</SkinMobs>
+  <NinjaSkin>False</NinjaSkin>
+  <LootChests>True</LootChests>
+  <HarvestMinerals>False</HarvestMinerals>
+  <HarvestHerbs>False</HarvestHerbs>
+  <UseMount>False</UseMount>
+  <PullDistance>25</PullDistance>
+  <LootRadius>45</LootRadius>
+  <FindVendorsAutomatically>True</FindVendorsAutomatically>
+  <TrainNewSkills>True</TrainNewSkills>
+  <LearnFlightPaths>True</LearnFlightPaths>
+  <LastUsedPath>D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml</LastUsedPath>
+  <MountDistance>75</MountDistance>
+  <RessAtSpiritHealers>False</RessAtSpiritHealers>
+</LevelbotSettings>

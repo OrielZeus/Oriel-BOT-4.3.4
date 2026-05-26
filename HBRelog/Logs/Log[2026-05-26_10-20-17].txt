@@ -1,0 +1,216 @@
+[05/26/2026 10:20:17] HBRelog Version 1.0.0.93
+[05/26/2026 10:43:09] egosum_elmerus@hotmail.com: ********* Tasks ***********
+[05/26/2026 10:43:09] egosum_elmerus@hotmail.com: ********* End of Task list ***********
+[05/26/2026 10:43:09] egosum_elmerus@hotmail.com: starting D:\Firestorm\Cataclysm\Wow.exe
+[05/26/2026 10:43:15] egosum_elmerus@hotmail.com: Installing Endscene hook
+[05/26/2026 10:43:15] DxDevice9 Offset found at 0xABF47C
+[05/26/2026 10:43:15] DxDevice9 Index is 0x2800
+[05/26/2026 10:43:15] GameState Offset found at 0xAD7426
+[05/26/2026 10:43:15] FrameScriptExecute Offset found at 0x43C230
+[05/26/2026 10:43:15] LastHardwareEvent Offset found at 0x9D3900
+[05/26/2026 10:43:15] GlueStateOffset Offset found at 0xABB984
+[05/26/2026 10:43:18] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:21] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:24] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:26] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:29] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:31] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:34] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:36] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:39] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:42] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:44] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:47] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:49] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:52] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:54] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:57] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:43:57] System.Exception: ReadInt failed.
+   en Magic.SMemory.ReadInt(IntPtr hProcess, UInt32 dwAddress, Boolean bReverse)
+   en Magic.BlackMagic.ReadInt(UInt32 dwAddress, Boolean bReverse)
+   en Magic.BlackMagic.ReadInt(UInt32 dwAddress)
+   en HighVoltz.HBRelog.WoW.Hook.InjectAndExecute(IEnumerable`1 asm, Int32 returnLength)
+[05/26/2026 10:43:58] System.ComponentModel.Win32Exception (0x80004005): Solo se completó una parte de una solicitud ReadProcessMemory o WriteProcessMemory
+   en System.Diagnostics.NtProcessManager.GetModuleInfos(Int32 processId, Boolean firstModuleOnly)
+   en System.Diagnostics.NtProcessManager.GetFirstModuleInfo(Int32 processId)
+   en System.Diagnostics.Process.get_MainModule()
+   en HighVoltz.HBRelog.Utility.BaseOffset(Process proc)
+   en HighVoltz.HBRelog.WoW.WowManager.get_GlueStatus()
+   en HighVoltz.HBRelog.WoW.WowManager.LoginWoW()
+   en HighVoltz.HBRelog.WoW.WowManager.Pulse()
+   en HighVoltz.HBRelog.TaskManager.Pulse()
+   en HighVoltz.HBRelog.HbRelogManager.DoWork()
+[05/26/2026 10:43:58] egosum_elmerus@hotmail.com: WoW process was terminated. Restarting
+[05/26/2026 10:43:58] egosum_elmerus@hotmail.com: starting D:\Firestorm\Cataclysm\Wow.exe
+[05/26/2026 10:44:04] egosum_elmerus@hotmail.com: Installing Endscene hook
+[05/26/2026 10:44:04] egosum_elmerus@hotmail.com: Failed to login wow, lets restart
+[05/26/2026 10:44:04] egosum_elmerus@hotmail.com: starting D:\Firestorm\Cataclysm\Wow.exe
+[05/26/2026 10:44:04] System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en HighVoltz.HBRelog.WoW.WowManager.Pulse()
+   en HighVoltz.HBRelog.TaskManager.Pulse()
+   en HighVoltz.HBRelog.HbRelogManager.DoWork()
+[05/26/2026 10:44:09] egosum_elmerus@hotmail.com: Installing Endscene hook
+[05/26/2026 10:44:12] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:15] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:18] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:20] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:23] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:25] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:27] egosum_elmerus@hotmail.com: Attempting to close Wow
+[05/26/2026 10:44:27] System.Exception: ReadInt failed.
+   en Magic.SMemory.ReadInt(IntPtr hProcess, UInt32 dwAddress, Boolean bReverse)
+   en Magic.BlackMagic.ReadInt(UInt32 dwAddress, Boolean bReverse)
+   en Magic.BlackMagic.ReadInt(UInt32 dwAddress)
+   en HighVoltz.HBRelog.WoW.Hook.InjectAndExecute(IEnumerable`1 asm, Int32 returnLength)
+[05/26/2026 10:44:27] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:27] System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en HighVoltz.HBRelog.WoW.WowManager.Pulse()
+   en HighVoltz.HBRelog.TaskManager.Pulse()
+   en HighVoltz.HBRelog.HbRelogManager.DoWork()
+[05/26/2026 10:44:29] Killing WowError process
+[05/26/2026 10:44:33] egosum_elmerus@hotmail.com: Killing Wow
+[05/26/2026 10:44:34] egosum_elmerus@hotmail.com: Successfully closed Wow
+[05/26/2026 10:44:35] egosum_elmerus@hotmail.com: ********* Tasks ***********
+[05/26/2026 10:44:35] egosum_elmerus@hotmail.com: ********* End of Task list ***********
+[05/26/2026 10:44:35] egosum_elmerus@hotmail.com: starting D:\Firestorm\Cataclysm\Wow.exe
+[05/26/2026 10:44:40] egosum_elmerus@hotmail.com: Installing Endscene hook
+[05/26/2026 10:44:43] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:44:46] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:17] egosum_elmerus@hotmail.com: WoW process was terminated. Restarting
+[05/26/2026 10:48:17] egosum_elmerus@hotmail.com: starting D:\Firestorm\Cataclysm\Wow.exe
+[05/26/2026 10:48:23] egosum_elmerus@hotmail.com: Installing Endscene hook
+[05/26/2026 10:48:23] egosum_elmerus@hotmail.com: Failed to login wow, lets restart
+[05/26/2026 10:48:23] egosum_elmerus@hotmail.com: starting D:\Firestorm\Cataclysm\Wow.exe
+[05/26/2026 10:48:23] System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en HighVoltz.HBRelog.WoW.WowManager.Pulse()
+   en HighVoltz.HBRelog.TaskManager.Pulse()
+   en HighVoltz.HBRelog.HbRelogManager.DoWork()
+[05/26/2026 10:48:28] egosum_elmerus@hotmail.com: Installing Endscene hook
+[05/26/2026 10:48:31] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:34] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:36] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:39] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:42] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:45] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:46] egosum_elmerus@hotmail.com: Attempting to close Wow
+[05/26/2026 10:48:46] System.Exception: ReadInt failed.
+   en Magic.SMemory.ReadInt(IntPtr hProcess, UInt32 dwAddress, Boolean bReverse)
+   en Magic.BlackMagic.ReadInt(UInt32 dwAddress, Boolean bReverse)
+   en Magic.BlackMagic.ReadInt(UInt32 dwAddress)
+   en HighVoltz.HBRelog.WoW.Hook.InjectAndExecute(IEnumerable`1 asm, Int32 returnLength)
+[05/26/2026 10:48:46] egosum_elmerus@hotmail.com: GlueStatus: Disconnected
+[05/26/2026 10:48:46] System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en HighVoltz.HBRelog.WoW.WowManager.Pulse()
+   en HighVoltz.HBRelog.TaskManager.Pulse()
+   en HighVoltz.HBRelog.HbRelogManager.DoWork()
+[05/26/2026 10:48:49] egosum_elmerus@hotmail.com: Successfully closed Wow
+[05/26/2026 10:57:15] emanuel19941: ********* Tasks ***********
+[05/26/2026 10:57:15] emanuel19941: ********* End of Task list ***********
+[05/26/2026 10:57:15] emanuel19941: starting D:\World of Warcraft\Wow.exe
+[05/26/2026 10:57:22] emanuel19941: Installing Endscene hook
+[05/26/2026 10:57:22] emanuel19941: Failed to login wow, lets restart
+[05/26/2026 10:57:22] emanuel19941: starting D:\World of Warcraft\Wow.exe
+[05/26/2026 10:57:22] System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en HighVoltz.HBRelog.WoW.WowManager.Pulse()
+   en HighVoltz.HBRelog.TaskManager.Pulse()
+   en HighVoltz.HBRelog.HbRelogManager.DoWork()
+[05/26/2026 10:57:28] emanuel19941: Installing Endscene hook
+[05/26/2026 10:57:28] emanuel19941: GlueStatus: Disconnected
+[05/26/2026 10:57:29] emanuel19941: GlueStatus: Disconnected
+[05/26/2026 10:57:30] emanuel19941: GlueStatus: Disconnected
+[05/26/2026 10:57:31] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:57:32] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:33] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:34] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:35] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:36] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:37] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:38] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:39] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:40] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:41] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:42] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:43] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:44] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:45] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:46] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:47] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:48] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:49] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:50] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:51] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:52] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:57:53] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:57:54] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:55] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:56] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:57] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:57:58] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:57:59] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:00] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:01] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:02] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:03] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:04] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:05] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:06] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:07] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:08] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:09] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:10] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:11] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:12] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:13] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:14] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:15] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:58:16] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:17] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:18] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:19] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:20] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:21] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:22] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:23] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:24] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:25] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:26] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:27] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:28] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:29] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:30] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:31] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:32] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:33] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:34] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:35] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:36] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:37] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:38] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:39] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:40] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:41] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:42] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:43] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:58:44] emanuel19941: GlueStatus: ServerSelection
+[05/26/2026 10:58:45] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:58:46] emanuel19941: WoW process was terminated. Restarting
+[05/26/2026 10:58:46] emanuel19941: starting D:\World of Warcraft\Wow.exe
+[05/26/2026 10:58:52] emanuel19941: Installing Endscene hook
+[05/26/2026 10:58:52] emanuel19941: GlueStatus: Disconnected
+[05/26/2026 10:58:53] emanuel19941: GlueStatus: Disconnected
+[05/26/2026 10:58:54] emanuel19941: GlueStatus: Disconnected
+[05/26/2026 10:58:55] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:58:56] emanuel19941: GlueStatus: CharacterSelection
+[05/26/2026 10:58:57] emanuel19941: Login sequence complete. Removing hook
+[05/26/2026 10:58:58] emanuel19941: starting D:\HB elmer\HB elmer 4.3.4\Honorbuddy.exe
+[05/26/2026 10:59:06] emanuel19941:  WoW and HB startup sequence complete
+[05/26/2026 11:01:35] emanuel19941: Honorbuddy process was terminated. Restarting
+[05/26/2026 11:01:36] emanuel19941: starting D:\HB elmer\HB elmer 4.3.4\Honorbuddy.exe
+[05/26/2026 11:01:40] emanuel19941:  WoW and HB startup sequence complete
+[05/26/2026 11:03:12] emanuel19941:  WoW and HB startup sequence complete
+[05/26/2026 11:03:18] emanuel19941:  WoW and HB startup sequence complete
+[05/26/2026 11:05:49] emanuel19941:  WoW and HB startup sequence complete
+[05/26/2026 11:06:48] emanuel19941:  WoW and HB startup sequence complete
+[05/26/2026 11:08:25] emanuel19941: Honorbuddy process was terminated. Restarting
+[05/26/2026 11:08:26] emanuel19941: starting D:\HB elmer\HB elmer 4.3.4\Honorbuddy.exe
+[05/26/2026 11:08:30] emanuel19941:  WoW and HB startup sequence complete

@@ -1,0 +1,6 @@
+[11:35:23 a. m.:320] Logging in...
+[11:35:23 a. m.:889] Logged into local server
+[11:35:24 a. m.:286] Attached to WoW with ID 36540
+[11:35:34 a. m.:346] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.Execute()
+   en Styx.WoWInternals.WoWObjects.WoWObject.GetObjectName()

@@ -1,0 +1,346 @@
+[23:21:35:302] Logging in...
+[23:21:50:371] Logged into CodeDeception local server
+[23:21:51:186] Attached to WoW with ID 5132
+[23:21:51:383] Mesh folder path does not exist, creating folder at path: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[23:21:51:386] Honorbuddy v2.0.0.5883 started!
+[23:21:51:387] Using WoW with process ID 5132
+[23:21:51:387] Platform: Microsoft Windows NT 6.2.9200.0
+[23:21:51:387] Executable Path: E:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[23:21:51:390] Character is a level 80 Troll Mage
+[23:21:51:391] Current zone is Las Cumbres Tormentosas
+[23:21:51:393] New bot added!: ArchaeologyBuddy
+[23:21:51:561] [Instancebuddy]: ----------------------------------------------------------------------
+[23:21:51:562] [Instancebuddy]: Currently supported tanking dungeons :
+[23:21:51:562] [Instancebuddy]: (This list will update itself automatically)
+[23:21:51:562] [Instancebuddy]: 
+[23:21:51:562] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[23:21:51:562] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[23:21:51:562] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[23:21:51:562] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[23:21:51:562] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[23:21:51:562] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[23:21:51:562] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[23:21:51:562] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[23:21:51:562] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[23:21:51:562] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[23:21:51:562] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[23:21:51:562] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[23:21:51:562] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[23:21:51:562] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[23:21:51:562] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[23:21:51:562] [Instancebuddy]: ----------------------------------------------------------------------
+[23:21:52:054] New bot added!: Instancebuddy
+[23:21:52:057] New bot added!: BGBuddy
+[23:21:52:077] New bot added!: Gatherbuddy2
+[23:21:52:079] New bot added!: Grind Bot
+[23:21:52:081] New bot added!: Questing
+[23:21:52:085] New bot added!: Mixed Mode
+[23:21:52:087] New bot added!: PartyBot
+[23:21:55:700] New bot added!: Combat Bot
+[23:21:55:701] New bot added!: ProfessionBuddy
+[23:21:55:714] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[23:21:55:714] KillBetweenHotspots: True
+[23:21:55:714] AdvancedSettingsMode: True
+[23:21:55:714] LogoutForInactivity: False
+[23:21:55:714] LogoutInactivityTimer: 10
+[23:21:55:714] LogoutInactivityUseForceQuit: False
+[23:21:55:714] ProfileDebuggingMode: False
+[23:21:55:714] FoodAmount: 0
+[23:21:55:714] DrinkAmount: 0
+[23:21:55:714] EnabledPlugins:
+[23:21:55:714]     AutoEquip2
+[23:21:55:714]     Refreshment Detection
+[23:21:55:714] FormLocationX: -32008
+[23:21:55:714] FormLocationY: -32031
+[23:21:55:714] FormWidth: 396
+[23:21:55:714] FormHeight: 302
+[23:21:55:714] SelectedBotIndex: 4
+[23:21:55:714] UseFlightPaths: False
+[23:21:55:714] FindMountAutomatically: True
+[23:21:55:714] UseRandomMount: True
+[23:21:55:714] FoodName: 65516
+[23:21:55:714] DrinkName: 65516
+[23:21:55:714] MountName: 23241
+[23:21:55:714] FlyingMountName has no value yet!
+[23:21:55:714] LootMobs: True
+[23:21:55:714] SkinMobs: False
+[23:21:55:714] NinjaSkin: False
+[23:21:55:714] LootChests: True
+[23:21:55:714] HarvestMinerals: False
+[23:21:55:714] HarvestHerbs: False
+[23:21:55:714] UseMount: True
+[23:21:55:714] PullDistance: 45
+[23:21:55:714] LootRadius: 45
+[23:21:55:714] FindVendorsAutomatically: False
+[23:21:55:714] TrainNewSkills: False
+[23:21:55:714] LearnFlightPaths: True
+[23:21:55:714] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[23:21:55:714] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[23:21:55:714] MountDistance: 75
+[23:21:55:714] RessAtSpiritHealers: False
+[23:21:55:714] GroundMountFarmingMode: False
+[23:21:55:714] FoodAmount: 0
+[23:21:55:714] DrinkAmount: 0
+[23:21:55:714] FormLocationX: -32008
+[23:21:55:714] FormLocationY: -32031
+[23:21:55:714] SelectedBotIndex: 4
+[23:21:55:714] UseFlightPaths: False
+[23:21:55:714] FindMountAutomatically: True
+[23:21:55:714] UseRandomMount: True
+[23:21:55:714] FoodName: 65516
+[23:21:55:714] DrinkName: 65516
+[23:21:55:714] MountName: 23241
+[23:21:55:714] LootMobs: True
+[23:21:55:714] SkinMobs: False
+[23:21:55:714] NinjaSkin: False
+[23:21:55:714] LootChests: True
+[23:21:55:714] HarvestMinerals: False
+[23:21:55:714] HarvestHerbs: False
+[23:21:55:714] UseMount: True
+[23:21:55:714] PullDistance: 45
+[23:21:55:714] LootRadius: 45
+[23:21:55:714] FindVendorsAutomatically: False
+[23:21:55:714] TrainNewSkills: False
+[23:21:55:714] LearnFlightPaths: True
+[23:21:55:714] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[23:21:55:714] MountDistance: 75
+[23:21:55:714] RessAtSpiritHealers: False
+[23:21:55:715] Please wait a few seconds while Honorbuddy initializes.
+[23:21:55:715] Activity: Initializing.
+[23:21:55:716] Activity: Loading memory management & tables
+[23:21:55:730] Activity: Loading Spells
+[23:21:55:735] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[23:21:55:735] V: 2.0.0.5883
+[23:21:55:772] Activity: Initializing Spell Manager
+[23:21:55:786] Activity: Initializing Plugins
+[23:21:55:929] 
+[23:21:57:144] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[23:21:57:144] Ignore this exception
+[23:21:58:209] [WeigtSet] Unable to find a weight set for your class. Please make sure you have all the reuqired files
+[23:21:59:540] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[23:21:59:565] Falta el elemento raíz.
+[23:21:59:565] ItemForAura: Continuing with Default Config Values
+[23:21:59:565] ItemForAura - Questhelper - Version 2.0 Loaded.
+[23:21:59:565] Falta el elemento raíz.
+[23:21:59:565] ItemForAura: Continuing with Default Config Values
+[23:22:00:107] Activity: Initializing Navigator
+[23:22:00:202] Activity: Initializing Blackspot Manager
+[23:22:00:204] Activity: Initializing Battlegrounds
+[23:22:00:205] Activity: Initializing Flight Paths
+[23:22:00:247] Activity: Initializing Routines
+[23:22:00:250] Building spell book
+[23:22:00:256] Spell book built
+[23:22:00:256] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[23:22:01:438] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[23:22:03:449] Activity: Initialization complete
+[23:22:03:449] Initialization complete.
+[23:22:03:452] Activity: Honorbuddy Startup Complete
+[23:22:03:466] Starting the bot!
+[23:22:03:484] You haven't loaded a profile!
+[23:22:03:485] Styx.HonorbuddyUnableToStartException: You haven't loaded a profile!
+   en Bots.Grind.LevelBot.Start()
+   en Styx.Logic.BehaviorTree.TreeRoot.Start()
+   en Honorbuddy.MainWindow.Start()
+[23:22:03:485] Stop called!
+[23:22:17:127] Starting the bot!
+[23:22:17:153] This profile does not contain any profiles fitting the character!
+[23:22:18:190] Downloaded tilemap Kalimdor
+[23:22:18:194] Changed tilemap to Kalimdor, Tiled: True
+[23:22:18:207] Changing current profile to Empty Profile
+[23:22:18:212] Chose Singular v2 $Revision: 605 $ as your combat class!
+[23:22:18:213] [Singular] Starting Singular v2.0.0.0
+[23:22:18:213] [Singular] Determining talent spec.
+[23:22:18:402] [Singular-DEBUG] [Talents] Best Tree: 31
+[23:22:18:403] [Singular] Current spec is  Frost Mage
+[23:22:18:404] [Singular-DEBUG] Creating Combat behavior.
+[23:22:18:408] [Singular] Building method list
+[23:22:18:411] [Singular] Added 377 methods
+[23:22:18:416] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[23:22:18:416] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[23:22:18:433] [Singular-DEBUG] Creating Pull behavior.
+[23:22:18:435] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[23:22:18:435] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[23:22:18:437] [Singular-DEBUG] Creating Rest behavior.
+[23:22:18:439] [Singular] Using default rest behavior.
+[23:22:18:441] [Singular-DEBUG] Creating CombatBuffs behavior.
+[23:22:18:444] [Singular-DEBUG] Creating Heal behavior.
+[23:22:18:447] [Singular-DEBUG] Creating PullBuffs behavior.
+[23:22:18:450] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[23:22:18:452] [Singular-DEBUG] CreateMageBuffs is a match!
+[23:22:18:452] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[23:22:18:454] [Singular] Behaviors created!
+[23:22:18:507] [Singular-DEBUG] Attached combat log
+[23:22:18:645] Cleared POI
+[23:22:18:645] Cleared POI - Reason Starting up
+[23:22:18:645] Cleared POI
+[23:22:23:209] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:22:23:281] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[23:22:23:281] Cleared POI - Reason Exception in Root.Tick()
+[23:22:23:281] Cleared POI
+[23:22:23:841] [Singular] Casting Ice Barrier on Myself
+[23:22:23:850] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [1]
+[23:22:24:953] [Singular] Casting Conjure Refreshment on Myself
+[23:22:24:957] Spell_C::CastSpell(42955, 0, 0x39C868, 0) [2]
+[23:22:26:313] Spell_C::CastSpell(42955, 0, 0x39C868, 0) [3]
+[23:22:29:605] Spell_C::CastSpell(42955, 0, 0x39C868, 0) [4]
+[23:22:29:929] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:22:36:858] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:22:43:661] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:22:56:855] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:23:04:107] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:23:24:387] [Singular] Casting Ice Barrier on Myself
+[23:23:24:392] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [5]
+[23:23:34:641] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:23:36:569] Inserting Rugok [Vendor] into the database!
+[23:23:44:783] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:24:24:769] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [6]
+[23:24:25:155] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:24:26:852] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:24:35:169] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:25:21:692] [Singular-DEBUG] Switched targets!
+[23:25:21:692] [Singular-DEBUG] Melee Distance: 5
+[23:25:21:692] [Singular-DEBUG] Health: 1220
+[23:25:21:692] [Singular-DEBUG] Level: 35
+[23:25:22:612] [Singular] Casting Arcane Brilliance on Myself
+[23:25:22:616] Spell_C::CastSpell(1459, 0, 0x39C868, 0) [7]
+[23:25:24:521] [Singular] Casting Molten Armor on Myself
+[23:25:24:526] Spell_C::CastSpell(30482, 0, 0x39C868, 0) [8]
+[23:25:25:473] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:25:25:747] [Singular] Casting Ice Barrier on Myself
+[23:25:25:751] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [9]
+[23:25:26:237] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [10]
+[23:25:35:522] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:26:26:968] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [11]
+[23:26:36:710] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:27:27:700] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [12]
+[23:27:36:928] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:27:37:677] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:28:28:436] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [13]
+[23:28:28:707] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:29:29:088] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [14]
+[23:29:29:787] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:30:29:639] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [15]
+[23:30:30:647] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:31:30:229] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [16]
+[23:31:31:791] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:32:30:726] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [17]
+[23:32:33:244] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:32:59:375] [Singular-DEBUG] Switched targets!
+[23:32:59:376] [Singular-DEBUG] Melee Distance: 3.5
+[23:32:59:376] [Singular-DEBUG] Health: 118473
+[23:32:59:376] [Singular-DEBUG] Level: 85
+[23:33:03:810] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:33:31:101] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [18]
+[23:33:34:053] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:34:31:522] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [19]
+[23:34:34:483] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:35:31:950] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [20]
+[23:35:34:898] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:36:23:739] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_DynamicFlags()
+   at Styx.WoWInternals.WoWObjects.WoWUnit.HasFlag(Enum3 flags)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_TaggedByMe()
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_KilledByMe()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:36:23:744] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   at Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CharmedByUnitGuid()
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_ControllingPlayer()
+   at Styx.WoWInternals.WoWObjects.WoWPlayer.method_13(WoWUnit unit)
+   at System.Linq.Enumerable.WhereListIterator`1.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Styx.WoWInternals.WoWObjects.WoWPlayer.get_Minions()
+   at Styx.Logic.Targeting.DefaultRemoveTargetsFilter(List`1 units)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:36:25:118] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:36:32:387] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [21]
+[23:36:35:138] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:36:37:069] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:36:45:257] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:36:55:164] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[23:36:55:164] Falta el elemento raíz.
+[23:36:55:164] ItemForAura: Continuing with Default Config Values
+[23:36:55:260] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:37:32:774] [Singular] Casting Ice Barrier on Myself
+[23:37:32:782] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [22]
+[23:37:38:062] [AutoEquip]: No weight set was found for your character.
+Ensure that the 'Data\Weight Sets\' folder exists and has valid weight sets.
+[23:37:55:545] RASM Unhandled Exception: Cannot execute a __thiscall with ecx being 0!
+Nombre del parámetro: args - defaulting to injection
+[23:37:57:794] Stop called!
+[23:38:07:802] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()
+[23:38:08:847] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+[23:38:08:847] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[23:38:08:848] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()

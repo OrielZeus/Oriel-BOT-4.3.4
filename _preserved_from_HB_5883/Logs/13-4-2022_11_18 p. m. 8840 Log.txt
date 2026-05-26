@@ -1,0 +1,174 @@
+[23:18:44:188] Logging in...
+[23:18:57:437] Authentication failed!
+[23:18:57:437] Logging in...
+[23:19:00:000] Logged into CodeDeception local server
+[23:19:00:850] Attached to WoW with ID 9776
+[23:19:00:941] Honorbuddy v2.0.0.5883 started!
+[23:19:00:942] Using WoW with process ID 9776
+[23:19:00:942] Platform: Microsoft Windows NT 6.2.9200.0
+[23:19:00:942] Executable Path: E:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[23:19:00:944] Character is a level 85 Human Mage
+[23:19:00:945] Current zone is Ciudad de Ventormenta
+[23:19:00:959] New bot added!: ArchaeologyBuddy
+[23:19:01:600] New bot added!: Instancebuddy
+[23:19:01:602] New bot added!: BGBuddy
+[23:19:01:635] New bot added!: Gatherbuddy2
+[23:19:01:638] New bot added!: Grind Bot
+[23:19:01:640] New bot added!: Questing
+[23:19:01:643] New bot added!: Mixed Mode
+[23:19:01:645] New bot added!: PartyBot
+[23:19:04:389] New bot added!: Combat Bot
+[23:19:04:389] New bot added!: ProfessionBuddy
+[23:19:04:398] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[23:19:04:398] KillBetweenHotspots: True
+[23:19:04:398] AdvancedSettingsMode: True
+[23:19:04:398] LogoutForInactivity: False
+[23:19:04:398] LogoutInactivityTimer: 10
+[23:19:04:398] LogoutInactivityUseForceQuit: False
+[23:19:04:398] ProfileDebuggingMode: False
+[23:19:04:398] FoodAmount: 0
+[23:19:04:398] DrinkAmount: 0
+[23:19:04:398] FormLocationX: -32008
+[23:19:04:398] FormLocationY: -32031
+[23:19:04:398] FormWidth: 396
+[23:19:04:398] FormHeight: 302
+[23:19:04:398] SelectedBotIndex: 2
+[23:19:04:398] UseFlightPaths: False
+[23:19:04:398] FindMountAutomatically: True
+[23:19:04:398] UseRandomMount: True
+[23:19:04:398] FoodName has no value yet!
+[23:19:04:398] DrinkName has no value yet!
+[23:19:04:398] MountName has no value yet!
+[23:19:04:398] FlyingMountName has no value yet!
+[23:19:04:398] LootMobs: True
+[23:19:04:398] SkinMobs: False
+[23:19:04:398] NinjaSkin: False
+[23:19:04:398] LootChests: True
+[23:19:04:398] HarvestMinerals: False
+[23:19:04:398] HarvestHerbs: False
+[23:19:04:398] UseMount: True
+[23:19:04:398] PullDistance: 45
+[23:19:04:398] LootRadius: 45
+[23:19:04:398] FindVendorsAutomatically: False
+[23:19:04:398] TrainNewSkills: False
+[23:19:04:398] LearnFlightPaths: True
+[23:19:04:398] LastUsedPath has no value yet!
+[23:19:04:398] MountDistance: 75
+[23:19:04:398] RessAtSpiritHealers: False
+[23:19:04:398] GroundMountFarmingMode: False
+[23:19:04:398] FoodAmount: 0
+[23:19:04:398] DrinkAmount: 0
+[23:19:04:398] FormLocationX: -32008
+[23:19:04:398] FormLocationY: -32031
+[23:19:04:398] SelectedBotIndex: 2
+[23:19:04:398] UseFlightPaths: False
+[23:19:04:398] FindMountAutomatically: True
+[23:19:04:398] UseRandomMount: True
+[23:19:04:398] FoodName has no value yet!
+[23:19:04:398] DrinkName has no value yet!
+[23:19:04:398] MountName has no value yet!
+[23:19:04:398] LootMobs: True
+[23:19:04:398] SkinMobs: False
+[23:19:04:398] NinjaSkin: False
+[23:19:04:398] LootChests: True
+[23:19:04:398] HarvestMinerals: False
+[23:19:04:398] HarvestHerbs: False
+[23:19:04:398] UseMount: True
+[23:19:04:398] PullDistance: 45
+[23:19:04:398] LootRadius: 45
+[23:19:04:398] FindVendorsAutomatically: False
+[23:19:04:398] TrainNewSkills: False
+[23:19:04:398] LearnFlightPaths: True
+[23:19:04:398] LastUsedPath has no value yet!
+[23:19:04:398] MountDistance: 75
+[23:19:04:398] RessAtSpiritHealers: False
+[23:19:04:398] Please wait a few seconds while Honorbuddy initializes.
+[23:19:04:399] Activity: Initializing.
+[23:19:04:399] Activity: Loading memory management & tables
+[23:19:04:413] Activity: Loading Spells
+[23:19:04:430] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[23:19:04:430] V: 2.0.0.5883
+[23:19:04:477] Activity: Initializing Spell Manager
+[23:19:04:495] Activity: Initializing Plugins
+[23:19:04:627] 
+[23:19:05:810] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[23:19:05:810] Ignore this exception
+[23:19:07:002] [WeigtSet] Selected weight set: Mage-Arcane
+[23:19:08:215] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[23:19:08:252] Falta el elemento raíz.
+[23:19:08:252] ItemForAura: Continuing with Default Config Values
+[23:19:08:253] ItemForAura - Questhelper - Version 2.0 Loaded.
+[23:19:08:253] Falta el elemento raíz.
+[23:19:08:253] ItemForAura: Continuing with Default Config Values
+[23:19:08:844] Activity: Initializing Navigator
+[23:19:08:920] Activity: Initializing Blackspot Manager
+[23:19:08:922] Activity: Initializing Battlegrounds
+[23:19:08:923] Activity: Initializing Flight Paths
+[23:19:08:959] Activity: Initializing Routines
+[23:19:08:961] Building spell book
+[23:19:08:967] Spell book built
+[23:19:08:967] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[23:19:10:248] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[23:19:12:458] Activity: Initialization complete
+[23:19:12:458] Initialization complete.
+[23:19:12:493] Activity: Honorbuddy Startup Complete
+[23:19:12:500] Starting the bot!
+[23:19:12:526] This profile does not contain any profiles fitting the character!
+[23:19:12:526] Stop called!
+[23:19:13:577] Downloaded tilemap Azeroth
+[23:19:13:580] Changed tilemap to Azeroth, Tiled: True
+[23:19:13:593] Changing current profile to Empty Profile
+[23:19:13:599] Chose Singular v2 $Revision: 605 $ as your combat class!
+[23:19:13:600] [Singular] Starting Singular v2.0.0.0
+[23:19:13:600] [Singular] Determining talent spec.
+[23:19:13:778] [Singular-DEBUG] [Talents] Best Tree: 36
+[23:19:13:778] [Singular] Current spec is  Arcane Mage
+[23:19:13:780] [Singular-DEBUG] Creating Combat behavior.
+[23:19:13:785] [Singular] Building method list
+[23:19:13:788] [Singular] Added 377 methods
+[23:19:13:793] [Singular-DEBUG] CreateArcaneMageNormalCombat is a match!
+[23:19:13:793] [Singular]  Using CreateArcaneMageNormalCombat for Arcane Mage - Combat (Priority: 0)
+[23:19:13:890] [Singular-DEBUG] Creating Pull behavior.
+[23:19:13:892] [Singular-DEBUG] CreateArcaneMageNormalPull is a match!
+[23:19:13:892] [Singular]  Using CreateArcaneMageNormalPull for Arcane Mage - Pull (Priority: 0)
+[23:19:13:894] [Singular-DEBUG] Creating Rest behavior.
+[23:19:13:897] [Singular] Using default rest behavior.
+[23:19:13:898] [Singular-DEBUG] Creating CombatBuffs behavior.
+[23:19:13:901] [Singular-DEBUG] Creating Heal behavior.
+[23:19:13:904] [Singular-DEBUG] Creating PullBuffs behavior.
+[23:19:13:907] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[23:19:13:909] [Singular-DEBUG] CreateMageBuffs is a match!
+[23:19:13:909] [Singular]  Using CreateMageBuffs for Arcane Mage - PreCombatBuffs (Priority: 0)
+[23:19:13:912] [Singular] Behaviors created!
+[23:19:13:977] [Singular-DEBUG] Attached combat log
+[23:19:14:112] Cleared POI
+[23:19:14:112] Cleared POI - Reason Starting up
+[23:19:14:112] Cleared POI
+[23:19:14:315] Inserting DrN.Fox [Gossip] into the database!
+[23:19:14:344] Inserting Vainillo el Tryharder [Gossip] into the database!
+[23:19:16:708] Stopping the bot!
+[23:19:16:708] Stop called!
+[23:19:18:142] Activity: Honorbuddy Stopped
+[23:19:19:226] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Threading.WaitHandle.WaitOneNative(SafeWaitHandle waitHandle, UInt32 millisecondsTimeout, Boolean hasThreadAffinity, Boolean exitContext)
+   at System.Threading.WaitHandle.WaitOne(Int64 timeout, Boolean exitContext)
+   at System.Threading.WaitHandle.WaitOne(Int32 millisecondsTimeout, Boolean exitContext)
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.WoWObjects.WoWObject.GetObjectName()
+[23:19:19:231] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:19:19:232] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+   at Styx.Logic.Targeting.Pulse()
+[23:19:19:232] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[23:19:19:233] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()

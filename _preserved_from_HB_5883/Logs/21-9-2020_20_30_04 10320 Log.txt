@@ -1,0 +1,352 @@
+[20:30:04:731] Logging in...
+[20:30:05:587] Logged into CodeDeception local server
+[20:30:05:991] Attached to WoW with ID 13576
+[20:30:06:026] Honorbuddy v2.0.0.5883 started!
+[20:30:06:027] Using WoW with process ID 13576
+[20:30:06:027] Platform: Microsoft Windows NT 6.2.9200.0
+[20:30:06:027] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[20:30:06:029] Character is a level 4 Troll Mage
+[20:30:06:030] Current zone is Durotar
+[20:30:06:037] New bot added!: ArchaeologyBuddy
+[20:30:06:215] [Instancebuddy]: ----------------------------------------------------------------------
+[20:30:06:217] [Instancebuddy]: Currently supported tanking dungeons :
+[20:30:06:217] [Instancebuddy]: (This list will update itself automatically)
+[20:30:06:217] [Instancebuddy]: 
+[20:30:06:217] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[20:30:06:217] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[20:30:06:217] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[20:30:06:217] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[20:30:06:217] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[20:30:06:217] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[20:30:06:217] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[20:30:06:217] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[20:30:06:217] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[20:30:06:217] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[20:30:06:217] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[20:30:06:217] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[20:30:06:217] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[20:30:06:217] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[20:30:06:217] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[20:30:06:217] [Instancebuddy]: ----------------------------------------------------------------------
+[20:30:06:719] New bot added!: Instancebuddy
+[20:30:06:723] New bot added!: BGBuddy
+[20:30:06:750] New bot added!: Gatherbuddy2
+[20:30:06:752] New bot added!: Grind Bot
+[20:30:06:753] New bot added!: Questing
+[20:30:06:756] New bot added!: Mixed Mode
+[20:30:06:758] New bot added!: PartyBot
+[20:30:07:983] New bot added!: Combat Bot
+[20:30:07:983] New bot added!: ProfessionBuddy
+[20:30:07:993] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[20:30:07:993] KillBetweenHotspots: True
+[20:30:07:993] AdvancedSettingsMode: False
+[20:30:07:993] LogoutForInactivity: True
+[20:30:07:993] LogoutInactivityTimer: 10
+[20:30:07:993] LogoutInactivityUseForceQuit: False
+[20:30:07:993] ProfileDebuggingMode: False
+[20:30:07:993] FoodAmount: 0
+[20:30:07:993] DrinkAmount: 0
+[20:30:07:993] FormLocationX: -32008
+[20:30:07:993] FormLocationY: -32031
+[20:30:07:993] FormWidth: 396
+[20:30:07:993] FormHeight: 302
+[20:30:07:993] SelectedBotIndex: 4
+[20:30:07:993] UseFlightPaths: False
+[20:30:07:993] FindMountAutomatically: True
+[20:30:07:993] UseRandomMount: True
+[20:30:07:993] FoodName has no value yet!
+[20:30:07:993] DrinkName has no value yet!
+[20:30:07:993] MountName has no value yet!
+[20:30:07:993] FlyingMountName has no value yet!
+[20:30:07:993] LootMobs: True
+[20:30:07:993] SkinMobs: False
+[20:30:07:993] NinjaSkin: False
+[20:30:07:993] LootChests: True
+[20:30:07:993] HarvestMinerals: False
+[20:30:07:993] HarvestHerbs: False
+[20:30:07:993] UseMount: True
+[20:30:07:993] PullDistance: 45
+[20:30:07:993] LootRadius: 45
+[20:30:07:993] FindVendorsAutomatically: False
+[20:30:07:993] TrainNewSkills: False
+[20:30:07:993] LearnFlightPaths: True
+[20:30:07:993] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[20:30:07:993] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[20:30:07:993] MountDistance: 75
+[20:30:07:993] RessAtSpiritHealers: False
+[20:30:07:993] GroundMountFarmingMode: False
+[20:30:07:994] FoodAmount: 0
+[20:30:07:994] DrinkAmount: 0
+[20:30:07:994] FormLocationX: -32008
+[20:30:07:994] FormLocationY: -32031
+[20:30:07:994] SelectedBotIndex: 4
+[20:30:07:994] UseFlightPaths: False
+[20:30:07:994] FindMountAutomatically: True
+[20:30:07:994] UseRandomMount: True
+[20:30:07:994] FoodName has no value yet!
+[20:30:07:994] DrinkName has no value yet!
+[20:30:07:994] MountName has no value yet!
+[20:30:07:994] LootMobs: True
+[20:30:07:994] SkinMobs: False
+[20:30:07:994] NinjaSkin: False
+[20:30:07:994] LootChests: True
+[20:30:07:994] HarvestMinerals: False
+[20:30:07:994] HarvestHerbs: False
+[20:30:07:994] UseMount: True
+[20:30:07:994] PullDistance: 45
+[20:30:07:994] LootRadius: 45
+[20:30:07:994] FindVendorsAutomatically: False
+[20:30:07:994] TrainNewSkills: False
+[20:30:07:994] LearnFlightPaths: True
+[20:30:07:994] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[20:30:07:994] MountDistance: 75
+[20:30:07:994] RessAtSpiritHealers: False
+[20:30:07:994] Please wait a few seconds while Honorbuddy initializes.
+[20:30:07:994] Activity: Initializing.
+[20:30:07:995] Activity: Loading memory management & tables
+[20:30:08:007] Activity: Loading Spells
+[20:30:08:027] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[20:30:08:028] V: 2.0.0.5883
+[20:30:08:035] Activity: Initializing Spell Manager
+[20:30:08:046] Activity: Initializing Plugins
+[20:30:08:050] 
+[20:30:08:885] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[20:30:08:885] Ignore this exception
+[20:30:09:612] [WeigtSet] Selected weight set: Mage-Arcane
+[20:30:10:584] ItemForAura: Loading config file: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[20:30:10:588] Falta el elemento raíz.
+[20:30:10:588] ItemForAura: Continuing with Default Config Values
+[20:30:10:589] ItemForAura - Questhelper - Version 2.0 Loaded.
+[20:30:10:589] Falta el elemento raíz.
+[20:30:10:589] ItemForAura: Continuing with Default Config Values
+[20:30:10:939] Activity: Initializing Navigator
+[20:30:10:994] Activity: Initializing Blackspot Manager
+[20:30:11:030] Activity: Initializing Battlegrounds
+[20:30:11:031] Activity: Initializing Flight Paths
+[20:30:11:090] Activity: Initializing Routines
+[20:30:11:093] Building spell book
+[20:30:11:094] Spell book built
+[20:30:11:095] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[20:30:11:746] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[20:30:12:607] Activity: Initialization complete
+[20:30:12:607] Initialization complete.
+[20:30:12:608] Activity: Honorbuddy Startup Complete
+[20:30:12:628] Downloaded tilemap Kalimdor
+[20:30:12:631] Changed tilemap to Kalimdor, Tiled: True
+[20:30:12:707] Changing current profile to VoT 3-5
+[20:30:12:721] Starting the bot!
+[20:30:12:742] Changing current profile to VoT 3-5
+[20:30:12:761] Chose Singular v2 $Revision: 605 $ as your combat class!
+[20:30:12:762] [Singular] Starting Singular v2.0.0.0
+[20:30:12:762] [Singular] Determining talent spec.
+[20:30:12:829] [Singular] Current spec is  Lowbie
+[20:30:12:834] [Singular-DEBUG] Creating Combat behavior.
+[20:30:12:838] [Singular] Building method list
+[20:30:12:844] [Singular] Added 377 methods
+[20:30:12:848] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:30:12:849] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[20:30:12:862] [Singular-DEBUG] Creating Pull behavior.
+[20:30:12:865] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:30:12:865] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[20:30:12:866] [Singular-DEBUG] Creating Rest behavior.
+[20:30:12:868] [Singular] Using default rest behavior.
+[20:30:12:870] [Singular-DEBUG] Creating CombatBuffs behavior.
+[20:30:12:873] [Singular-DEBUG] Creating Heal behavior.
+[20:30:12:875] [Singular-DEBUG] Creating PullBuffs behavior.
+[20:30:12:878] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[20:30:12:880] [Singular-DEBUG] CreateMageBuffs is a match!
+[20:30:12:880] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[20:30:12:882] [Singular] Behaviors created!
+[20:30:12:928] [Singular-DEBUG] Attached combat log
+[20:30:13:096] Cleared POI
+[20:30:13:096] Cleared POI - Reason Starting up
+[20:30:13:096] Cleared POI
+[20:30:16:191] [Singular-DEBUG] Switched targets!
+[20:30:16:192] [Singular-DEBUG] Melee Distance: 5
+[20:30:16:192] [Singular-DEBUG] Health: 199
+[20:30:16:192] [Singular-DEBUG] Level: 11
+[20:30:16:258] Activity: Loading Tile/s
+[20:30:16:258] Loading Kalimdor_42_34
+[20:30:16:378] Updating repair cost for current equipped items. New value: [0g0s13c]
+[20:30:16:421] Changed POI to:Type: Kill, Name: Soratha
+[20:30:16:631] Activity: Moving towards Soratha
+[20:30:16:816] [Singular-DEBUG] Switched targets!
+[20:30:16:816] [Singular-DEBUG] Melee Distance: 5
+[20:30:16:816] [Singular-DEBUG] Health: 42
+[20:30:16:816] [Singular-DEBUG] Level: 1
+[20:30:18:459] [Singular] Casting Fireball on Diana Tiki
+[20:30:18:470] Spell_C::CastSpell(133, 0, 0xF13094960004B49A, 0) [1]
+[20:30:20:200] Spell_C::CastSpell(133, 0, 0xF13094960004B49A, 0) [2]
+[20:30:21:886] Spell_C::CastSpell(133, 0, 0xF13094960004B49A, 0) [3]
+[20:30:22:159] Spell_C::CastSpell(133, 0, 0xF13094960004B49A, 0) [4]
+[20:30:23:872] Spell_C::CastSpell(133, 0, 0xF13094960004B49A, 0) [5]
+[20:30:25:435] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Mage.Lowbie.<CreateLowbieMageCombat>b__3(Object ret) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Mage\Lowbie.cs:line 32
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[20:30:25:435] Cleared POI - Reason Exception in Root.Tick()
+[20:30:25:435] Cleared POI
+[20:30:25:680] Activity: Moving to hotspot
+[20:30:25:682] Activity: Downloading Mesh...
+[20:30:25:862] Downloaded Kalimdor_39_32
+[20:30:25:864] Activity: Moving to hotspot
+[20:30:25:864] Activity: Loading Tile/s
+[20:30:25:864] Loading Kalimdor_39_32
+[20:30:25:923] Loading Kalimdor_42_33
+[20:30:25:971] Loading Kalimdor_41_34
+[20:30:26:009] Loading Kalimdor_41_33
+[20:30:26:058] Loading Kalimdor_43_34
+[20:30:26:059] Loading Kalimdor_43_33
+[20:30:26:061] Loading Kalimdor_42_32
+[20:30:26:071] Loading Kalimdor_41_35
+[20:30:26:083] Loading Kalimdor_42_35
+[20:30:26:108] Loading Kalimdor_40_33
+[20:30:26:195] Loading Kalimdor_40_34
+[20:30:26:213] Loading Kalimdor_41_32
+[20:30:26:290] Loading Kalimdor_40_32
+[20:30:26:372] Activity: Downloading Mesh...
+[20:30:26:402] Downloaded Kalimdor_43_32
+[20:30:26:403] Activity: Loading Tile/s
+[20:30:26:403] Loading Kalimdor_43_32
+[20:30:26:414] Loading Kalimdor_39_33
+[20:30:26:495] Activity: Downloading Mesh...
+[20:30:26:516] Downloaded Kalimdor_43_35
+[20:30:26:519] Activity: Loading Tile/s
+[20:30:26:519] Loading Kalimdor_43_35
+[20:30:26:520] Loading Kalimdor_39_34
+[20:30:26:579] Activity: Downloading Mesh...
+[20:30:26:635] Downloaded Kalimdor_40_35
+[20:30:26:640] Activity: Loading Tile/s
+[20:30:26:640] Loading Kalimdor_40_35
+[20:30:26:649] Successfully generated path from {-1189.643, -5593.111, 12.27738} to {-467.7976, -4142.825, 51.02475} in 726 milliseconds
+[20:30:26:899] Activity: Moving to hotspot
+[20:30:30:215] [Singular-DEBUG] Switched targets!
+[20:30:30:215] [Singular-DEBUG] Melee Distance: 5
+[20:30:30:215] [Singular-DEBUG] Health: 42
+[20:30:30:215] [Singular-DEBUG] Level: 1
+[20:30:30:215] Changed POI to:Type: Kill, Name: Diana Tiki
+[20:30:30:595] [Singular] Casting Arcane Missiles on Diana Tiki
+[20:30:30:596] Spell_C::CastSpell(5143, 0, 0xF13094960004B4D8, 0) [6]
+[20:30:33:367] Spell_C::CastSpell(5143, 0, 0xF13094960004B4D8, 0) [7]
+[20:30:36:181] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Mage.Lowbie.<CreateLowbieMageCombat>b__3(Object ret) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Mage\Lowbie.cs:line 32
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[20:30:36:181] Cleared POI - Reason Exception in Root.Tick()
+[20:30:36:181] Cleared POI
+[20:30:41:874] [Singular-DEBUG] Switched targets!
+[20:30:41:874] [Singular-DEBUG] Melee Distance: 5
+[20:30:41:874] [Singular-DEBUG] Health: 42
+[20:30:41:874] [Singular-DEBUG] Level: 1
+[20:30:41:874] Changed POI to:Type: Kill, Name: Diana Tiki
+[20:30:42:309] Spell_C::CastSpell(5143, 0, 0xF13094960004B4E9, 0) [8]
+[20:30:43:394] Spell_C::CastSpell(5143, 0, 0xF13094960004B4E9, 0) [9]
+[20:30:44:194] Spell_C::CastSpell(5143, 0, 0xF13094960004B4E9, 0) [10]
+[20:30:46:880] [Singular] Casting Fireball on Diana Tiki
+[20:30:46:881] Spell_C::CastSpell(133, 0, 0xF13094960004B4E9, 0) [11]
+[20:30:48:448] Spell_C::CastSpell(133, 0, 0xF13094960004B4E9, 0) [12]
+[20:30:48:699] Spell_C::CastSpell(133, 0, 0xF13094960004B4E9, 0) [13]
+[20:30:50:351] Spell_C::CastSpell(133, 0, 0xF13094960004B4E9, 0) [14]
+[20:30:50:684] Spell_C::CastSpell(133, 0, 0xF13094960004B4E9, 0) [15]
+[20:30:52:210] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Mage.Lowbie.<CreateLowbieMageCombat>b__3(Object ret) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Mage\Lowbie.cs:line 32
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 249
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[20:30:52:210] Cleared POI - Reason Exception in Root.Tick()
+[20:30:52:210] Cleared POI
+[20:30:57:838] [Singular-DEBUG] Switched targets!
+[20:30:57:838] [Singular-DEBUG] Melee Distance: 5
+[20:30:57:838] [Singular-DEBUG] Health: 42
+[20:30:57:838] [Singular-DEBUG] Level: 1
+[20:30:57:838] Changed POI to:Type: Kill, Name: Diana Tiki
+[20:30:58:326] [Singular] Casting Arcane Missiles on Diana Tiki
+[20:30:58:327] Spell_C::CastSpell(5143, 0, 0xF13094960004B50B, 0) [16]
+[20:30:59:595] Spell_C::CastSpell(5143, 0, 0xF13094960004B50B, 0) [17]
+[20:31:00:863] Spell_C::CastSpell(5143, 0, 0xF13094960004B50B, 0) [18]
+[20:31:01:979] Spell_C::CastSpell(5143, 0, 0xF13094960004B50B, 0) [19]
+[20:31:04:813] Spell_C::CastSpell(5143, 0, 0xF13094960004B50B, 0) [20]
+[20:31:07:658] Spell_C::CastSpell(5143, 0, 0xF13094960004B50B, 0) [21]
+[20:31:08:397] Cleared POI - Reason No targets in target list - POI.Kill Sanity Checks
+[20:31:08:397] Cleared POI
+[20:31:10:826] Stop called!
+[20:31:11:346] Activity: Honorbuddy Stopped
+[20:31:12:387] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Threading.WaitHandle.WaitOneNative(SafeWaitHandle waitHandle, UInt32 millisecondsTimeout, Boolean hasThreadAffinity, Boolean exitContext)
+   at System.Threading.WaitHandle.WaitOne(Int64 timeout, Boolean exitContext)
+   at System.Threading.WaitHandle.WaitOne(Int32 millisecondsTimeout, Boolean exitContext)
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.WoWObjects.WoWObject.GetObjectName()
+[20:31:12:389] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[20:31:12:389] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+   at Styx.Logic.Targeting.Pulse()
+[20:31:12:390] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[20:31:12:390] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()

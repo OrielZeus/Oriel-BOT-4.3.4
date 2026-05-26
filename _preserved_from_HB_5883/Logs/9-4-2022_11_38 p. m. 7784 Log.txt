@@ -1,0 +1,986 @@
+[23:38:11:063] Logging in...
+[23:38:12:098] Logged into CodeDeception local server
+[23:38:12:508] Attached to WoW with ID 5132
+[23:38:12:561] Honorbuddy v2.0.0.5883 started!
+[23:38:12:561] Using WoW with process ID 5132
+[23:38:12:561] Platform: Microsoft Windows NT 6.2.9200.0
+[23:38:12:561] Executable Path: E:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[23:38:12:565] Character is a level 80 Troll Mage
+[23:38:12:566] Current zone is Orgrimmar
+[23:38:12:567] New bot added!: ArchaeologyBuddy
+[23:38:12:713] [Instancebuddy]: ----------------------------------------------------------------------
+[23:38:12:714] [Instancebuddy]: Currently supported tanking dungeons :
+[23:38:12:714] [Instancebuddy]: (This list will update itself automatically)
+[23:38:12:714] [Instancebuddy]: 
+[23:38:12:714] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[23:38:12:714] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[23:38:12:714] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[23:38:12:714] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[23:38:12:714] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[23:38:12:714] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[23:38:12:714] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[23:38:12:714] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[23:38:12:714] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[23:38:12:714] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[23:38:12:714] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[23:38:12:714] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[23:38:12:714] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[23:38:12:714] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[23:38:12:714] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[23:38:12:714] [Instancebuddy]: ----------------------------------------------------------------------
+[23:38:13:196] New bot added!: Instancebuddy
+[23:38:13:198] New bot added!: BGBuddy
+[23:38:13:216] New bot added!: Gatherbuddy2
+[23:38:13:218] New bot added!: Grind Bot
+[23:38:13:220] New bot added!: Questing
+[23:38:13:222] New bot added!: Mixed Mode
+[23:38:13:224] New bot added!: PartyBot
+[23:38:14:429] New bot added!: Combat Bot
+[23:38:14:429] New bot added!: ProfessionBuddy
+[23:38:14:440] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[23:38:14:440] KillBetweenHotspots: True
+[23:38:14:440] AdvancedSettingsMode: True
+[23:38:14:440] LogoutForInactivity: False
+[23:38:14:440] LogoutInactivityTimer: 10
+[23:38:14:440] LogoutInactivityUseForceQuit: False
+[23:38:14:440] ProfileDebuggingMode: False
+[23:38:14:440] FoodAmount: 0
+[23:38:14:440] DrinkAmount: 0
+[23:38:14:440] EnabledPlugins:
+[23:38:14:440]     AutoEquip2
+[23:38:14:440]     Bug Submitter
+[23:38:14:440]     Refreshment Detection
+[23:38:14:440]     Talented
+[23:38:14:440] FormLocationX: -32008
+[23:38:14:440] FormLocationY: -32031
+[23:38:14:440] FormWidth: 396
+[23:38:14:440] FormHeight: 302
+[23:38:14:440] SelectedBotIndex: 2
+[23:38:14:440] UseFlightPaths: False
+[23:38:14:440] FindMountAutomatically: True
+[23:38:14:440] UseRandomMount: True
+[23:38:14:440] FoodName: 43523
+[23:38:14:440] DrinkName: 43523
+[23:38:14:440] MountName: 23241
+[23:38:14:440] FlyingMountName has no value yet!
+[23:38:14:440] LootMobs: True
+[23:38:14:440] SkinMobs: False
+[23:38:14:440] NinjaSkin: False
+[23:38:14:440] LootChests: True
+[23:38:14:440] HarvestMinerals: False
+[23:38:14:440] HarvestHerbs: False
+[23:38:14:440] UseMount: True
+[23:38:14:440] PullDistance: 45
+[23:38:14:440] LootRadius: 45
+[23:38:14:440] FindVendorsAutomatically: False
+[23:38:14:440] TrainNewSkills: False
+[23:38:14:440] LearnFlightPaths: True
+[23:38:14:440] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[23:38:14:440] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[23:38:14:440] MountDistance: 75
+[23:38:14:440] RessAtSpiritHealers: False
+[23:38:14:440] GroundMountFarmingMode: False
+[23:38:14:440] FoodAmount: 0
+[23:38:14:440] DrinkAmount: 0
+[23:38:14:440] FormLocationX: -32008
+[23:38:14:440] FormLocationY: -32031
+[23:38:14:440] SelectedBotIndex: 2
+[23:38:14:440] UseFlightPaths: False
+[23:38:14:440] FindMountAutomatically: True
+[23:38:14:440] UseRandomMount: True
+[23:38:14:440] FoodName: 43523
+[23:38:14:440] DrinkName: 43523
+[23:38:14:440] MountName: 23241
+[23:38:14:440] LootMobs: True
+[23:38:14:440] SkinMobs: False
+[23:38:14:440] NinjaSkin: False
+[23:38:14:440] LootChests: True
+[23:38:14:440] HarvestMinerals: False
+[23:38:14:440] HarvestHerbs: False
+[23:38:14:440] UseMount: True
+[23:38:14:440] PullDistance: 45
+[23:38:14:440] LootRadius: 45
+[23:38:14:440] FindVendorsAutomatically: False
+[23:38:14:440] TrainNewSkills: False
+[23:38:14:440] LearnFlightPaths: True
+[23:38:14:440] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[23:38:14:440] MountDistance: 75
+[23:38:14:440] RessAtSpiritHealers: False
+[23:38:14:440] Please wait a few seconds while Honorbuddy initializes.
+[23:38:14:441] Activity: Initializing.
+[23:38:14:441] Activity: Loading memory management & tables
+[23:38:14:455] Activity: Loading Spells
+[23:38:14:484] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[23:38:14:484] V: 2.0.0.5883
+[23:38:14:489] Activity: Initializing Spell Manager
+[23:38:14:503] Activity: Initializing Plugins
+[23:38:14:508] 
+[23:38:15:380] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[23:38:15:380] Ignore this exception
+[23:38:16:178] [WeigtSet] Selected weight set: Mage-Frost
+[23:38:17:321] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[23:38:17:326] Falta el elemento raíz.
+[23:38:17:326] ItemForAura: Continuing with Default Config Values
+[23:38:17:326] ItemForAura - Questhelper - Version 2.0 Loaded.
+[23:38:17:327] Falta el elemento raíz.
+[23:38:17:327] ItemForAura: Continuing with Default Config Values
+[23:38:17:727] Activity: Initializing Navigator
+[23:38:17:788] Activity: Initializing Blackspot Manager
+[23:38:17:790] Activity: Initializing Battlegrounds
+[23:38:17:791] Activity: Initializing Flight Paths
+[23:38:17:821] Activity: Initializing Routines
+[23:38:17:824] Building spell book
+[23:38:17:829] Spell book built
+[23:38:17:829] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[23:38:18:732] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[23:38:19:608] Activity: Initialization complete
+[23:38:19:608] Initialization complete.
+[23:38:19:609] Activity: Honorbuddy Startup Complete
+[23:38:19:622] Starting the bot!
+[23:38:19:642] This profile does not contain any profiles fitting the character!
+[23:38:19:642] Stop called!
+[23:38:20:656] Downloaded tilemap Kalimdor
+[23:38:20:659] Changed tilemap to Kalimdor, Tiled: True
+[23:38:20:673] Changing current profile to Empty Profile
+[23:38:20:678] Chose Singular v2 $Revision: 605 $ as your combat class!
+[23:38:20:679] [Singular] Starting Singular v2.0.0.0
+[23:38:20:679] [Singular] Determining talent spec.
+[23:38:20:820] [Singular-DEBUG] [Talents] Best Tree: 31
+[23:38:20:820] [Singular] Current spec is  Frost Mage
+[23:38:20:822] [Singular-DEBUG] Creating Combat behavior.
+[23:38:20:826] [Singular] Building method list
+[23:38:20:830] [Singular] Added 377 methods
+[23:38:20:834] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[23:38:20:835] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[23:38:20:850] [Singular-DEBUG] Creating Pull behavior.
+[23:38:20:852] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[23:38:20:852] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[23:38:20:854] [Singular-DEBUG] Creating Rest behavior.
+[23:38:20:857] [Singular] Using default rest behavior.
+[23:38:20:859] [Singular-DEBUG] Creating CombatBuffs behavior.
+[23:38:20:861] [Singular-DEBUG] Creating Heal behavior.
+[23:38:20:864] [Singular-DEBUG] Creating PullBuffs behavior.
+[23:38:20:867] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[23:38:20:869] [Singular-DEBUG] CreateMageBuffs is a match!
+[23:38:20:869] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[23:38:20:871] [Singular] Behaviors created!
+[23:38:20:928] [Singular-DEBUG] Attached combat log
+[23:38:21:054] Cleared POI
+[23:38:21:054] Cleared POI - Reason Starting up
+[23:38:21:055] Cleared POI
+[23:38:23:813] [AutoEquip]: Equipping Waist "Cinturón sedamuerte" instead of "Fajín del Consorcio del vidente" - it scored 44748 while the old scored 5928
+[23:38:24:424] [Singular-DEBUG] Switched targets!
+[23:38:24:424] [Singular-DEBUG] Melee Distance: 3.5
+[23:38:24:424] [Singular-DEBUG] Health: 118473
+[23:38:24:424] [Singular-DEBUG] Level: 85
+[23:38:24:443] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[23:38:24:443] Cleared POI - Reason Exception in Root.Tick()
+[23:38:24:443] Cleared POI
+[23:38:24:677] [AutoEquip]: Equipping Wrist "Brazales sedamuerte" instead of "Ataduras de cóndor del hechicero" - it scored 37094 while the old scored 8932
+[23:38:25:344] [AutoEquip]: Equipping Feet "Botas sedamuerte" instead of "Bota del Consorcio del hechicero" - it scored 51702 while the old scored 6196
+[23:38:26:490] [AutoEquip]: Equipping Shoulder "Sobrehombros sedamuerte" instead of "Amito real del búho" - it scored 45160 while the old scored 1974
+[23:38:27:402] Eating Strudel de maná mágico
+[23:38:57:851] [Singular] Casting Ice Barrier on Myself
+[23:38:57:859] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [1]
+[23:39:45:427] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:39:58:205] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [2]
+[23:40:45:557] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:40:58:597] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [3]
+[23:41:47:479] [Singular-DEBUG] Switched targets!
+[23:41:47:479] [Singular-DEBUG] Melee Distance: 5
+[23:41:47:479] [Singular-DEBUG] Health: 2769
+[23:41:47:479] [Singular-DEBUG] Level: 50
+[23:42:10:129] [Singular-DEBUG] Switched targets!
+[23:42:10:129] [Singular-DEBUG] Melee Distance: 5
+[23:42:10:129] [Singular-DEBUG] Health: 223395
+[23:42:10:129] [Singular-DEBUG] Level: 82
+[23:43:30:587] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [4]
+[23:43:31:331] [Singular-DEBUG] Switched targets!
+[23:43:31:331] [Singular-DEBUG] Melee Distance: 5
+[23:43:31:331] [Singular-DEBUG] Health: 10684
+[23:43:31:331] [Singular-DEBUG] Level: 80
+[23:44:15:776] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:48:13:021] Not in game
+[23:48:14:445] Downloaded tilemap Azeroth
+[23:48:14:447] Changed tilemap to Azeroth, Tiled: True
+[23:48:14:452] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[23:48:14:452] Cleared POI - Reason Exception in Root.Tick()
+[23:48:14:452] Cleared POI
+[23:48:56:093] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:50:33:135] [Singular] Casting Ice Barrier on Myself
+[23:50:33:139] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [5]
+[23:50:33:338] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [6]
+[23:50:33:510] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [7]
+[23:50:33:684] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [8]
+[23:50:33:859] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [9]
+[23:50:34:035] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [10]
+[23:50:52:191] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [11]
+[23:50:52:425] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [12]
+[23:50:52:519] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:54:860] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [13]
+[23:50:54:980] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:55:144] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [14]
+[23:50:55:264] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:55:344] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [15]
+[23:50:55:454] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:55:544] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [16]
+[23:50:55:662] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:55:861] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [17]
+[23:50:55:958] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:56:060] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [18]
+[23:50:56:199] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:56:277] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [19]
+[23:50:56:386] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:56:510] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [20]
+[23:50:56:610] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:56:711] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [21]
+[23:50:56:815] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:56:894] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [22]
+[23:50:57:002] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:57:094] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [23]
+[23:50:57:206] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:57:293] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [24]
+[23:50:57:420] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:57:527] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [25]
+[23:50:57:636] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:57:746] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [26]
+[23:50:57:859] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:58:027] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [27]
+[23:50:58:146] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:58:227] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [28]
+[23:50:58:335] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:58:427] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [29]
+[23:50:58:538] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:58:627] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [30]
+[23:50:58:742] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:58:827] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [31]
+[23:50:58:947] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:59:027] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [32]
+[23:50:59:136] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:59:246] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [33]
+[23:50:59:343] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:59:444] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [34]
+[23:50:59:546] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:59:660] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [35]
+[23:50:59:780] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:50:59:860] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [36]
+[23:50:59:970] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:00:144] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [37]
+[23:51:00:256] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:00:360] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [38]
+[23:51:00:463] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:00:545] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [39]
+[23:51:00:652] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:00:744] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [40]
+[23:51:00:860] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:00:960] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [41]
+[23:51:01:081] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:01:160] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [42]
+[23:51:01:282] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:01:377] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [43]
+[23:51:01:494] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:01:577] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [44]
+[23:51:01:698] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:01:777] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [45]
+[23:51:01:889] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:01:981] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [46]
+[23:51:02:091] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:51:26:312] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:51:29:346] [Singular-DEBUG] Switched targets!
+[23:51:29:346] [Singular-DEBUG] Melee Distance: 5
+[23:51:29:346] [Singular-DEBUG] Health: 30951
+[23:51:29:346] [Singular-DEBUG] Level: 80
+[23:51:36:334] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:52:02:337] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [47]
+[23:52:06:381] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:52:14:504] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:52:36:461] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:52:36:475] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:52:54:673] [Singular-DEBUG] Switched targets!
+[23:52:54:674] [Singular-DEBUG] Melee Distance: 5
+[23:52:54:674] [Singular-DEBUG] Health: 30951
+[23:52:54:674] [Singular-DEBUG] Level: 80
+[23:53:02:723] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [48]
+[23:53:12:403] [Singular-DEBUG] Switched targets!
+[23:53:12:403] [Singular-DEBUG] Melee Distance: 5
+[23:53:12:403] [Singular-DEBUG] Health: 61902
+[23:53:12:403] [Singular-DEBUG] Level: 80
+[23:53:18:819] [Singular-DEBUG] Switched targets!
+[23:53:18:819] [Singular-DEBUG] Melee Distance: 5
+[23:53:18:819] [Singular-DEBUG] Health: 61902
+[23:53:18:819] [Singular-DEBUG] Level: 80
+[23:53:26:569] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:53:28:094] [Singular-DEBUG] Switched targets!
+[23:53:28:094] [Singular-DEBUG] Melee Distance: 5
+[23:53:28:094] [Singular-DEBUG] Health: 61902
+[23:53:28:094] [Singular-DEBUG] Level: 80
+[23:53:32:886] [Singular-DEBUG] Switched targets!
+[23:53:32:886] [Singular-DEBUG] Melee Distance: 5
+[23:53:32:886] [Singular-DEBUG] Health: 61902
+[23:53:32:886] [Singular-DEBUG] Level: 80
+[23:53:40:419] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:53:51:720] Spell_C::CastSpell(31687, 0, 0xF130A2C8000F804A, 0) [49]
+[23:53:51:828] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:53:51:925] Spell_C::CastSpell(31687, 0, 0xF130A2C8000F804A, 0) [50]
+[23:53:52:030] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:53:52:128] Spell_C::CastSpell(31687, 0, 0xF130A2C8000F804A, 0) [51]
+[23:53:52:236] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:53:56:572] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:53:56:584] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:53:59:050] [Singular-DEBUG] Switched targets!
+[23:53:59:050] [Singular-DEBUG] Melee Distance: 5
+[23:53:59:050] [Singular-DEBUG] Health: 61902
+[23:53:59:050] [Singular-DEBUG] Level: 80
+[23:53:59:139] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:54:03:131] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [52]
+[23:54:03:240] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:54:06:977] [Singular-DEBUG] Switched targets!
+[23:54:06:977] [Singular-DEBUG] Melee Distance: 5
+[23:54:06:977] [Singular-DEBUG] Health: 61902
+[23:54:06:977] [Singular-DEBUG] Level: 80
+[23:54:07:069] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:54:26:348] [Singular-DEBUG] Switched targets!
+[23:54:26:348] [Singular-DEBUG] Melee Distance: 5
+[23:54:26:348] [Singular-DEBUG] Health: 30951
+[23:54:26:348] [Singular-DEBUG] Level: 80
+[23:54:26:431] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:54:35:202] [Singular-DEBUG] Switched targets!
+[23:54:35:202] [Singular-DEBUG] Melee Distance: 5
+[23:54:35:202] [Singular-DEBUG] Health: 61902
+[23:54:35:203] [Singular-DEBUG] Level: 80
+[23:54:35:291] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:54:50:957] [Singular-DEBUG] Switched targets!
+[23:54:50:957] [Singular-DEBUG] Melee Distance: 5
+[23:54:50:957] [Singular-DEBUG] Health: 30951
+[23:54:50:957] [Singular-DEBUG] Level: 80
+[23:54:51:054] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[23:54:56:147] [Singular] [Pet] Casting Attack
+[23:54:56:236] [Singular] [Pet] Casting Freeze
+[23:54:57:361] [Singular] Casting Deep Freeze on Arácnido Doblegarra
+[23:54:57:365] Spell_C::CastSpell(44572, 0, 0xF1309EED000551D1, 0) [53]
+[23:54:58:426] [Singular] Casting Ice Lance on Arácnido Doblegarra
+[23:54:58:430] Spell_C::CastSpell(30455, 0, 0xF1309EED000551D1, 0) [54]
+[23:54:58:765] Spell_C::CastSpell(30455, 0, 0xF1309EED000551D1, 0) [55]
+[23:54:59:725] [Singular] Casting Frostbolt on Arácnido Doblegarra
+[23:54:59:729] Spell_C::CastSpell(116, 0, 0xF1309EED000551D1, 0) [56]
+[23:55:00:150] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:00:154] Spell_C::CastSpell(5143, 0, 0xF1309EED000551D1, 0) [57]
+[23:55:02:702] Spell_C::CastSpell(5143, 0, 0xF1309EED000551D1, 0) [58]
+[23:55:05:206] Spell_C::CastSpell(5143, 0, 0xF1309EED000551D1, 0) [59]
+[23:55:07:674] [Singular] Casting Frost Nova on Myself
+[23:55:07:678] Spell_C::CastSpell(122, 0, 0x39C868, 0) [60]
+[23:55:09:342] [Singular] Casting Blink on Myself
+[23:55:09:346] Spell_C::CastSpell(1953, 0, 0x39C868, 0) [61]
+[23:55:09:552] Activity: Downloading Mesh...
+[23:55:09:642] Downloaded Azeroth_24_40
+[23:55:09:647] Activity: Honorbuddy Startup Complete
+[23:55:09:648] Activity: Loading Tile/s
+[23:55:09:648] Loading Azeroth_24_40
+[23:55:10:316] [Singular] Casting Mage Ward on Myself
+[23:55:10:320] Spell_C::CastSpell(543, 0, 0x39C868, 0) [62]
+[23:55:10:582] Spell_C::CastSpell(543, 0, 0x39C868, 0) [63]
+[23:55:10:931] [Singular] Casting Polymorph on Arácnido Doblegarra
+[23:55:10:935] Spell_C::CastSpell(118, 0, 0xF1309EED000551C9, 0) [64]
+[23:55:12:905] [Singular] Casting Mage Ward on Myself
+[23:55:12:909] Spell_C::CastSpell(543, 0, 0x39C868, 0) [65]
+[23:55:13:142] Spell_C::CastSpell(543, 0, 0x39C868, 0) [66]
+[23:55:14:123] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:14:127] Spell_C::CastSpell(5143, 0, 0xF1309EED000551D1, 0) [67]
+[23:55:14:965] [Singular] Casting Mana Shield on Myself
+[23:55:14:970] Spell_C::CastSpell(1463, 0, 0x39C868, 0) [68]
+[23:55:15:924] [Singular] Casting Frostbolt on Arácnido Doblegarra
+[23:55:15:928] Spell_C::CastSpell(116, 0, 0xF1309EED000551D1, 0) [69]
+[23:55:16:255] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:16:259] Spell_C::CastSpell(5143, 0, 0xF1309EED000551D1, 0) [70]
+[23:55:18:832] Spell_C::CastSpell(5143, 0, 0xF1309EED000551D1, 0) [71]
+[23:55:21:356] System.NullReferenceException: Object reference not set to an instance of an object.
+   at Singular.ClassSpecific.Mage.Frost.<CreateFrostMageNormalCombat>b__10(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\ClassSpecific\Mage\Frost.cs:line 87
+   at Singular.Helpers.Pet.<>c__DisplayClass1e.<CreateCastPetActionOnLocation>b__1b(Object ret) in e:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Pet.cs:line 119
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[23:55:21:356] Cleared POI - Reason Exception in Root.Tick()
+[23:55:21:356] Cleared POI
+[23:55:21:538] [Singular] Currect target is invalid. Switching to Arácnido Doblegarra!
+[23:55:21:861] [Singular-DEBUG] Switched targets!
+[23:55:21:861] [Singular-DEBUG] Melee Distance: 5
+[23:55:21:861] [Singular-DEBUG] Health: 30951
+[23:55:21:861] [Singular-DEBUG] Level: 80
+[23:55:22:074] [Singular] [Pet] Casting Attack
+[23:55:22:209] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:22:213] Spell_C::CastSpell(5143, 0, 0xF1309EED000551C9, 0) [72]
+[23:55:23:274] [Singular] [Pet] Casting Freeze
+[23:55:23:978] [Singular] Casting Ice Lance on Arácnido Doblegarra
+[23:55:23:982] Spell_C::CastSpell(30455, 0, 0xF1309EED000551C9, 0) [73]
+[23:55:25:019] Spell_C::CastSpell(30455, 0, 0xF1309EED000551C9, 0) [74]
+[23:55:25:402] Spell_C::CastSpell(30455, 0, 0xF1309EED000551C9, 0) [75]
+[23:55:26:489] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:26:493] Spell_C::CastSpell(5143, 0, 0xF1309EED000551C9, 0) [76]
+[23:55:27:304] [Singular] Casting Mana Shield on Myself
+[23:55:27:309] Spell_C::CastSpell(1463, 0, 0x39C868, 0) [77]
+[23:55:28:267] [Singular] Casting Frost Nova on Myself
+[23:55:28:271] Spell_C::CastSpell(122, 0, 0x39C868, 0) [78]
+[23:55:28:564] Spell_C::CastSpell(122, 0, 0x39C868, 0) [79]
+[23:55:28:858] Spell_C::CastSpell(122, 0, 0x39C868, 0) [80]
+[23:55:29:410] [Singular] Using mana gem
+[23:55:29:820] [Singular] Casting Frostbolt on Arácnido Doblegarra
+[23:55:29:824] Spell_C::CastSpell(116, 0, 0xF1309EED000551C9, 0) [81]
+[23:55:30:099] [Singular] Casting Blink on Myself
+[23:55:30:103] Spell_C::CastSpell(1953, 0, 0x39C868, 0) [82]
+[23:55:30:407] [Singular] Casting Deep Freeze on Arácnido Doblegarra
+[23:55:30:411] Spell_C::CastSpell(44572, 0, 0xF1309EED000551C9, 0) [83]
+[23:55:31:415] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:31:419] Spell_C::CastSpell(5143, 0, 0xF1309EED000551C9, 0) [84]
+[23:55:32:213] [Singular] Casting Blink on Myself
+[23:55:32:217] Spell_C::CastSpell(1953, 0, 0x39C868, 0) [85]
+[23:55:32:757] Could not generate path from {-4581.86, 3981.431, -82.36272} to {-4579.764, 3970.787, -88.37036} (time used: 2 milliseconds) @ FindEndPoly
+[23:55:33:202] Could not generate path from {-4581.86, 3981.431, -82.36272} to {-4579.764, 3970.787, -88.37036} (time used: 0 milliseconds) @ FindEndPoly
+[23:55:35:363] Could not generate path from {-4581.008, 3981.156, -82.01557} to {-4579.764, 3970.787, -88.37036} (time used: 0 milliseconds) @ FindEndPoly
+[23:55:35:692] [Singular] Casting Arcane Missiles on Arácnido Doblegarra
+[23:55:35:697] Spell_C::CastSpell(5143, 0, 0xF1309EED000551C9, 0) [86]
+[23:55:38:107] [Singular] Casting Ice Block on Myself
+[23:55:38:111] Spell_C::CastSpell(45438, 0, 0x39C868, 0) [87]
+[23:55:42:951] [Singular] Casting Mana Shield on Myself
+[23:55:42:956] Spell_C::CastSpell(1463, 0, 0x39C868, 0) [88]
+[23:55:44:084] [Singular] Casting Mage Ward on Myself
+[23:55:44:088] Spell_C::CastSpell(543, 0, 0x39C868, 0) [89]
+[23:55:44:363] Spell_C::CastSpell(543, 0, 0x39C868, 0) [90]
+[23:55:45:512] [Singular] Casting Frostbolt on Arácnido Doblegarra
+[23:55:45:516] Spell_C::CastSpell(116, 0, 0xF1309EED000551C9, 0) [91]
+[23:55:45:860] Spell_C::CastSpell(116, 0, 0xF1309EED000551C9, 0) [92]
+[23:55:47:195] Spell_C::CastSpell(116, 0, 0xF1309EED000551C9, 0) [93]
+[23:55:49:509] [Singular] [Pet] Casting Freeze
+[23:55:50:464] Cleared POI - Reason Player Died
+[23:55:50:464] Cleared POI
+[23:56:12:485] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[23:56:19:323] Eating Strudel de maná mágico
+[23:56:20:045] [Singular] We have no food/drink. Waiting to recover our health/mana back
+[23:56:24:492] Eating Strudel de maná mágico
+[23:56:26:713] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en e:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:56:54:906] [Singular] Casting Arcane Brilliance on Myself
+[23:56:54:910] Spell_C::CastSpell(1459, 0, 0x39C868, 0) [94]
+[23:56:56:057] [Singular] Casting Ice Barrier on Myself
+[23:56:56:061] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [95]
+[23:56:56:471] Spell_C::CastSpell(11426, 0, 0x39C868, 0) [96]
+[23:56:57:443] [Singular] Casting Molten Armor on Myself
+[23:56:57:447] Spell_C::CastSpell(30482, 0, 0x39C868, 0) [97]
+[23:56:57:651] Spell_C::CastSpell(30482, 0, 0x39C868, 0) [98]
+[23:56:58:119] Spell_C::CastSpell(30482, 0, 0x39C868, 0) [99]
+[23:56:59:071] Spell_C::CastSpell(31687, 0, 0x0, 0) [100]
+[23:56:59:304] Spell_C::CastSpell(31687, 0, 0x0, 0) [101]
+[23:56:59:689] Spell_C::CastSpell(31687, 0, 0x0, 0) [102]
+[23:57:08:570] [Singular] Mob is evading. Blacklisting it!
+[23:57:08:570] Cleared POI - Reason Blacklisting evading mob
+[23:57:08:570] Cleared POI
+[23:57:11:246] Stop called!
+[23:57:11:271] Not in game
+[23:57:12:080] Wow exited, Honorbuddy stopped!
+[23:57:12:080] Not in game
+[23:57:21:238] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()

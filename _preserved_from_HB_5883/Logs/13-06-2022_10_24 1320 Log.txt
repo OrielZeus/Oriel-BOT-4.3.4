@@ -1,0 +1,178 @@
+[10:24:55:073] Logging in...
+[10:24:57:063] Logged into CodeDeception local server
+[10:24:58:081] Attached to WoW with ID 8880
+[10:24:58:334] Honorbuddy v2.0.0.5883 started!
+[10:24:58:334] Using WoW with process ID 8880
+[10:24:58:334] Platform: Microsoft Windows NT 6.2.9200.0
+[10:24:58:334] Executable Path: D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[10:24:58:336] Character is a level 83 Troll Mage
+[10:24:58:337] Current zone is Infralar
+[10:24:58:340] New bot added!: ArchaeologyBuddy
+[10:24:58:526] [Instancebuddy]: ----------------------------------------------------------------------
+[10:24:58:527] [Instancebuddy]: Currently supported tanking dungeons :
+[10:24:58:527] [Instancebuddy]: (This list will update itself automatically)
+[10:24:58:527] [Instancebuddy]: 
+[10:24:58:527] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[10:24:58:527] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[10:24:58:527] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[10:24:58:527] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[10:24:58:527] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[10:24:58:527] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[10:24:58:527] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[10:24:58:527] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[10:24:58:527] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[10:24:58:527] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[10:24:58:527] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[10:24:58:527] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[10:24:58:527] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[10:24:58:527] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[10:24:58:527] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[10:24:58:527] [Instancebuddy]: ----------------------------------------------------------------------
+[10:24:59:010] New bot added!: Instancebuddy
+[10:24:59:015] New bot added!: BGBuddy
+[10:24:59:049] New bot added!: Gatherbuddy2
+[10:24:59:054] New bot added!: Grind Bot
+[10:24:59:056] New bot added!: Questing
+[10:24:59:058] New bot added!: Mixed Mode
+[10:24:59:062] New bot added!: PartyBot
+[10:25:02:763] New bot added!: Combat Bot
+[10:25:02:763] New bot added!: ProfessionBuddy
+[10:25:02:774] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[10:25:02:774] KillBetweenHotspots: True
+[10:25:02:774] AdvancedSettingsMode: True
+[10:25:02:774] LogoutForInactivity: True
+[10:25:02:774] LogoutInactivityTimer: 10
+[10:25:02:774] LogoutInactivityUseForceQuit: False
+[10:25:02:774] ProfileDebuggingMode: False
+[10:25:02:774] FoodAmount: 0
+[10:25:02:774] DrinkAmount: 0
+[10:25:02:774] EnabledPlugins:
+[10:25:02:774]     AutoEquip2
+[10:25:02:774]     Bug Submitter
+[10:25:02:774]     Refreshment Detection
+[10:25:02:774]     Talented
+[10:25:02:774] FormLocationX: -32008
+[10:25:02:774] FormLocationY: -32031
+[10:25:02:774] FormWidth: 396
+[10:25:02:774] FormHeight: 302
+[10:25:02:774] SelectedBotIndex: 2
+[10:25:02:774] UseFlightPaths: False
+[10:25:02:774] FindMountAutomatically: True
+[10:25:02:774] UseRandomMount: True
+[10:25:02:774] FoodName: 43523
+[10:25:02:774] DrinkName: 43523
+[10:25:02:774] MountName: 23241
+[10:25:02:774] FlyingMountName has no value yet!
+[10:25:02:774] LootMobs: True
+[10:25:02:774] SkinMobs: False
+[10:25:02:774] NinjaSkin: False
+[10:25:02:774] LootChests: True
+[10:25:02:774] HarvestMinerals: False
+[10:25:02:774] HarvestHerbs: False
+[10:25:02:774] UseMount: True
+[10:25:02:774] PullDistance: 45
+[10:25:02:774] LootRadius: 45
+[10:25:02:774] FindVendorsAutomatically: False
+[10:25:02:774] TrainNewSkills: False
+[10:25:02:774] LearnFlightPaths: True
+[10:25:02:774] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[10:25:02:775] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[10:25:02:775] MountDistance: 75
+[10:25:02:775] RessAtSpiritHealers: False
+[10:25:02:775] GroundMountFarmingMode: False
+[10:25:02:775] FoodAmount: 0
+[10:25:02:775] DrinkAmount: 0
+[10:25:02:775] FormLocationX: -32008
+[10:25:02:775] FormLocationY: -32031
+[10:25:02:775] SelectedBotIndex: 2
+[10:25:02:775] UseFlightPaths: False
+[10:25:02:775] FindMountAutomatically: True
+[10:25:02:775] UseRandomMount: True
+[10:25:02:775] FoodName: 43523
+[10:25:02:775] DrinkName: 43523
+[10:25:02:775] MountName: 23241
+[10:25:02:775] LootMobs: True
+[10:25:02:775] SkinMobs: False
+[10:25:02:775] NinjaSkin: False
+[10:25:02:775] LootChests: True
+[10:25:02:775] HarvestMinerals: False
+[10:25:02:775] HarvestHerbs: False
+[10:25:02:775] UseMount: True
+[10:25:02:775] PullDistance: 45
+[10:25:02:775] LootRadius: 45
+[10:25:02:775] FindVendorsAutomatically: False
+[10:25:02:775] TrainNewSkills: False
+[10:25:02:775] LearnFlightPaths: True
+[10:25:02:775] LastUsedPath: D:\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\BC 58-70\[H] BC 58-68 [Kick] Right.xml
+[10:25:02:775] MountDistance: 75
+[10:25:02:775] RessAtSpiritHealers: False
+[10:25:02:775] Please wait a few seconds while Honorbuddy initializes.
+[10:25:02:775] Activity: Initializing.
+[10:25:02:776] Activity: Loading memory management & tables
+[10:25:02:787] Activity: Loading Spells
+[10:25:02:817] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[10:25:02:818] V: 2.0.0.5883
+[10:25:02:824] Activity: Initializing Spell Manager
+[10:25:02:839] Activity: Initializing Plugins
+[10:25:03:009] 
+[10:25:03:910] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[10:25:03:910] Ignore this exception
+[10:25:04:747] [WeigtSet] Selected weight set: Mage-Frost
+[10:25:06:631] ItemForAura: Loading config file: D:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[10:25:06:660] Falta el elemento raíz.
+[10:25:06:660] ItemForAura: Continuing with Default Config Values
+[10:25:06:661] ItemForAura - Questhelper - Version 2.0 Loaded.
+[10:25:06:661] Falta el elemento raíz.
+[10:25:06:661] ItemForAura: Continuing with Default Config Values
+[10:25:07:087] Activity: Initializing Navigator
+[10:25:07:149] Activity: Initializing Blackspot Manager
+[10:25:07:151] Activity: Initializing Battlegrounds
+[10:25:07:152] Activity: Initializing Flight Paths
+[10:25:07:156] Activity: Initializing Routines
+[10:25:07:159] Building spell book
+[10:25:07:164] Spell book built
+[10:25:07:164] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[10:25:08:306] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[10:25:09:879] Activity: Initialization complete
+[10:25:09:879] Initialization complete.
+[10:25:09:880] Activity: Honorbuddy Startup Complete
+[10:25:10:126] Starting the bot!
+[10:25:10:177] Downloaded tilemap Deephome
+[10:25:10:181] Changed tilemap to Deephome, Tiled: True
+[10:25:10:240] This profile does not contain any profiles fitting the character!
+[10:25:10:240] Stop called!
+[10:25:11:254] Changing current profile to Empty Profile
+[10:25:11:264] Chose Singular v2 $Revision: 605 $ as your combat class!
+[10:25:11:265] [Singular] Starting Singular v2.0.0.0
+[10:25:11:265] [Singular] Determining talent spec.
+[10:25:11:423] [Singular-DEBUG] [Talents] Best Tree: 31
+[10:25:11:424] [Singular] Current spec is  Frost Mage
+[10:25:11:426] [Singular-DEBUG] Creating Combat behavior.
+[10:25:11:429] [Singular] Building method list
+[10:25:11:432] [Singular] Added 377 methods
+[10:25:11:436] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[10:25:11:436] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[10:25:11:454] [Singular-DEBUG] Creating Pull behavior.
+[10:25:11:456] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[10:25:11:456] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[10:25:11:457] [Singular-DEBUG] Creating Rest behavior.
+[10:25:11:459] [Singular] Using default rest behavior.
+[10:25:11:461] [Singular-DEBUG] Creating CombatBuffs behavior.
+[10:25:11:464] [Singular-DEBUG] Creating Heal behavior.
+[10:25:11:467] [Singular-DEBUG] Creating PullBuffs behavior.
+[10:25:11:469] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[10:25:11:471] [Singular-DEBUG] CreateMageBuffs is a match!
+[10:25:11:471] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[10:25:11:474] [Singular] Behaviors created!
+[10:25:11:544] [Singular-DEBUG] Attached combat log
+[10:25:11:679] Cleared POI
+[10:25:11:680] Cleared POI - Reason Starting up
+[10:25:11:681] Cleared POI
+[10:25:13:409] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[10:25:13:409] Cleared POI - Reason Exception in Root.Tick()
+[10:25:13:409] Cleared POI
+[10:25:13:622] Stopping the bot!
+[10:25:13:622] Stop called!
+[10:25:13:634] Activity: Honorbuddy Stopped

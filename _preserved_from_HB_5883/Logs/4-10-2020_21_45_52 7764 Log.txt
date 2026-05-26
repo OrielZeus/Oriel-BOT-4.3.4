@@ -1,0 +1,2005 @@
+[21:45:52:628] Logging in...
+[21:45:53:478] Logged into CodeDeception local server
+[21:45:53:902] Attached to WoW with ID 2544
+[21:45:53:979] Honorbuddy v2.0.0.5883 started!
+[21:45:53:980] Using WoW with process ID 2544
+[21:45:53:980] Platform: Microsoft Windows NT 6.2.9200.0
+[21:45:53:980] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[21:45:53:982] Character is a level 34 Troll Mage
+[21:45:53:983] Current zone is Los Baldíos del Sur
+[21:45:53:990] New bot added!: ArchaeologyBuddy
+[21:45:54:164] [Instancebuddy]: ----------------------------------------------------------------------
+[21:45:54:165] [Instancebuddy]: Currently supported tanking dungeons :
+[21:45:54:165] [Instancebuddy]: (This list will update itself automatically)
+[21:45:54:165] [Instancebuddy]: 
+[21:45:54:165] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[21:45:54:165] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[21:45:54:165] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[21:45:54:165] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[21:45:54:165] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[21:45:54:165] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[21:45:54:165] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[21:45:54:165] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[21:45:54:165] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[21:45:54:165] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[21:45:54:165] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[21:45:54:165] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[21:45:54:165] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[21:45:54:165] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[21:45:54:165] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[21:45:54:165] [Instancebuddy]: ----------------------------------------------------------------------
+[21:45:54:666] New bot added!: Instancebuddy
+[21:45:54:671] New bot added!: BGBuddy
+[21:45:54:706] New bot added!: Gatherbuddy2
+[21:45:54:709] New bot added!: Grind Bot
+[21:45:54:713] New bot added!: Questing
+[21:45:54:718] New bot added!: Mixed Mode
+[21:45:54:722] New bot added!: PartyBot
+[21:45:57:660] New bot added!: Combat Bot
+[21:45:57:660] New bot added!: ProfessionBuddy
+[21:45:57:671] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[21:45:57:671] KillBetweenHotspots: True
+[21:45:57:671] AdvancedSettingsMode: False
+[21:45:57:671] LogoutForInactivity: True
+[21:45:57:671] LogoutInactivityTimer: 10
+[21:45:57:671] LogoutInactivityUseForceQuit: False
+[21:45:57:671] ProfileDebuggingMode: False
+[21:45:57:671] FoodAmount: 0
+[21:45:57:671] DrinkAmount: 0
+[21:45:57:671] EnabledPlugins:
+[21:45:57:671]     AutoEquip2
+[21:45:57:671]     Refreshment Detection
+[21:45:57:671] FormLocationX: -32008
+[21:45:57:671] FormLocationY: -32031
+[21:45:57:671] FormWidth: 396
+[21:45:57:671] FormHeight: 302
+[21:45:57:671] SelectedBotIndex: 4
+[21:45:57:671] UseFlightPaths: False
+[21:45:57:671] FindMountAutomatically: True
+[21:45:57:671] UseRandomMount: True
+[21:45:57:671] FoodName: 4539
+[21:45:57:671] DrinkName: 1708
+[21:45:57:671] MountName has no value yet!
+[21:45:57:671] FlyingMountName has no value yet!
+[21:45:57:671] LootMobs: True
+[21:45:57:671] SkinMobs: False
+[21:45:57:671] NinjaSkin: False
+[21:45:57:671] LootChests: True
+[21:45:57:671] HarvestMinerals: False
+[21:45:57:671] HarvestHerbs: False
+[21:45:57:671] UseMount: True
+[21:45:57:671] PullDistance: 45
+[21:45:57:671] LootRadius: 45
+[21:45:57:671] FindVendorsAutomatically: False
+[21:45:57:671] TrainNewSkills: False
+[21:45:57:671] LearnFlightPaths: True
+[21:45:57:671] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[21:45:57:671] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[21:45:57:671] MountDistance: 75
+[21:45:57:671] RessAtSpiritHealers: False
+[21:45:57:671] GroundMountFarmingMode: False
+[21:45:57:671] FoodAmount: 0
+[21:45:57:671] DrinkAmount: 0
+[21:45:57:671] FormLocationX: -32008
+[21:45:57:671] FormLocationY: -32031
+[21:45:57:671] SelectedBotIndex: 4
+[21:45:57:671] UseFlightPaths: False
+[21:45:57:671] FindMountAutomatically: True
+[21:45:57:671] UseRandomMount: True
+[21:45:57:671] FoodName: 4539
+[21:45:57:671] DrinkName: 1708
+[21:45:57:671] MountName has no value yet!
+[21:45:57:671] LootMobs: True
+[21:45:57:671] SkinMobs: False
+[21:45:57:671] NinjaSkin: False
+[21:45:57:671] LootChests: True
+[21:45:57:671] HarvestMinerals: False
+[21:45:57:671] HarvestHerbs: False
+[21:45:57:671] UseMount: True
+[21:45:57:671] PullDistance: 45
+[21:45:57:671] LootRadius: 45
+[21:45:57:671] FindVendorsAutomatically: False
+[21:45:57:671] TrainNewSkills: False
+[21:45:57:671] LearnFlightPaths: True
+[21:45:57:671] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Grinding Profile Pack\Classic 1-60\Horde Beta\[H] 1-60 Orc BottomK [Kick].xml
+[21:45:57:671] MountDistance: 75
+[21:45:57:671] RessAtSpiritHealers: False
+[21:45:57:672] Please wait a few seconds while Honorbuddy initializes.
+[21:45:57:672] Activity: Initializing.
+[21:45:57:673] Activity: Loading memory management & tables
+[21:45:57:685] Activity: Loading Spells
+[21:45:57:756] Activity: Initializing Spell Manager
+[21:45:57:763] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[21:45:57:763] V: 2.0.0.5883
+[21:45:57:787] Activity: Initializing Plugins
+[21:45:57:825] 
+[21:45:58:847] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[21:45:58:847] Ignore this exception
+[21:45:59:683] [WeigtSet] Selected weight set: Mage-Frost
+[21:46:00:939] ItemForAura: Loading config file: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[21:46:00:962] Falta el elemento raíz.
+[21:46:00:962] ItemForAura: Continuing with Default Config Values
+[21:46:00:962] ItemForAura - Questhelper - Version 2.0 Loaded.
+[21:46:00:963] Falta el elemento raíz.
+[21:46:00:963] ItemForAura: Continuing with Default Config Values
+[21:46:01:451] Activity: Initializing Navigator
+[21:46:01:505] Activity: Initializing Blackspot Manager
+[21:46:01:507] Activity: Initializing Battlegrounds
+[21:46:01:507] Activity: Initializing Flight Paths
+[21:46:01:524] Activity: Initializing Routines
+[21:46:01:526] Building spell book
+[21:46:01:529] Spell book built
+[21:46:01:529] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[21:46:02:270] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[21:46:04:015] Activity: Initialization complete
+[21:46:04:016] Initialization complete.
+[21:46:04:017] Activity: Honorbuddy Startup Complete
+[21:46:04:068] Downloaded tilemap Kalimdor
+[21:46:04:074] Changed tilemap to Kalimdor, Tiled: True
+[21:46:04:194] Changing current profile to SE S-Barrens 34-36
+[21:46:04:210] Starting the bot!
+[21:46:04:244] Changing current profile to SE S-Barrens 34-36
+[21:46:04:265] Chose Singular v2 $Revision: 605 $ as your combat class!
+[21:46:04:266] [Singular] Starting Singular v2.0.0.0
+[21:46:04:266] [Singular] Determining talent spec.
+[21:46:04:423] [Singular-DEBUG] [Talents] Best Tree: 11
+[21:46:04:424] [Singular] Current spec is  Frost Mage
+[21:46:04:425] [Singular-DEBUG] Creating Combat behavior.
+[21:46:04:428] [Singular] Building method list
+[21:46:04:432] [Singular] Added 377 methods
+[21:46:04:436] [Singular-DEBUG] CreateFrostMageNormalCombat is a match!
+[21:46:04:436] [Singular]  Using CreateFrostMageNormalCombat for Frost Mage - Combat (Priority: 0)
+[21:46:04:450] [Singular-DEBUG] Creating Pull behavior.
+[21:46:04:452] [Singular-DEBUG] CreateFrostMageNormalPull is a match!
+[21:46:04:452] [Singular]  Using CreateFrostMageNormalPull for Frost Mage - Pull (Priority: 0)
+[21:46:04:453] [Singular-DEBUG] Creating Rest behavior.
+[21:46:04:456] [Singular] Using default rest behavior.
+[21:46:04:457] [Singular-DEBUG] Creating CombatBuffs behavior.
+[21:46:04:460] [Singular-DEBUG] Creating Heal behavior.
+[21:46:04:463] [Singular-DEBUG] Creating PullBuffs behavior.
+[21:46:04:466] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[21:46:04:468] [Singular-DEBUG] CreateMageBuffs is a match!
+[21:46:04:468] [Singular]  Using CreateMageBuffs for Frost Mage - PreCombatBuffs (Priority: 0)
+[21:46:04:470] [Singular] Behaviors created!
+[21:46:04:505] [Singular-DEBUG] Attached combat log
+[21:46:04:678] Cleared POI
+[21:46:04:678] Cleared POI - Reason Starting up
+[21:46:04:679] Cleared POI
+[21:46:06:415] Activity: Loading Tile/s
+[21:46:06:415] Loading Kalimdor_35_38
+[21:46:06:562] Changed POI to:Type: Sell, Name: Terndak
+[21:46:17:451] InteractDebug:392339632
+[21:46:17:473] Interact Done:392339632
+[21:46:33:774] InteractDebug:392339632
+[21:46:33:789] Interact Done:392339632
+[21:46:48:099] InteractDebug:392339632
+[21:46:48:106] Interact Done:392339632
+[21:47:02:381] InteractDebug:392339632
+[21:47:02:410] Interact Done:392339632
+[21:47:14:886] InteractDebug:392339632
+[21:47:14:897] Interact Done:392339632
+[21:47:27:378] InteractDebug:392339632
+[21:47:27:379] Interact Done:392339632
+[21:47:38:693] InteractDebug:392339632
+[21:47:38:720] Interact Done:392339632
+[21:47:50:043] InteractDebug:392339632
+[21:47:50:064] Interact Done:392339632
+[21:48:01:383] InteractDebug:392339632
+[21:48:01:391] Interact Done:392339632
+[21:48:11:892] InteractDebug:392339632
+[21:48:11:925] Interact Done:392339632
+[21:48:22:407] InteractDebug:392339632
+[21:48:22:422] Interact Done:392339632
+[21:48:32:949] InteractDebug:392339632
+[21:48:32:965] Interact Done:392339632
+[21:48:42:862] InteractDebug:392339632
+[21:48:42:870] Interact Done:392339632
+[21:48:52:717] InteractDebug:392339632
+[21:48:52:718] Interact Done:392339632
+[21:49:02:625] InteractDebug:392339632
+[21:49:02:645] Interact Done:392339632
+[21:49:12:475] InteractDebug:392339632
+[21:49:12:486] Interact Done:392339632
+[21:49:21:986] InteractDebug:392339632
+[21:49:21:987] Interact Done:392339632
+[21:49:31:417] InteractDebug:392339632
+[21:49:31:426] Interact Done:392339632
+[21:49:40:581] InteractDebug:392339632
+[21:49:40:608] Interact Done:392339632
+[21:49:49:691] InteractDebug:392339632
+[21:49:49:712] Interact Done:392339632
+[21:49:58:883] InteractDebug:392339632
+[21:49:58:895] Interact Done:392339632
+[21:50:07:979] InteractDebug:392339632
+[21:50:07:994] Interact Done:392339632
+[21:50:16:863] InteractDebug:392339632
+[21:50:16:893] Interact Done:392339632
+[21:50:25:694] InteractDebug:392339632
+[21:50:25:728] Interact Done:392339632
+[21:50:34:368] InteractDebug:392339632
+[21:50:34:391] Interact Done:392339632
+[21:50:42:965] InteractDebug:392339632
+[21:50:42:985] Interact Done:392339632
+[21:50:51:632] InteractDebug:392339632
+[21:50:51:653] Interact Done:392339632
+[21:51:00:223] InteractDebug:392339632
+[21:51:00:250] Interact Done:392339632
+[21:51:08:731] InteractDebug:392339632
+[21:51:08:736] Interact Done:392339632
+[21:51:17:117] InteractDebug:392339632
+[21:51:17:129] Interact Done:392339632
+[21:51:25:577] InteractDebug:392339632
+[21:51:25:611] Interact Done:392339632
+[21:51:33:991] InteractDebug:392339632
+[21:51:34:003] Interact Done:392339632
+[21:51:42:293] InteractDebug:392339632
+[21:51:42:318] Interact Done:392339632
+[21:51:50:535] InteractDebug:392339632
+[21:51:50:548] Interact Done:392339632
+[21:51:58:802] InteractDebug:392339632
+[21:51:58:807] Interact Done:392339632
+[21:52:07:034] InteractDebug:392339632
+[21:52:07:063] Interact Done:392339632
+[21:52:15:202] InteractDebug:392339632
+[21:52:15:235] Interact Done:392339632
+[21:52:23:323] InteractDebug:392339632
+[21:52:23:354] Interact Done:392339632
+[21:52:31:387] InteractDebug:392339632
+[21:52:31:404] Interact Done:392339632
+[21:52:39:369] InteractDebug:392339632
+[21:52:39:393] Interact Done:392339632
+[21:52:47:428] InteractDebug:392339632
+[21:52:47:446] Interact Done:392339632
+[21:52:55:417] InteractDebug:392339632
+[21:52:55:447] Interact Done:392339632
+[21:53:03:016] InteractDebug:392339632
+[21:53:03:030] Interact Done:392339632
+[21:53:10:572] InteractDebug:392339632
+[21:53:10:587] Interact Done:392339632
+[21:53:18:117] InteractDebug:392339632
+[21:53:18:133] Interact Done:392339632
+[21:53:25:655] InteractDebug:392339632
+[21:53:25:666] Interact Done:392339632
+[21:53:32:280] InteractDebug:392339632
+[21:53:32:307] Interact Done:392339632
+[21:53:38:954] InteractDebug:392339632
+[21:53:38:981] Interact Done:392339632
+[21:53:45:636] InteractDebug:392339632
+[21:53:45:637] Interact Done:392339632
+[21:53:52:258] InteractDebug:392339632
+[21:53:52:272] Interact Done:392339632
+[21:53:58:933] InteractDebug:392339632
+[21:53:58:934] Interact Done:392339632
+[21:54:05:577] InteractDebug:392339632
+[21:54:05:606] Interact Done:392339632
+[21:54:12:093] InteractDebug:392339632
+[21:54:12:104] Interact Done:392339632
+[21:54:18:496] InteractDebug:392339632
+[21:54:18:507] Interact Done:392339632
+[21:54:24:926] InteractDebug:392339632
+[21:54:24:933] Interact Done:392339632
+[21:54:31:364] InteractDebug:392339632
+[21:54:31:382] Interact Done:392339632
+[21:54:37:799] InteractDebug:392339632
+[21:54:37:826] Interact Done:392339632
+[21:54:44:172] InteractDebug:392339632
+[21:54:44:197] Interact Done:392339632
+[21:54:50:576] InteractDebug:392339632
+[21:54:50:602] Interact Done:392339632
+[21:54:56:948] InteractDebug:392339632
+[21:54:56:973] Interact Done:392339632
+[21:55:03:353] InteractDebug:392339632
+[21:55:03:368] Interact Done:392339632
+[21:55:09:676] InteractDebug:392339632
+[21:55:09:686] Interact Done:392339632
+[21:55:16:045] InteractDebug:392339632
+[21:55:16:061] Interact Done:392339632
+[21:55:22:416] InteractDebug:392339632
+[21:55:22:427] Interact Done:392339632
+[21:55:28:820] InteractDebug:392339632
+[21:55:28:836] Interact Done:392339632
+[21:55:35:176] InteractDebug:392339632
+[21:55:35:187] Interact Done:392339632
+[21:55:41:551] InteractDebug:392339632
+[21:55:41:565] Interact Done:392339632
+[21:55:47:883] InteractDebug:392339632
+[21:55:47:894] Interact Done:392339632
+[21:55:54:246] InteractDebug:392339632
+[21:55:54:258] Interact Done:392339632
+[21:56:00:565] InteractDebug:392339632
+[21:56:00:577] Interact Done:392339632
+[21:56:06:959] InteractDebug:392339632
+[21:56:06:972] Interact Done:392339632
+[21:56:13:294] InteractDebug:392339632
+[21:56:13:308] Interact Done:392339632
+[21:56:19:667] InteractDebug:392339632
+[21:56:19:680] Interact Done:392339632
+[21:56:26:006] InteractDebug:392339632
+[21:56:26:019] Interact Done:392339632
+[21:56:32:344] InteractDebug:392339632
+[21:56:32:376] Interact Done:392339632
+[21:56:38:685] InteractDebug:392339632
+[21:56:38:717] Interact Done:392339632
+[21:56:45:041] InteractDebug:392339632
+[21:56:45:072] Interact Done:392339632
+[21:56:51:354] InteractDebug:392339632
+[21:56:51:357] Interact Done:392339632
+[21:56:57:680] InteractDebug:392339632
+[21:56:57:684] Interact Done:392339632
+[21:57:03:964] InteractDebug:392339632
+[21:57:03:965] Interact Done:392339632
+[21:57:10:324] InteractDebug:392339632
+[21:57:10:330] Interact Done:392339632
+[21:57:16:618] InteractDebug:392339632
+[21:57:16:621] Interact Done:392339632
+[21:57:22:938] InteractDebug:392339632
+[21:57:22:939] Interact Done:392339632
+[21:57:29:218] InteractDebug:392339632
+[21:57:29:220] Interact Done:392339632
+[21:57:35:537] InteractDebug:392339632
+[21:57:35:571] Interact Done:392339632
+[21:57:41:891] InteractDebug:392339632
+[21:57:41:892] Interact Done:392339632
+[21:57:48:246] InteractDebug:392339632
+[21:57:48:247] Interact Done:392339632
+[21:57:54:538] InteractDebug:392339632
+[21:57:54:542] Interact Done:392339632
+[21:58:00:883] InteractDebug:392339632
+[21:58:00:884] Interact Done:392339632
+[21:58:07:163] InteractDebug:392339632
+[21:58:07:188] Interact Done:392339632
+[21:58:13:482] InteractDebug:392339632
+[21:58:13:483] Interact Done:392339632
+[21:58:19:810] InteractDebug:392339632
+[21:58:19:840] Interact Done:392339632
+[21:58:26:204] InteractDebug:392339632
+[21:58:26:232] Interact Done:392339632
+[21:58:32:523] InteractDebug:392339632
+[21:58:32:553] Interact Done:392339632
+[21:58:38:873] InteractDebug:392339632
+[21:58:38:907] Interact Done:392339632
+[21:58:45:239] InteractDebug:392339632
+[21:58:45:241] Interact Done:392339632
+[21:58:51:574] InteractDebug:392339632
+[21:58:51:579] Interact Done:392339632
+[21:58:57:898] InteractDebug:392339632
+[21:58:57:901] Interact Done:392339632
+[21:59:04:227] InteractDebug:392339632
+[21:59:04:230] Interact Done:392339632
+[21:59:10:528] InteractDebug:392339632
+[21:59:10:532] Interact Done:392339632
+[21:59:16:898] InteractDebug:392339632
+[21:59:16:904] Interact Done:392339632
+[21:59:23:207] InteractDebug:392339632
+[21:59:23:240] Interact Done:392339632
+[21:59:29:602] InteractDebug:392339632
+[21:59:29:602] Interact Done:392339632
+[21:59:35:893] InteractDebug:392339632
+[21:59:35:895] Interact Done:392339632
+[21:59:42:239] InteractDebug:392339632
+[21:59:42:240] Interact Done:392339632
+[21:59:48:568] InteractDebug:392339632
+[21:59:48:574] Interact Done:392339632
+[21:59:54:905] InteractDebug:392339632
+[21:59:54:907] Interact Done:392339632
+[22:00:01:240] InteractDebug:392339632
+[22:00:01:244] Interact Done:392339632
+[22:00:07:581] InteractDebug:392339632
+[22:00:07:583] Interact Done:392339632
+[22:00:13:888] InteractDebug:392339632
+[22:00:13:915] Interact Done:392339632
+[22:00:20:037] InteractDebug:392339632
+[22:00:20:040] Interact Done:392339632
+[22:00:26:383] InteractDebug:392339632
+[22:00:26:415] Interact Done:392339632
+[22:00:32:758] InteractDebug:392339632
+[22:00:32:761] Interact Done:392339632
+[22:00:39:099] InteractDebug:392339632
+[22:00:39:108] Interact Done:392339632
+[22:00:45:454] InteractDebug:392339632
+[22:00:45:459] Interact Done:392339632
+[22:00:51:776] InteractDebug:392339632
+[22:00:51:784] Interact Done:392339632
+[22:00:58:156] InteractDebug:392339632
+[22:00:58:164] Interact Done:392339632
+[22:01:04:512] InteractDebug:392339632
+[22:01:04:519] Interact Done:392339632
+[22:01:10:879] InteractDebug:392339632
+[22:01:10:908] Interact Done:392339632
+[22:01:17:225] InteractDebug:392339632
+[22:01:17:255] Interact Done:392339632
+[22:01:23:633] InteractDebug:392339632
+[22:01:23:664] Interact Done:392339632
+[22:01:29:954] InteractDebug:392339632
+[22:01:29:982] Interact Done:392339632
+[22:01:36:338] InteractDebug:392339632
+[22:01:36:370] Interact Done:392339632
+[22:01:42:728] InteractDebug:392339632
+[22:01:42:757] Interact Done:392339632
+[22:01:49:107] InteractDebug:392339632
+[22:01:49:137] Interact Done:392339632
+[22:01:55:482] InteractDebug:392339632
+[22:01:55:506] Interact Done:392339632
+[22:02:01:862] InteractDebug:392339632
+[22:02:01:889] Interact Done:392339632
+[22:02:08:205] InteractDebug:392339632
+[22:02:08:236] Interact Done:392339632
+[22:02:14:656] InteractDebug:392339632
+[22:02:14:686] Interact Done:392339632
+[22:02:20:929] InteractDebug:392339632
+[22:02:20:959] Interact Done:392339632
+[22:02:27:304] InteractDebug:392339632
+[22:02:27:336] Interact Done:392339632
+[22:02:33:652] InteractDebug:392339632
+[22:02:33:678] Interact Done:392339632
+[22:02:40:029] InteractDebug:392339632
+[22:02:40:062] Interact Done:392339632
+[22:02:46:369] InteractDebug:392339632
+[22:02:46:400] Interact Done:392339632
+[22:02:52:787] InteractDebug:392339632
+[22:02:52:809] Interact Done:392339632
+[22:02:59:119] InteractDebug:392339632
+[22:02:59:147] Interact Done:392339632
+[22:03:05:517] InteractDebug:392339632
+[22:03:05:543] Interact Done:392339632
+[22:03:11:863] InteractDebug:392339632
+[22:03:11:894] Interact Done:392339632
+[22:03:18:264] InteractDebug:392339632
+[22:03:18:291] Interact Done:392339632
+[22:03:24:630] InteractDebug:392339632
+[22:03:24:656] Interact Done:392339632
+[22:03:31:001] InteractDebug:392339632
+[22:03:31:022] Interact Done:392339632
+[22:03:37:326] InteractDebug:392339632
+[22:03:37:347] Interact Done:392339632
+[22:03:43:690] InteractDebug:392339632
+[22:03:43:693] Interact Done:392339632
+[22:03:50:007] InteractDebug:392339632
+[22:03:50:035] Interact Done:392339632
+[22:03:56:432] InteractDebug:392339632
+[22:03:56:464] Interact Done:392339632
+[22:04:02:769] InteractDebug:392339632
+[22:04:02:796] Interact Done:392339632
+[22:04:09:139] InteractDebug:392339632
+[22:04:09:163] Interact Done:392339632
+[22:04:15:481] InteractDebug:392339632
+[22:04:15:507] Interact Done:392339632
+[22:04:21:837] InteractDebug:392339632
+[22:04:21:867] Interact Done:392339632
+[22:04:28:216] InteractDebug:392339632
+[22:04:28:241] Interact Done:392339632
+[22:04:34:605] InteractDebug:392339632
+[22:04:34:633] Interact Done:392339632
+[22:04:40:982] InteractDebug:392339632
+[22:04:41:011] Interact Done:392339632
+[22:04:47:385] InteractDebug:392339632
+[22:04:47:415] Interact Done:392339632
+[22:04:53:722] InteractDebug:392339632
+[22:04:53:750] Interact Done:392339632
+[22:05:00:131] InteractDebug:392339632
+[22:05:00:152] Interact Done:392339632
+[22:05:06:457] InteractDebug:392339632
+[22:05:06:475] Interact Done:392339632
+[22:05:12:826] InteractDebug:392339632
+[22:05:12:844] Interact Done:392339632
+[22:05:19:204] InteractDebug:392339632
+[22:05:19:226] Interact Done:392339632
+[22:05:25:607] InteractDebug:392339632
+[22:05:25:627] Interact Done:392339632
+[22:05:31:984] InteractDebug:392339632
+[22:05:32:005] Interact Done:392339632
+[22:05:38:355] InteractDebug:392339632
+[22:05:38:379] Interact Done:392339632
+[22:05:44:708] InteractDebug:392339632
+[22:05:44:730] Interact Done:392339632
+[22:05:51:094] InteractDebug:392339632
+[22:05:51:126] Interact Done:392339632
+[22:05:57:428] InteractDebug:392339632
+[22:05:57:442] Interact Done:392339632
+[22:06:03:819] InteractDebug:392339632
+[22:06:03:842] Interact Done:392339632
+[22:06:10:166] InteractDebug:392339632
+[22:06:10:187] Interact Done:392339632
+[22:06:16:573] InteractDebug:392339632
+[22:06:16:593] Interact Done:392339632
+[22:06:22:933] InteractDebug:392339632
+[22:06:22:957] Interact Done:392339632
+[22:06:29:356] InteractDebug:392339632
+[22:06:29:381] Interact Done:392339632
+[22:06:35:728] InteractDebug:392339632
+[22:06:35:748] Interact Done:392339632
+[22:06:42:099] InteractDebug:392339632
+[22:06:42:120] Interact Done:392339632
+[22:06:48:433] InteractDebug:392339632
+[22:06:48:456] Interact Done:392339632
+[22:06:54:823] InteractDebug:392339632
+[22:06:54:841] Interact Done:392339632
+[22:07:01:180] InteractDebug:392339632
+[22:07:01:200] Interact Done:392339632
+[22:07:07:573] InteractDebug:392339632
+[22:07:07:594] Interact Done:392339632
+[22:07:13:913] InteractDebug:392339632
+[22:07:13:933] Interact Done:392339632
+[22:07:20:284] InteractDebug:392339632
+[22:07:20:301] Interact Done:392339632
+[22:07:26:618] InteractDebug:392339632
+[22:07:26:640] Interact Done:392339632
+[22:07:32:992] InteractDebug:392339632
+[22:07:33:005] Interact Done:392339632
+[22:07:39:345] InteractDebug:392339632
+[22:07:39:364] Interact Done:392339632
+[22:07:45:710] InteractDebug:392339632
+[22:07:45:729] Interact Done:392339632
+[22:07:52:036] InteractDebug:392339632
+[22:07:52:055] Interact Done:392339632
+[22:07:58:403] InteractDebug:392339632
+[22:07:58:426] Interact Done:392339632
+[22:08:04:731] InteractDebug:392339632
+[22:08:04:746] Interact Done:392339632
+[22:08:11:127] InteractDebug:392339632
+[22:08:11:147] Interact Done:392339632
+[22:08:17:466] InteractDebug:392339632
+[22:08:17:483] Interact Done:392339632
+[22:08:23:829] InteractDebug:392339632
+[22:08:23:849] Interact Done:392339632
+[22:08:30:161] InteractDebug:392339632
+[22:08:30:177] Interact Done:392339632
+[22:08:36:511] InteractDebug:392339632
+[22:08:36:543] Interact Done:392339632
+[22:08:42:873] InteractDebug:392339632
+[22:08:42:899] Interact Done:392339632
+[22:08:49:274] InteractDebug:392339632
+[22:08:49:300] Interact Done:392339632
+[22:08:55:609] InteractDebug:392339632
+[22:08:55:639] Interact Done:392339632
+[22:09:01:984] InteractDebug:392339632
+[22:09:02:011] Interact Done:392339632
+[22:09:08:329] InteractDebug:392339632
+[22:09:08:356] Interact Done:392339632
+[22:09:14:721] InteractDebug:392339632
+[22:09:14:748] Interact Done:392339632
+[22:09:21:070] InteractDebug:392339632
+[22:09:21:098] Interact Done:392339632
+[22:09:27:462] InteractDebug:392339632
+[22:09:27:490] Interact Done:392339632
+[22:09:33:818] InteractDebug:392339632
+[22:09:33:846] Interact Done:392339632
+[22:09:40:227] InteractDebug:392339632
+[22:09:40:260] Interact Done:392339632
+[22:09:46:597] InteractDebug:392339632
+[22:09:46:628] Interact Done:392339632
+[22:09:52:977] InteractDebug:392339632
+[22:09:53:004] Interact Done:392339632
+[22:09:59:320] InteractDebug:392339632
+[22:09:59:352] Interact Done:392339632
+[22:10:05:697] InteractDebug:392339632
+[22:10:05:728] Interact Done:392339632
+[22:10:12:038] InteractDebug:392339632
+[22:10:12:067] Interact Done:392339632
+[22:10:18:468] InteractDebug:392339632
+[22:10:18:497] Interact Done:392339632
+[22:10:24:797] InteractDebug:392339632
+[22:10:24:823] Interact Done:392339632
+[22:10:31:183] InteractDebug:392339632
+[22:10:31:208] Interact Done:392339632
+[22:10:37:460] InteractDebug:392339632
+[22:10:37:489] Interact Done:392339632
+[22:10:43:822] InteractDebug:392339632
+[22:10:43:850] Interact Done:392339632
+[22:10:50:184] InteractDebug:392339632
+[22:10:50:218] Interact Done:392339632
+[22:10:56:563] InteractDebug:392339632
+[22:10:56:595] Interact Done:392339632
+[22:11:02:910] InteractDebug:392339632
+[22:11:02:940] Interact Done:392339632
+[22:11:09:317] InteractDebug:392339632
+[22:11:09:345] Interact Done:392339632
+[22:11:15:675] InteractDebug:392339632
+[22:11:15:704] Interact Done:392339632
+[22:11:22:065] InteractDebug:392339632
+[22:11:22:095] Interact Done:392339632
+[22:11:28:398] InteractDebug:392339632
+[22:11:28:403] Interact Done:392339632
+[22:11:34:759] InteractDebug:392339632
+[22:11:34:777] Interact Done:392339632
+[22:11:41:100] InteractDebug:392339632
+[22:11:41:121] Interact Done:392339632
+[22:11:47:536] InteractDebug:392339632
+[22:11:47:554] Interact Done:392339632
+[22:11:53:903] InteractDebug:392339632
+[22:11:53:927] Interact Done:392339632
+[22:12:00:084] InteractDebug:392339632
+[22:12:00:102] Interact Done:392339632
+[22:12:06:425] InteractDebug:392339632
+[22:12:06:447] Interact Done:392339632
+[22:12:12:797] InteractDebug:392339632
+[22:12:12:820] Interact Done:392339632
+[22:12:19:176] InteractDebug:392339632
+[22:12:19:197] Interact Done:392339632
+[22:12:25:371] InteractDebug:392339632
+[22:12:25:393] Interact Done:392339632
+[22:12:31:728] InteractDebug:392339632
+[22:12:31:744] Interact Done:392339632
+[22:12:38:081] InteractDebug:392339632
+[22:12:38:101] Interact Done:392339632
+[22:12:44:408] InteractDebug:392339632
+[22:12:44:430] Interact Done:392339632
+[22:12:50:808] InteractDebug:392339632
+[22:12:50:835] Interact Done:392339632
+[22:12:57:180] InteractDebug:392339632
+[22:12:57:203] Interact Done:392339632
+[22:13:03:537] InteractDebug:392339632
+[22:13:03:563] Interact Done:392339632
+[22:13:09:876] InteractDebug:392339632
+[22:13:09:903] Interact Done:392339632
+[22:13:16:182] InteractDebug:392339632
+[22:13:16:184] Interact Done:392339632
+[22:13:22:485] InteractDebug:392339632
+[22:13:22:510] Interact Done:392339632
+[22:13:28:903] InteractDebug:392339632
+[22:13:28:926] Interact Done:392339632
+[22:13:35:233] InteractDebug:392339632
+[22:13:35:254] Interact Done:392339632
+[22:13:41:592] InteractDebug:392339632
+[22:13:41:616] Interact Done:392339632
+[22:13:47:929] InteractDebug:392339632
+[22:13:47:952] Interact Done:392339632
+[22:13:54:297] InteractDebug:392339632
+[22:13:54:319] Interact Done:392339632
+[22:14:00:673] InteractDebug:392339632
+[22:14:00:695] Interact Done:392339632
+[22:14:07:075] InteractDebug:392339632
+[22:14:07:100] Interact Done:392339632
+[22:14:13:468] InteractDebug:392339632
+[22:14:13:496] Interact Done:392339632
+[22:14:19:846] InteractDebug:392339632
+[22:14:19:874] Interact Done:392339632
+[22:14:26:219] InteractDebug:392339632
+[22:14:26:239] Interact Done:392339632
+[22:14:32:587] InteractDebug:392339632
+[22:14:32:612] Interact Done:392339632
+[22:14:38:918] InteractDebug:392339632
+[22:14:38:946] Interact Done:392339632
+[22:14:45:326] InteractDebug:392339632
+[22:14:45:351] Interact Done:392339632
+[22:14:51:699] InteractDebug:392339632
+[22:14:51:729] Interact Done:392339632
+[22:14:58:113] InteractDebug:392339632
+[22:14:58:140] Interact Done:392339632
+[22:15:04:456] InteractDebug:392339632
+[22:15:04:483] Interact Done:392339632
+[22:15:10:840] InteractDebug:392339632
+[22:15:10:864] Interact Done:392339632
+[22:15:17:189] InteractDebug:392339632
+[22:15:17:216] Interact Done:392339632
+[22:15:23:556] InteractDebug:392339632
+[22:15:23:578] Interact Done:392339632
+[22:15:29:922] InteractDebug:392339632
+[22:15:29:948] Interact Done:392339632
+[22:15:36:337] InteractDebug:392339632
+[22:15:36:362] Interact Done:392339632
+[22:15:42:708] InteractDebug:392339632
+[22:15:42:730] Interact Done:392339632
+[22:15:49:091] InteractDebug:392339632
+[22:15:49:111] Interact Done:392339632
+[22:15:55:438] InteractDebug:392339632
+[22:15:55:463] Interact Done:392339632
+[22:16:01:859] InteractDebug:392339632
+[22:16:01:881] Interact Done:392339632
+[22:16:08:191] InteractDebug:392339632
+[22:16:08:211] Interact Done:392339632
+[22:16:14:565] InteractDebug:392339632
+[22:16:14:583] Interact Done:392339632
+[22:16:20:911] InteractDebug:392339632
+[22:16:20:931] Interact Done:392339632
+[22:16:27:281] InteractDebug:392339632
+[22:16:27:306] Interact Done:392339632
+[22:16:33:670] InteractDebug:392339632
+[22:16:33:695] Interact Done:392339632
+[22:16:40:048] InteractDebug:392339632
+[22:16:40:072] Interact Done:392339632
+[22:16:46:393] InteractDebug:392339632
+[22:16:46:413] Interact Done:392339632
+[22:16:52:802] InteractDebug:392339632
+[22:16:52:823] Interact Done:392339632
+[22:16:59:175] InteractDebug:392339632
+[22:16:59:196] Interact Done:392339632
+[22:17:05:589] InteractDebug:392339632
+[22:17:05:612] Interact Done:392339632
+[22:17:11:925] InteractDebug:392339632
+[22:17:11:947] Interact Done:392339632
+[22:17:18:294] InteractDebug:392339632
+[22:17:18:311] Interact Done:392339632
+[22:17:24:624] InteractDebug:392339632
+[22:17:24:644] Interact Done:392339632
+[22:17:31:018] InteractDebug:392339632
+[22:17:31:039] Interact Done:392339632
+[22:17:37:386] InteractDebug:392339632
+[22:17:37:409] Interact Done:392339632
+[22:17:43:797] InteractDebug:392339632
+[22:17:43:815] Interact Done:392339632
+[22:17:50:153] InteractDebug:392339632
+[22:17:50:167] Interact Done:392339632
+[22:17:56:510] InteractDebug:392339632
+[22:17:56:528] Interact Done:392339632
+[22:18:02:847] InteractDebug:392339632
+[22:18:02:868] Interact Done:392339632
+[22:18:09:254] InteractDebug:392339632
+[22:18:09:275] Interact Done:392339632
+[22:18:15:605] InteractDebug:392339632
+[22:18:15:622] Interact Done:392339632
+[22:18:21:964] InteractDebug:392339632
+[22:18:21:985] Interact Done:392339632
+[22:18:28:330] InteractDebug:392339632
+[22:18:28:348] Interact Done:392339632
+[22:18:34:749] InteractDebug:392339632
+[22:18:34:770] Interact Done:392339632
+[22:18:41:122] InteractDebug:392339632
+[22:18:41:140] Interact Done:392339632
+[22:18:47:495] InteractDebug:392339632
+[22:18:47:518] Interact Done:392339632
+[22:18:53:828] InteractDebug:392339632
+[22:18:53:847] Interact Done:392339632
+[22:19:00:230] InteractDebug:392339632
+[22:19:00:251] Interact Done:392339632
+[22:19:06:560] InteractDebug:392339632
+[22:19:06:579] Interact Done:392339632
+[22:19:12:957] InteractDebug:392339632
+[22:19:12:987] Interact Done:392339632
+[22:19:19:292] InteractDebug:392339632
+[22:19:19:322] Interact Done:392339632
+[22:19:25:667] InteractDebug:392339632
+[22:19:25:699] Interact Done:392339632
+[22:19:32:037] InteractDebug:392339632
+[22:19:32:070] Interact Done:392339632
+[22:19:38:419] InteractDebug:392339632
+[22:19:38:451] Interact Done:392339632
+[22:19:38:709] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[22:19:44:789] InteractDebug:392339632
+[22:19:44:821] Interact Done:392339632
+[22:19:51:197] InteractDebug:392339632
+[22:19:51:222] Interact Done:392339632
+[22:19:57:562] InteractDebug:392339632
+[22:19:57:591] Interact Done:392339632
+[22:20:03:932] InteractDebug:392339632
+[22:20:03:938] Interact Done:392339632
+[22:20:10:239] InteractDebug:392339632
+[22:20:10:241] Interact Done:392339632
+[22:20:16:615] InteractDebug:392339632
+[22:20:16:620] Interact Done:392339632
+[22:20:22:925] InteractDebug:392339632
+[22:20:22:928] Interact Done:392339632
+[22:20:29:291] InteractDebug:392339632
+[22:20:29:294] Interact Done:392339632
+[22:20:35:579] InteractDebug:392339632
+[22:20:35:612] Interact Done:392339632
+[22:20:41:989] InteractDebug:392339632
+[22:20:41:992] Interact Done:392339632
+[22:20:48:331] InteractDebug:392339632
+[22:20:48:337] Interact Done:392339632
+[22:20:54:679] InteractDebug:392339632
+[22:20:54:680] Interact Done:392339632
+[22:21:01:007] InteractDebug:392339632
+[22:21:01:010] Interact Done:392339632
+[22:21:07:339] InteractDebug:392339632
+[22:21:07:345] Interact Done:392339632
+[22:21:13:642] InteractDebug:392339632
+[22:21:13:646] Interact Done:392339632
+[22:21:20:014] InteractDebug:392339632
+[22:21:20:017] Interact Done:392339632
+[22:21:26:315] InteractDebug:392339632
+[22:21:26:322] Interact Done:392339632
+[22:21:32:682] InteractDebug:392339632
+[22:21:32:685] Interact Done:392339632
+[22:21:38:976] InteractDebug:392339632
+[22:21:38:983] Interact Done:392339632
+[22:21:45:322] InteractDebug:392339632
+[22:21:45:324] Interact Done:392339632
+[22:21:51:656] InteractDebug:392339632
+[22:21:51:688] Interact Done:392339632
+[22:21:57:977] InteractDebug:392339632
+[22:21:58:010] Interact Done:392339632
+[22:22:04:352] InteractDebug:392339632
+[22:22:04:356] Interact Done:392339632
+[22:22:10:703] InteractDebug:392339632
+[22:22:10:720] Interact Done:392339632
+[22:22:17:038] InteractDebug:392339632
+[22:22:17:057] Interact Done:392339632
+[22:22:23:445] InteractDebug:392339632
+[22:22:23:460] Interact Done:392339632
+[22:22:29:782] InteractDebug:392339632
+[22:22:29:801] Interact Done:392339632
+[22:22:36:145] InteractDebug:392339632
+[22:22:36:165] Interact Done:392339632
+[22:22:42:513] InteractDebug:392339632
+[22:22:42:536] Interact Done:392339632
+[22:22:48:936] InteractDebug:392339632
+[22:22:48:956] Interact Done:392339632
+[22:22:55:349] InteractDebug:392339632
+[22:22:55:363] Interact Done:392339632
+[22:23:01:717] InteractDebug:392339632
+[22:23:01:739] Interact Done:392339632
+[22:23:08:056] InteractDebug:392339632
+[22:23:08:075] Interact Done:392339632
+[22:23:14:427] InteractDebug:392339632
+[22:23:14:445] Interact Done:392339632
+[22:23:20:764] InteractDebug:392339632
+[22:23:20:783] Interact Done:392339632
+[22:23:27:173] InteractDebug:392339632
+[22:23:27:193] Interact Done:392339632
+[22:23:33:512] InteractDebug:392339632
+[22:23:33:536] Interact Done:392339632
+[22:23:39:893] InteractDebug:392339632
+[22:23:39:917] Interact Done:392339632
+[22:23:46:172] InteractDebug:392339632
+[22:23:46:185] Interact Done:392339632
+[22:23:52:531] InteractDebug:392339632
+[22:23:52:554] Interact Done:392339632
+[22:23:58:906] InteractDebug:392339632
+[22:23:58:924] Interact Done:392339632
+[22:24:05:299] InteractDebug:392339632
+[22:24:05:318] Interact Done:392339632
+[22:24:11:633] InteractDebug:392339632
+[22:24:11:654] Interact Done:392339632
+[22:24:18:012] InteractDebug:392339632
+[22:24:18:035] Interact Done:392339632
+[22:24:24:341] InteractDebug:392339632
+[22:24:24:360] Interact Done:392339632
+[22:24:30:737] InteractDebug:392339632
+[22:24:30:761] Interact Done:392339632
+[22:24:37:075] InteractDebug:392339632
+[22:24:37:098] Interact Done:392339632
+[22:24:43:477] InteractDebug:392339632
+[22:24:43:500] Interact Done:392339632
+[22:24:49:813] InteractDebug:392339632
+[22:24:49:833] Interact Done:392339632
+[22:24:56:177] InteractDebug:392339632
+[22:24:56:206] Interact Done:392339632
+[22:25:02:541] InteractDebug:392339632
+[22:25:02:565] Interact Done:392339632
+[22:25:08:919] InteractDebug:392339632
+[22:25:08:940] Interact Done:392339632
+[22:25:15:234] InteractDebug:392339632
+[22:25:15:256] Interact Done:392339632
+[22:25:21:623] InteractDebug:392339632
+[22:25:21:644] Interact Done:392339632
+[22:25:27:986] InteractDebug:392339632
+[22:25:28:005] Interact Done:392339632
+[22:25:34:377] InteractDebug:392339632
+[22:25:34:403] Interact Done:392339632
+[22:25:40:718] InteractDebug:392339632
+[22:25:40:739] Interact Done:392339632
+[22:25:47:075] InteractDebug:392339632
+[22:25:47:099] Interact Done:392339632
+[22:25:53:401] InteractDebug:392339632
+[22:25:53:427] Interact Done:392339632
+[22:25:59:817] InteractDebug:392339632
+[22:25:59:844] Interact Done:392339632
+[22:26:06:187] InteractDebug:392339632
+[22:26:06:209] Interact Done:392339632
+[22:26:12:556] InteractDebug:392339632
+[22:26:12:578] Interact Done:392339632
+[22:26:18:889] InteractDebug:392339632
+[22:26:18:914] Interact Done:392339632
+[22:26:25:255] InteractDebug:392339632
+[22:26:25:277] Interact Done:392339632
+[22:26:31:579] InteractDebug:392339632
+[22:26:31:601] Interact Done:392339632
+[22:26:37:970] InteractDebug:392339632
+[22:26:37:988] Interact Done:392339632
+[22:26:44:284] InteractDebug:392339632
+[22:26:44:300] Interact Done:392339632
+[22:26:50:640] InteractDebug:392339632
+[22:26:50:660] Interact Done:392339632
+[22:26:56:958] InteractDebug:392339632
+[22:26:56:982] Interact Done:392339632
+[22:27:03:324] InteractDebug:392339632
+[22:27:03:346] Interact Done:392339632
+[22:27:09:688] InteractDebug:392339632
+[22:27:09:707] Interact Done:392339632
+[22:27:16:076] InteractDebug:392339632
+[22:27:16:100] Interact Done:392339632
+[22:27:22:481] InteractDebug:392339632
+[22:27:22:501] Interact Done:392339632
+[22:27:28:839] InteractDebug:392339632
+[22:27:28:865] Interact Done:392339632
+[22:27:35:150] InteractDebug:392339632
+[22:27:35:171] Interact Done:392339632
+[22:27:41:549] InteractDebug:392339632
+[22:27:41:571] Interact Done:392339632
+[22:27:47:876] InteractDebug:392339632
+[22:27:47:900] Interact Done:392339632
+[22:27:54:239] InteractDebug:392339632
+[22:27:54:261] Interact Done:392339632
+[22:28:00:604] InteractDebug:392339632
+[22:28:00:628] Interact Done:392339632
+[22:28:07:026] InteractDebug:392339632
+[22:28:07:050] Interact Done:392339632
+[22:28:13:401] InteractDebug:392339632
+[22:28:13:426] Interact Done:392339632
+[22:28:19:740] InteractDebug:392339632
+[22:28:19:751] Interact Done:392339632
+[22:28:26:011] InteractDebug:392339632
+[22:28:26:035] Interact Done:392339632
+[22:28:32:378] InteractDebug:392339632
+[22:28:32:401] Interact Done:392339632
+[22:28:38:718] InteractDebug:392339632
+[22:28:38:744] Interact Done:392339632
+[22:28:45:134] InteractDebug:392339632
+[22:28:45:157] Interact Done:392339632
+[22:28:51:465] InteractDebug:392339632
+[22:28:51:489] Interact Done:392339632
+[22:28:57:837] InteractDebug:392339632
+[22:28:57:860] Interact Done:392339632
+[22:29:04:162] InteractDebug:392339632
+[22:29:04:180] Interact Done:392339632
+[22:29:10:529] InteractDebug:392339632
+[22:29:10:551] Interact Done:392339632
+[22:29:16:906] InteractDebug:392339632
+[22:29:16:930] Interact Done:392339632
+[22:29:23:309] InteractDebug:392339632
+[22:29:23:330] Interact Done:392339632
+[22:29:29:686] InteractDebug:392339632
+[22:29:29:710] Interact Done:392339632
+[22:29:36:041] InteractDebug:392339632
+[22:29:36:044] Interact Done:392339632
+[22:29:42:346] InteractDebug:392339632
+[22:29:42:355] Interact Done:392339632
+[22:29:48:725] InteractDebug:392339632
+[22:29:48:734] Interact Done:392339632
+[22:29:55:035] InteractDebug:392339632
+[22:29:55:044] Interact Done:392339632
+[22:30:01:406] InteractDebug:392339632
+[22:30:01:413] Interact Done:392339632
+[22:30:07:707] InteractDebug:392339632
+[22:30:07:720] Interact Done:392339632
+[22:30:14:041] InteractDebug:392339632
+[22:30:14:044] Interact Done:392339632
+[22:30:20:365] InteractDebug:392339632
+[22:30:20:369] Interact Done:392339632
+[22:30:26:672] InteractDebug:392339632
+[22:30:26:674] Interact Done:392339632
+[22:30:32:970] InteractDebug:392339632
+[22:30:32:976] Interact Done:392339632
+[22:30:39:216] InteractDebug:392339632
+[22:30:39:223] Interact Done:392339632
+[22:30:45:482] InteractDebug:392339632
+[22:30:45:488] Interact Done:392339632
+[22:30:51:810] InteractDebug:392339632
+[22:30:51:813] Interact Done:392339632
+[22:30:58:081] InteractDebug:392339632
+[22:30:58:088] Interact Done:392339632
+[22:31:04:424] InteractDebug:392339632
+[22:31:04:430] Interact Done:392339632
+[22:31:10:687] InteractDebug:392339632
+[22:31:10:694] Interact Done:392339632
+[22:31:16:987] InteractDebug:392339632
+[22:31:16:994] Interact Done:392339632
+[22:31:23:306] InteractDebug:392339632
+[22:31:23:311] Interact Done:392339632
+[22:31:29:601] InteractDebug:392339632
+[22:31:29:610] Interact Done:392339632
+[22:31:35:918] InteractDebug:392339632
+[22:31:35:924] Interact Done:392339632
+[22:31:42:225] InteractDebug:392339632
+[22:31:42:235] Interact Done:392339632
+[22:31:48:504] InteractDebug:392339632
+[22:31:48:506] Interact Done:392339632
+[22:31:54:850] InteractDebug:392339632
+[22:31:54:853] Interact Done:392339632
+[22:32:01:120] InteractDebug:392339632
+[22:32:01:126] Interact Done:392339632
+[22:32:07:466] InteractDebug:392339632
+[22:32:07:470] Interact Done:392339632
+[22:32:13:737] InteractDebug:392339632
+[22:32:13:741] Interact Done:392339632
+[22:32:20:049] InteractDebug:392339632
+[22:32:20:059] Interact Done:392339632
+[22:32:26:359] InteractDebug:392339632
+[22:32:26:365] Interact Done:392339632
+[22:32:32:658] InteractDebug:392339632
+[22:32:32:691] Interact Done:392339632
+[22:32:38:970] InteractDebug:392339632
+[22:32:38:973] Interact Done:392339632
+[22:32:45:266] InteractDebug:392339632
+[22:32:45:268] Interact Done:392339632
+[22:32:51:539] InteractDebug:392339632
+[22:32:51:541] Interact Done:392339632
+[22:32:57:878] InteractDebug:392339632
+[22:32:57:896] Interact Done:392339632
+[22:33:04:167] InteractDebug:392339632
+[22:33:04:170] Interact Done:392339632
+[22:33:10:512] InteractDebug:392339632
+[22:33:10:515] Interact Done:392339632
+[22:33:16:789] InteractDebug:392339632
+[22:33:16:793] Interact Done:392339632
+[22:33:23:086] InteractDebug:392339632
+[22:33:23:089] Interact Done:392339632
+[22:33:29:405] InteractDebug:392339632
+[22:33:29:410] Interact Done:392339632
+[22:33:35:707] InteractDebug:392339632
+[22:33:35:712] Interact Done:392339632
+[22:33:42:023] InteractDebug:392339632
+[22:33:42:029] Interact Done:392339632
+[22:33:48:343] InteractDebug:392339632
+[22:33:48:353] Interact Done:392339632
+[22:33:54:621] InteractDebug:392339632
+[22:33:54:626] Interact Done:392339632
+[22:34:00:976] InteractDebug:392339632
+[22:34:00:982] Interact Done:392339632
+[22:34:07:253] InteractDebug:392339632
+[22:34:07:260] Interact Done:392339632
+[22:34:13:584] InteractDebug:392339632
+[22:34:13:587] Interact Done:392339632
+[22:34:19:841] InteractDebug:392339632
+[22:34:19:844] Interact Done:392339632
+[22:34:26:130] InteractDebug:392339632
+[22:34:26:135] Interact Done:392339632
+[22:34:32:437] InteractDebug:392339632
+[22:34:32:440] Interact Done:392339632
+[22:34:38:741] InteractDebug:392339632
+[22:34:38:743] Interact Done:392339632
+[22:34:45:049] InteractDebug:392339632
+[22:34:45:054] Interact Done:392339632
+[22:34:51:357] InteractDebug:392339632
+[22:34:51:358] Interact Done:392339632
+[22:34:57:620] InteractDebug:392339632
+[22:34:57:623] Interact Done:392339632
+[22:35:03:956] InteractDebug:392339632
+[22:35:03:961] Interact Done:392339632
+[22:35:10:226] InteractDebug:392339632
+[22:35:10:233] Interact Done:392339632
+[22:35:16:575] InteractDebug:392339632
+[22:35:16:579] Interact Done:392339632
+[22:35:22:855] InteractDebug:392339632
+[22:35:22:861] Interact Done:392339632
+[22:35:29:172] InteractDebug:392339632
+[22:35:29:177] Interact Done:392339632
+[22:35:35:502] InteractDebug:392339632
+[22:35:35:505] Interact Done:392339632
+[22:35:41:817] InteractDebug:392339632
+[22:35:41:818] Interact Done:392339632
+[22:35:48:117] InteractDebug:392339632
+[22:35:48:123] Interact Done:392339632
+[22:35:54:361] InteractDebug:392339632
+[22:35:54:364] Interact Done:392339632
+[22:36:00:643] InteractDebug:392339632
+[22:36:00:677] Interact Done:392339632
+[22:36:07:012] InteractDebug:392339632
+[22:36:07:013] Interact Done:392339632
+[22:36:13:261] InteractDebug:392339632
+[22:36:13:264] Interact Done:392339632
+[22:36:19:457] InteractDebug:392339632
+[22:36:19:458] Interact Done:392339632
+[22:36:25:727] InteractDebug:392339632
+[22:36:25:760] Interact Done:392339632
+[22:36:32:067] InteractDebug:392339632
+[22:36:32:067] Interact Done:392339632
+[22:36:38:369] InteractDebug:392339632
+[22:36:38:373] Interact Done:392339632
+[22:36:44:671] InteractDebug:392339632
+[22:36:44:704] Interact Done:392339632
+[22:36:51:001] InteractDebug:392339632
+[22:36:51:002] Interact Done:392339632
+[22:36:57:298] InteractDebug:392339632
+[22:36:57:330] Interact Done:392339632
+[22:37:03:582] InteractDebug:392339632
+[22:37:03:615] Interact Done:392339632
+[22:37:09:919] InteractDebug:392339632
+[22:37:09:951] Interact Done:392339632
+[22:37:16:214] InteractDebug:392339632
+[22:37:16:214] Interact Done:392339632
+[22:37:22:506] InteractDebug:392339632
+[22:37:22:510] Interact Done:392339632
+[22:37:28:774] InteractDebug:392339632
+[22:37:28:776] Interact Done:392339632
+[22:37:35:108] InteractDebug:392339632
+[22:37:35:140] Interact Done:392339632
+[22:37:41:434] InteractDebug:392339632
+[22:37:41:437] Interact Done:392339632
+[22:37:47:757] InteractDebug:392339632
+[22:37:47:758] Interact Done:392339632
+[22:37:54:067] InteractDebug:392339632
+[22:37:54:070] Interact Done:392339632
+[22:38:00:365] InteractDebug:392339632
+[22:38:00:373] Interact Done:392339632
+[22:38:06:570] InteractDebug:392339632
+[22:38:06:572] Interact Done:392339632
+[22:38:12:945] InteractDebug:392339632
+[22:38:12:978] Interact Done:392339632
+[22:38:19:230] InteractDebug:392339632
+[22:38:19:238] Interact Done:392339632
+[22:38:25:547] InteractDebug:392339632
+[22:38:25:552] Interact Done:392339632
+[22:38:31:850] InteractDebug:392339632
+[22:38:31:852] Interact Done:392339632
+[22:38:38:155] InteractDebug:392339632
+[22:38:38:156] Interact Done:392339632
+[22:38:44:475] InteractDebug:392339632
+[22:38:44:479] Interact Done:392339632
+[22:38:50:798] InteractDebug:392339632
+[22:38:50:800] Interact Done:392339632
+[22:38:57:076] InteractDebug:392339632
+[22:38:57:108] Interact Done:392339632
+[22:39:03:450] InteractDebug:392339632
+[22:39:03:484] Interact Done:392339632
+[22:39:09:765] InteractDebug:392339632
+[22:39:09:766] Interact Done:392339632
+[22:39:16:092] InteractDebug:392339632
+[22:39:16:121] Interact Done:392339632
+[22:39:22:379] InteractDebug:392339632
+[22:39:22:414] Interact Done:392339632
+[22:39:28:719] InteractDebug:392339632
+[22:39:28:751] Interact Done:392339632
+[22:39:35:026] InteractDebug:392339632
+[22:39:35:026] Interact Done:392339632
+[22:39:41:355] InteractDebug:392339632
+[22:39:41:355] Interact Done:392339632
+[22:39:47:661] InteractDebug:392339632
+[22:39:47:665] Interact Done:392339632
+[22:39:53:972] InteractDebug:392339632
+[22:39:53:975] Interact Done:392339632
+[22:40:00:246] InteractDebug:392339632
+[22:40:00:248] Interact Done:392339632
+[22:40:06:516] InteractDebug:392339632
+[22:40:06:519] Interact Done:392339632
+[22:40:12:746] InteractDebug:392339632
+[22:40:12:748] Interact Done:392339632
+[22:40:19:047] InteractDebug:392339632
+[22:40:19:081] Interact Done:392339632
+[22:40:25:317] InteractDebug:392339632
+[22:40:25:317] Interact Done:392339632
+[22:40:31:632] InteractDebug:392339632
+[22:40:31:665] Interact Done:392339632
+[22:40:37:932] InteractDebug:392339632
+[22:40:37:938] Interact Done:392339632
+[22:40:44:275] InteractDebug:392339632
+[22:40:44:277] Interact Done:392339632
+[22:40:50:599] InteractDebug:392339632
+[22:40:50:602] Interact Done:392339632
+[22:40:56:912] InteractDebug:392339632
+[22:40:56:916] Interact Done:392339632
+[22:41:03:190] InteractDebug:392339632
+[22:41:03:190] Interact Done:392339632
+[22:41:09:511] InteractDebug:392339632
+[22:41:09:512] Interact Done:392339632
+[22:41:15:819] InteractDebug:392339632
+[22:41:15:851] Interact Done:392339632
+[22:41:22:201] InteractDebug:392339632
+[22:41:22:203] Interact Done:392339632
+[22:41:28:478] InteractDebug:392339632
+[22:41:28:480] Interact Done:392339632
+[22:41:34:785] InteractDebug:392339632
+[22:41:34:787] Interact Done:392339632
+[22:41:41:071] InteractDebug:392339632
+[22:41:41:076] Interact Done:392339632
+[22:41:47:426] InteractDebug:392339632
+[22:41:47:432] Interact Done:392339632
+[22:41:53:752] InteractDebug:392339632
+[22:41:53:755] Interact Done:392339632
+[22:42:00:074] InteractDebug:392339632
+[22:42:00:078] Interact Done:392339632
+[22:42:06:360] InteractDebug:392339632
+[22:42:06:361] Interact Done:392339632
+[22:42:12:527] InteractDebug:392339632
+[22:42:12:547] Interact Done:392339632
+[22:42:18:838] InteractDebug:392339632
+[22:42:18:861] Interact Done:392339632
+[22:42:25:221] InteractDebug:392339632
+[22:42:25:243] Interact Done:392339632
+[22:42:31:532] InteractDebug:392339632
+[22:42:31:554] Interact Done:392339632
+[22:42:37:904] InteractDebug:392339632
+[22:42:37:918] Interact Done:392339632
+[22:42:44:227] InteractDebug:392339632
+[22:42:44:235] Interact Done:392339632
+[22:42:50:560] InteractDebug:392339632
+[22:42:50:574] Interact Done:392339632
+[22:42:56:912] InteractDebug:392339632
+[22:42:56:930] Interact Done:392339632
+[22:43:03:292] InteractDebug:392339632
+[22:43:03:307] Interact Done:392339632
+[22:43:09:607] InteractDebug:392339632
+[22:43:09:619] Interact Done:392339632
+[22:43:15:942] InteractDebug:392339632
+[22:43:15:954] Interact Done:392339632
+[22:43:22:243] InteractDebug:392339632
+[22:43:22:251] Interact Done:392339632
+[22:43:28:514] InteractDebug:392339632
+[22:43:28:529] Interact Done:392339632
+[22:43:34:832] InteractDebug:392339632
+[22:43:34:846] Interact Done:392339632
+[22:43:41:220] InteractDebug:392339632
+[22:43:41:229] Interact Done:392339632
+[22:43:47:534] InteractDebug:392339632
+[22:43:47:549] Interact Done:392339632
+[22:43:53:870] InteractDebug:392339632
+[22:43:53:884] Interact Done:392339632
+[22:44:00:224] InteractDebug:392339632
+[22:44:00:239] Interact Done:392339632
+[22:44:06:578] InteractDebug:392339632
+[22:44:06:591] Interact Done:392339632
+[22:44:12:911] InteractDebug:392339632
+[22:44:12:922] Interact Done:392339632
+[22:44:19:280] InteractDebug:392339632
+[22:44:19:292] Interact Done:392339632
+[22:44:25:590] InteractDebug:392339632
+[22:44:25:602] Interact Done:392339632
+[22:44:31:979] InteractDebug:392339632
+[22:44:31:993] Interact Done:392339632
+[22:44:38:282] InteractDebug:392339632
+[22:44:38:294] Interact Done:392339632
+[22:44:44:621] InteractDebug:392339632
+[22:44:44:630] Interact Done:392339632
+[22:44:50:961] InteractDebug:392339632
+[22:44:50:974] Interact Done:392339632
+[22:44:57:347] InteractDebug:392339632
+[22:44:57:360] Interact Done:392339632
+[22:45:03:712] InteractDebug:392339632
+[22:45:03:724] Interact Done:392339632
+[22:45:10:070] InteractDebug:392339632
+[22:45:10:079] Interact Done:392339632
+[22:45:16:391] InteractDebug:392339632
+[22:45:16:402] Interact Done:392339632
+[22:45:22:733] InteractDebug:392339632
+[22:45:22:742] Interact Done:392339632
+[22:45:29:052] InteractDebug:392339632
+[22:45:29:060] Interact Done:392339632
+[22:45:35:450] InteractDebug:392339632
+[22:45:35:462] Interact Done:392339632
+[22:45:41:761] InteractDebug:392339632
+[22:45:41:774] Interact Done:392339632
+[22:45:48:121] InteractDebug:392339632
+[22:45:48:136] Interact Done:392339632
+[22:45:54:444] InteractDebug:392339632
+[22:45:54:456] Interact Done:392339632
+[22:46:00:776] InteractDebug:392339632
+[22:46:00:782] Interact Done:392339632
+[22:46:07:117] InteractDebug:392339632
+[22:46:07:132] Interact Done:392339632
+[22:46:13:481] InteractDebug:392339632
+[22:46:13:495] Interact Done:392339632
+[22:46:19:803] InteractDebug:392339632
+[22:46:19:816] Interact Done:392339632
+[22:46:26:141] InteractDebug:392339632
+[22:46:26:156] Interact Done:392339632
+[22:46:32:471] InteractDebug:392339632
+[22:46:32:478] Interact Done:392339632
+[22:46:38:844] InteractDebug:392339632
+[22:46:38:857] Interact Done:392339632
+[22:46:45:177] InteractDebug:392339632
+[22:46:45:185] Interact Done:392339632
+[22:46:51:558] InteractDebug:392339632
+[22:46:51:567] Interact Done:392339632
+[22:46:57:865] InteractDebug:392339632
+[22:46:57:872] Interact Done:392339632
+[22:47:04:186] InteractDebug:392339632
+[22:47:04:199] Interact Done:392339632
+[22:47:10:544] InteractDebug:392339632
+[22:47:10:557] Interact Done:392339632
+[22:47:16:924] InteractDebug:392339632
+[22:47:16:936] Interact Done:392339632
+[22:47:23:221] InteractDebug:392339632
+[22:47:23:234] Interact Done:392339632
+[22:47:29:571] InteractDebug:392339632
+[22:47:29:581] Interact Done:392339632
+[22:47:35:893] InteractDebug:392339632
+[22:47:35:902] Interact Done:392339632
+[22:47:42:263] InteractDebug:392339632
+[22:47:42:273] Interact Done:392339632
+[22:47:48:566] InteractDebug:392339632
+[22:47:48:576] Interact Done:392339632
+[22:47:54:903] InteractDebug:392339632
+[22:47:54:915] Interact Done:392339632
+[22:48:01:072] InteractDebug:392339632
+[22:48:01:082] Interact Done:392339632
+[22:48:07:450] InteractDebug:392339632
+[22:48:07:460] Interact Done:392339632
+[22:48:13:771] InteractDebug:392339632
+[22:48:13:782] Interact Done:392339632
+[22:48:20:110] InteractDebug:392339632
+[22:48:20:119] Interact Done:392339632
+[22:48:26:403] InteractDebug:392339632
+[22:48:26:408] Interact Done:392339632
+[22:48:32:767] InteractDebug:392339632
+[22:48:32:774] Interact Done:392339632
+[22:48:39:074] InteractDebug:392339632
+[22:48:39:080] Interact Done:392339632
+[22:48:45:431] InteractDebug:392339632
+[22:48:45:439] Interact Done:392339632
+[22:48:51:729] InteractDebug:392339632
+[22:48:51:738] Interact Done:392339632
+[22:48:58:057] InteractDebug:392339632
+[22:48:58:066] Interact Done:392339632
+[22:49:04:386] InteractDebug:392339632
+[22:49:04:394] Interact Done:392339632
+[22:49:10:721] InteractDebug:392339632
+[22:49:10:731] Interact Done:392339632
+[22:49:17:046] InteractDebug:392339632
+[22:49:17:053] Interact Done:392339632
+[22:49:23:392] InteractDebug:392339632
+[22:49:23:402] Interact Done:392339632
+[22:49:29:690] InteractDebug:392339632
+[22:49:29:698] Interact Done:392339632
+[22:49:35:982] InteractDebug:392339632
+[22:49:36:004] Interact Done:392339632
+[22:49:42:272] InteractDebug:392339632
+[22:49:42:294] Interact Done:392339632
+[22:49:48:623] InteractDebug:392339632
+[22:49:48:645] Interact Done:392339632
+[22:49:54:918] InteractDebug:392339632
+[22:49:54:941] Interact Done:392339632
+[22:50:01:227] InteractDebug:392339632
+[22:50:01:252] Interact Done:392339632
+[22:50:07:527] InteractDebug:392339632
+[22:50:07:553] Interact Done:392339632
+[22:50:13:877] InteractDebug:392339632
+[22:50:13:898] Interact Done:392339632
+[22:50:20:226] InteractDebug:392339632
+[22:50:20:248] Interact Done:392339632
+[22:50:26:619] InteractDebug:392339632
+[22:50:26:645] Interact Done:392339632
+[22:50:32:923] InteractDebug:392339632
+[22:50:32:943] Interact Done:392339632
+[22:50:39:270] InteractDebug:392339632
+[22:50:39:291] Interact Done:392339632
+[22:50:45:569] InteractDebug:392339632
+[22:50:45:590] Interact Done:392339632
+[22:50:51:936] InteractDebug:392339632
+[22:50:51:963] Interact Done:392339632
+[22:50:58:236] InteractDebug:392339632
+[22:50:58:261] Interact Done:392339632
+[22:51:04:605] InteractDebug:392339632
+[22:51:04:623] Interact Done:392339632
+[22:51:10:910] InteractDebug:392339632
+[22:51:10:928] Interact Done:392339632
+[22:51:17:252] InteractDebug:392339632
+[22:51:17:273] Interact Done:392339632
+[22:51:23:604] InteractDebug:392339632
+[22:51:23:627] Interact Done:392339632
+[22:51:29:942] InteractDebug:392339632
+[22:51:29:967] Interact Done:392339632
+[22:51:36:246] InteractDebug:392339632
+[22:51:36:269] Interact Done:392339632
+[22:51:42:627] InteractDebug:392339632
+[22:51:42:648] Interact Done:392339632
+[22:51:48:959] InteractDebug:392339632
+[22:51:48:979] Interact Done:392339632
+[22:51:55:335] InteractDebug:392339632
+[22:51:55:361] Interact Done:392339632
+[22:52:01:643] InteractDebug:392339632
+[22:52:01:662] Interact Done:392339632
+[22:52:07:976] InteractDebug:392339632
+[22:52:07:994] Interact Done:392339632
+[22:52:14:267] InteractDebug:392339632
+[22:52:14:293] Interact Done:392339632
+[22:52:20:652] InteractDebug:392339632
+[22:52:20:671] Interact Done:392339632
+[22:52:26:989] InteractDebug:392339632
+[22:52:27:012] Interact Done:392339632
+[22:52:33:335] InteractDebug:392339632
+[22:52:33:351] Interact Done:392339632
+[22:52:39:641] InteractDebug:392339632
+[22:52:39:661] Interact Done:392339632
+[22:52:45:989] InteractDebug:392339632
+[22:52:46:006] Interact Done:392339632
+[22:52:52:287] InteractDebug:392339632
+[22:52:52:306] Interact Done:392339632
+[22:52:58:651] InteractDebug:392339632
+[22:52:58:670] Interact Done:392339632
+[22:53:04:966] InteractDebug:392339632
+[22:53:04:989] Interact Done:392339632
+[22:53:11:297] InteractDebug:392339632
+[22:53:11:327] Interact Done:392339632
+[22:53:17:612] InteractDebug:392339632
+[22:53:17:632] Interact Done:392339632
+[22:53:23:959] InteractDebug:392339632
+[22:53:23:986] Interact Done:392339632
+[22:53:30:325] InteractDebug:392339632
+[22:53:30:344] Interact Done:392339632
+[22:53:36:744] InteractDebug:392339632
+[22:53:36:766] Interact Done:392339632
+[22:53:43:011] InteractDebug:392339632
+[22:53:43:037] Interact Done:392339632
+[22:53:49:323] InteractDebug:392339632
+[22:53:49:343] Interact Done:392339632
+[22:53:55:629] InteractDebug:392339632
+[22:53:55:652] Interact Done:392339632
+[22:54:02:018] InteractDebug:392339632
+[22:54:02:040] Interact Done:392339632
+[22:54:08:335] InteractDebug:392339632
+[22:54:08:354] Interact Done:392339632
+[22:54:14:719] InteractDebug:392339632
+[22:54:14:743] Interact Done:392339632
+[22:54:21:052] InteractDebug:392339632
+[22:54:21:073] Interact Done:392339632
+[22:54:27:388] InteractDebug:392339632
+[22:54:27:409] Interact Done:392339632
+[22:54:33:727] InteractDebug:392339632
+[22:54:33:746] Interact Done:392339632
+[22:54:40:081] InteractDebug:392339632
+[22:54:40:101] Interact Done:392339632
+[22:54:46:399] InteractDebug:392339632
+[22:54:46:417] Interact Done:392339632
+[22:54:52:776] InteractDebug:392339632
+[22:54:52:796] Interact Done:392339632
+[22:54:59:121] InteractDebug:392339632
+[22:54:59:136] Interact Done:392339632
+[22:55:05:525] InteractDebug:392339632
+[22:55:05:547] Interact Done:392339632
+[22:55:11:835] InteractDebug:392339632
+[22:55:11:860] Interact Done:392339632
+[22:55:18:181] InteractDebug:392339632
+[22:55:18:199] Interact Done:392339632
+[22:55:24:501] InteractDebug:392339632
+[22:55:24:521] Interact Done:392339632
+[22:55:30:876] InteractDebug:392339632
+[22:55:30:895] Interact Done:392339632
+[22:55:37:221] InteractDebug:392339632
+[22:55:37:239] Interact Done:392339632
+[22:55:43:564] InteractDebug:392339632
+[22:55:43:582] Interact Done:392339632
+[22:55:49:870] InteractDebug:392339632
+[22:55:49:884] Interact Done:392339632
+[22:55:56:224] InteractDebug:392339632
+[22:55:56:239] Interact Done:392339632
+[22:56:02:524] InteractDebug:392339632
+[22:56:02:542] Interact Done:392339632
+[22:56:08:896] InteractDebug:392339632
+[22:56:08:910] Interact Done:392339632
+[22:56:15:188] InteractDebug:392339632
+[22:56:15:201] Interact Done:392339632
+[22:56:21:516] InteractDebug:392339632
+[22:56:21:533] Interact Done:392339632
+[22:56:27:843] InteractDebug:392339632
+[22:56:27:856] Interact Done:392339632
+[22:56:34:175] InteractDebug:392339632
+[22:56:34:188] Interact Done:392339632
+[22:56:40:520] InteractDebug:392339632
+[22:56:40:531] Interact Done:392339632
+[22:56:46:907] InteractDebug:392339632
+[22:56:46:922] Interact Done:392339632
+[22:56:53:250] InteractDebug:392339632
+[22:56:53:269] Interact Done:392339632
+[22:56:59:593] InteractDebug:392339632
+[22:56:59:610] Interact Done:392339632
+[22:57:05:905] InteractDebug:392339632
+[22:57:05:918] Interact Done:392339632
+[22:57:12:287] InteractDebug:392339632
+[22:57:12:302] Interact Done:392339632
+[22:57:18:588] InteractDebug:392339632
+[22:57:18:602] Interact Done:392339632
+[22:57:24:949] InteractDebug:392339632
+[22:57:24:960] Interact Done:392339632
+[22:57:31:245] InteractDebug:392339632
+[22:57:31:264] Interact Done:392339632
+[22:57:37:554] InteractDebug:392339632
+[22:57:37:580] Interact Done:392339632
+[22:57:43:889] InteractDebug:392339632
+[22:57:43:916] Interact Done:392339632
+[22:57:50:227] InteractDebug:392339632
+[22:57:50:256] Interact Done:392339632
+[22:57:56:566] InteractDebug:392339632
+[22:57:56:593] Interact Done:392339632
+[22:58:02:897] InteractDebug:392339632
+[22:58:02:912] Interact Done:392339632
+[22:58:09:204] InteractDebug:392339632
+[22:58:09:217] Interact Done:392339632
+[22:58:15:570] InteractDebug:392339632
+[22:58:15:580] Interact Done:392339632
+[22:58:21:860] InteractDebug:392339632
+[22:58:21:870] Interact Done:392339632
+[22:58:28:175] InteractDebug:392339632
+[22:58:28:179] Interact Done:392339632
+[22:58:34:422] InteractDebug:392339632
+[22:58:34:433] Interact Done:392339632
+[22:58:40:753] InteractDebug:392339632
+[22:58:40:766] Interact Done:392339632
+[22:58:47:097] InteractDebug:392339632
+[22:58:47:107] Interact Done:392339632
+[22:58:53:421] InteractDebug:392339632
+[22:58:53:436] Interact Done:392339632
+[22:58:59:728] InteractDebug:392339632
+[22:58:59:732] Interact Done:392339632
+[22:59:06:110] InteractDebug:392339632
+[22:59:06:130] Interact Done:392339632
+[22:59:12:424] InteractDebug:392339632
+[22:59:12:437] Interact Done:392339632
+[22:59:18:798] InteractDebug:392339632
+[22:59:18:818] Interact Done:392339632
+[22:59:25:110] InteractDebug:392339632
+[22:59:25:120] Interact Done:392339632
+[22:59:31:440] InteractDebug:392339632
+[22:59:31:452] Interact Done:392339632
+[22:59:37:784] InteractDebug:392339632
+[22:59:37:796] Interact Done:392339632
+[22:59:44:147] InteractDebug:392339632
+[22:59:44:160] Interact Done:392339632
+[22:59:50:491] InteractDebug:392339632
+[22:59:50:503] Interact Done:392339632
+[22:59:56:843] InteractDebug:392339632
+[22:59:56:861] Interact Done:392339632
+[23:00:03:152] InteractDebug:392339632
+[23:00:03:170] Interact Done:392339632
+[23:00:09:510] InteractDebug:392339632
+[23:00:09:530] Interact Done:392339632
+[23:00:15:819] InteractDebug:392339632
+[23:00:15:840] Interact Done:392339632
+[23:00:22:204] InteractDebug:392339632
+[23:00:22:221] Interact Done:392339632
+[23:00:28:507] InteractDebug:392339632
+[23:00:28:522] Interact Done:392339632
+[23:00:34:855] InteractDebug:392339632
+[23:00:34:872] Interact Done:392339632
+[23:00:41:166] InteractDebug:392339632
+[23:00:41:182] Interact Done:392339632
+[23:00:47:516] InteractDebug:392339632
+[23:00:47:532] Interact Done:392339632
+[23:00:53:852] InteractDebug:392339632
+[23:00:53:870] Interact Done:392339632
+[23:01:00:167] InteractDebug:392339632
+[23:01:00:186] Interact Done:392339632
+[23:01:06:484] InteractDebug:392339632
+[23:01:06:504] Interact Done:392339632
+[23:01:12:749] InteractDebug:392339632
+[23:01:12:758] Interact Done:392339632
+[23:01:19:059] InteractDebug:392339632
+[23:01:19:071] Interact Done:392339632
+[23:01:25:423] InteractDebug:392339632
+[23:01:25:438] Interact Done:392339632
+[23:01:31:730] InteractDebug:392339632
+[23:01:31:747] Interact Done:392339632
+[23:01:38:107] InteractDebug:392339632
+[23:01:38:119] Interact Done:392339632
+[23:01:44:454] InteractDebug:392339632
+[23:01:44:465] Interact Done:392339632
+[23:01:50:800] InteractDebug:392339632
+[23:01:50:812] Interact Done:392339632
+[23:01:57:130] InteractDebug:392339632
+[23:01:57:143] Interact Done:392339632
+[23:02:03:474] InteractDebug:392339632
+[23:02:03:484] Interact Done:392339632
+[23:02:09:830] InteractDebug:392339632
+[23:02:09:835] Interact Done:392339632
+[23:02:16:162] InteractDebug:392339632
+[23:02:16:169] Interact Done:392339632
+[23:02:22:503] InteractDebug:392339632
+[23:02:22:514] Interact Done:392339632
+[23:02:28:898] InteractDebug:392339632
+[23:02:28:910] Interact Done:392339632
+[23:02:35:199] InteractDebug:392339632
+[23:02:35:209] Interact Done:392339632
+[23:02:41:553] InteractDebug:392339632
+[23:02:41:565] Interact Done:392339632
+[23:02:47:865] InteractDebug:392339632
+[23:02:47:874] Interact Done:392339632
+[23:02:54:187] InteractDebug:392339632
+[23:02:54:198] Interact Done:392339632
+[23:03:00:511] InteractDebug:392339632
+[23:03:00:518] Interact Done:392339632
+[23:03:06:832] InteractDebug:392339632
+[23:03:06:848] Interact Done:392339632
+[23:03:13:187] InteractDebug:392339632
+[23:03:13:207] Interact Done:392339632
+[23:03:19:533] InteractDebug:392339632
+[23:03:19:549] Interact Done:392339632
+[23:03:25:852] InteractDebug:392339632
+[23:03:25:867] Interact Done:392339632
+[23:03:32:227] InteractDebug:392339632
+[23:03:32:246] Interact Done:392339632
+[23:03:38:453] InteractDebug:392339632
+[23:03:38:476] Interact Done:392339632
+[23:03:44:829] InteractDebug:392339632
+[23:03:44:843] Interact Done:392339632
+[23:03:51:151] InteractDebug:392339632
+[23:03:51:171] Interact Done:392339632
+[23:03:57:481] InteractDebug:392339632
+[23:03:57:496] Interact Done:392339632
+[23:04:03:828] InteractDebug:392339632
+[23:04:03:848] Interact Done:392339632
+[23:04:10:166] InteractDebug:392339632
+[23:04:10:180] Interact Done:392339632
+[23:04:16:476] InteractDebug:392339632
+[23:04:16:490] Interact Done:392339632
+[23:04:22:840] InteractDebug:392339632
+[23:04:22:867] Interact Done:392339632
+[23:04:29:143] InteractDebug:392339632
+[23:04:29:160] Interact Done:392339632
+[23:04:35:505] InteractDebug:392339632
+[23:04:35:523] Interact Done:392339632
+[23:04:41:796] InteractDebug:392339632
+[23:04:41:809] Interact Done:392339632
+[23:04:48:103] InteractDebug:392339632
+[23:04:48:120] Interact Done:392339632
+[23:04:54:392] InteractDebug:392339632
+[23:04:54:412] Interact Done:392339632
+[23:05:00:752] InteractDebug:392339632
+[23:05:00:765] Interact Done:392339632
+[23:05:07:137] InteractDebug:392339632
+[23:05:07:156] Interact Done:392339632
+[23:05:13:511] InteractDebug:392339632
+[23:05:13:533] Interact Done:392339632
+[23:05:19:940] InteractDebug:392339632
+[23:05:19:959] Interact Done:392339632
+[23:05:26:353] InteractDebug:392339632
+[23:05:26:372] Interact Done:392339632
+[23:05:32:471] InteractDebug:392339632
+[23:05:32:493] Interact Done:392339632
+[23:05:38:827] InteractDebug:392339632
+[23:05:38:828] Interact Done:392339632
+[23:05:45:130] InteractDebug:392339632
+[23:05:45:159] Interact Done:392339632
+[23:05:51:474] InteractDebug:392339632
+[23:05:51:502] Interact Done:392339632
+[23:05:57:771] InteractDebug:392339632
+[23:05:57:796] Interact Done:392339632
+[23:06:04:110] InteractDebug:392339632
+[23:06:04:139] Interact Done:392339632
+[23:06:10:440] InteractDebug:392339632
+[23:06:10:442] Interact Done:392339632
+[23:06:16:742] InteractDebug:392339632
+[23:06:16:771] Interact Done:392339632
+[23:06:23:056] InteractDebug:392339632
+[23:06:23:082] Interact Done:392339632
+[23:06:29:398] InteractDebug:392339632
+[23:06:29:427] Interact Done:392339632
+[23:06:35:689] InteractDebug:392339632
+[23:06:35:718] Interact Done:392339632
+[23:06:42:086] InteractDebug:392339632
+[23:06:42:104] Interact Done:392339632
+[23:06:48:399] InteractDebug:392339632
+[23:06:48:418] Interact Done:392339632
+[23:06:54:733] InteractDebug:392339632
+[23:06:54:747] Interact Done:392339632
+[23:07:01:068] InteractDebug:392339632
+[23:07:01:083] Interact Done:392339632
+[23:07:07:413] InteractDebug:392339632
+[23:07:07:431] Interact Done:392339632
+[23:07:13:753] InteractDebug:392339632
+[23:07:13:772] Interact Done:392339632
+[23:07:20:083] InteractDebug:392339632
+[23:07:20:097] Interact Done:392339632
+[23:07:26:391] InteractDebug:392339632
+[23:07:26:409] Interact Done:392339632
+[23:07:32:749] InteractDebug:392339632
+[23:07:32:770] Interact Done:392339632
+[23:07:39:069] InteractDebug:392339632
+[23:07:39:079] Interact Done:392339632
+[23:07:45:421] InteractDebug:392339632
+[23:07:45:439] Interact Done:392339632
+[23:07:51:698] InteractDebug:392339632
+[23:07:51:713] Interact Done:392339632
+[23:07:58:033] InteractDebug:392339632
+[23:07:58:044] Interact Done:392339632
+[23:08:04:330] InteractDebug:392339632
+[23:08:04:343] Interact Done:392339632
+[23:08:10:687] InteractDebug:392339632
+[23:08:10:704] Interact Done:392339632
+[23:08:17:013] InteractDebug:392339632
+[23:08:17:026] Interact Done:392339632
+[23:08:23:329] InteractDebug:392339632
+[23:08:23:343] Interact Done:392339632
+[23:08:29:631] InteractDebug:392339632
+[23:08:29:646] Interact Done:392339632
+[23:08:35:958] InteractDebug:392339632
+[23:08:35:969] Interact Done:392339632
+[23:08:42:254] InteractDebug:392339632
+[23:08:42:264] Interact Done:392339632
+[23:08:48:609] InteractDebug:392339632
+[23:08:48:623] Interact Done:392339632
+[23:08:54:884] InteractDebug:392339632
+[23:08:54:897] Interact Done:392339632
+[23:09:01:218] InteractDebug:392339632
+[23:09:01:227] Interact Done:392339632
+[23:09:07:517] InteractDebug:392339632
+[23:09:07:532] Interact Done:392339632
+[23:09:13:848] InteractDebug:392339632
+[23:09:13:866] Interact Done:392339632
+[23:09:20:138] InteractDebug:392339632
+[23:09:20:162] Interact Done:392339632
+[23:09:26:500] InteractDebug:392339632
+[23:09:26:522] Interact Done:392339632
+[23:09:32:818] InteractDebug:392339632
+[23:09:32:843] Interact Done:392339632
+[23:09:39:168] InteractDebug:392339632
+[23:09:39:188] Interact Done:392339632
+[23:09:45:489] InteractDebug:392339632
+[23:09:45:512] Interact Done:392339632
+[23:09:51:872] InteractDebug:392339632
+[23:09:51:894] Interact Done:392339632
+[23:09:58:168] InteractDebug:392339632
+[23:09:58:189] Interact Done:392339632
+[23:10:04:538] InteractDebug:392339632
+[23:10:04:555] Interact Done:392339632
+[23:10:10:861] InteractDebug:392339632
+[23:10:10:887] Interact Done:392339632
+[23:10:17:217] InteractDebug:392339632
+[23:10:17:242] Interact Done:392339632
+[23:10:23:579] InteractDebug:392339632
+[23:10:23:603] Interact Done:392339632
+[23:10:29:930] InteractDebug:392339632
+[23:10:29:948] Interact Done:392339632
+[23:10:36:236] InteractDebug:392339632
+[23:10:36:265] Interact Done:392339632
+[23:10:42:621] InteractDebug:392339632
+[23:10:42:646] Interact Done:392339632
+[23:10:48:970] InteractDebug:392339632
+[23:10:48:987] Interact Done:392339632
+[23:10:55:345] InteractDebug:392339632
+[23:10:55:365] Interact Done:392339632
+[23:11:01:668] InteractDebug:392339632
+[23:11:01:689] Interact Done:392339632
+[23:11:08:011] InteractDebug:392339632
+[23:11:08:031] Interact Done:392339632
+[23:11:14:325] InteractDebug:392339632
+[23:11:14:343] Interact Done:392339632
+[23:11:20:708] InteractDebug:392339632
+[23:11:20:725] Interact Done:392339632
+[23:11:27:041] InteractDebug:392339632
+[23:11:27:059] Interact Done:392339632
+[23:11:33:388] InteractDebug:392339632
+[23:11:33:412] Interact Done:392339632
+[23:11:39:719] InteractDebug:392339632
+[23:11:39:743] Interact Done:392339632
+[23:11:46:052] InteractDebug:392339632
+[23:11:46:071] Interact Done:392339632
+[23:11:52:350] InteractDebug:392339632
+[23:11:52:367] Interact Done:392339632
+[23:11:58:619] InteractDebug:392339632
+[23:11:58:636] Interact Done:392339632
+[23:12:04:921] InteractDebug:392339632
+[23:12:04:941] Interact Done:392339632
+[23:12:11:259] InteractDebug:392339632
+[23:12:11:277] Interact Done:392339632
+[23:12:17:580] InteractDebug:392339632
+[23:12:17:606] Interact Done:392339632
+[23:12:23:924] InteractDebug:392339632
+[23:12:23:954] Interact Done:392339632
+[23:12:30:311] InteractDebug:392339632
+[23:12:30:331] Interact Done:392339632
+[23:12:36:669] InteractDebug:392339632
+[23:12:36:696] Interact Done:392339632
+[23:12:42:997] InteractDebug:392339632
+[23:12:43:026] Interact Done:392339632
+[23:12:49:351] InteractDebug:392339632
+[23:12:49:375] Interact Done:392339632
+[23:12:55:665] InteractDebug:392339632
+[23:12:55:691] Interact Done:392339632
+[23:13:02:044] InteractDebug:392339632
+[23:13:02:064] Interact Done:392339632
+[23:13:08:375] InteractDebug:392339632
+[23:13:08:395] Interact Done:392339632
+[23:13:14:695] InteractDebug:392339632
+[23:13:14:716] Interact Done:392339632
+[23:13:21:035] InteractDebug:392339632
+[23:13:21:059] Interact Done:392339632
+[23:13:27:368] InteractDebug:392339632
+[23:13:27:394] Interact Done:392339632
+[23:13:33:708] InteractDebug:392339632
+[23:13:33:722] Interact Done:392339632
+[23:13:39:960] InteractDebug:392339632
+[23:13:39:983] Interact Done:392339632
+[23:13:46:302] InteractDebug:392339632
+[23:13:46:323] Interact Done:392339632
+[23:13:52:637] InteractDebug:392339632
+[23:13:52:657] Interact Done:392339632
+[23:13:58:930] InteractDebug:392339632
+[23:13:58:949] Interact Done:392339632
+[23:14:05:274] InteractDebug:392339632
+[23:14:05:281] Interact Done:392339632
+[23:14:11:558] InteractDebug:392339632
+[23:14:11:561] Interact Done:392339632
+[23:14:17:884] InteractDebug:392339632
+[23:14:17:886] Interact Done:392339632
+[23:14:24:155] InteractDebug:392339632
+[23:14:24:159] Interact Done:392339632
+[23:14:30:479] InteractDebug:392339632
+[23:14:30:485] Interact Done:392339632
+[23:14:36:774] InteractDebug:392339632
+[23:14:36:783] Interact Done:392339632
+[23:14:43:086] InteractDebug:392339632
+[23:14:43:092] Interact Done:392339632
+[23:14:49:419] InteractDebug:392339632
+[23:14:49:423] Interact Done:392339632
+[23:14:55:693] InteractDebug:392339632
+[23:14:55:696] Interact Done:392339632
+[23:15:01:969] InteractDebug:392339632
+[23:15:01:977] Interact Done:392339632
+[23:15:08:327] InteractDebug:392339632
+[23:15:08:330] Interact Done:392339632
+[23:15:14:615] InteractDebug:392339632
+[23:15:14:621] Interact Done:392339632
+[23:15:20:969] InteractDebug:392339632
+[23:15:20:977] Interact Done:392339632
+[23:15:27:242] InteractDebug:392339632
+[23:15:27:245] Interact Done:392339632
+[23:15:33:562] InteractDebug:392339632
+[23:15:33:568] Interact Done:392339632
+[23:15:39:881] InteractDebug:392339632
+[23:15:39:884] Interact Done:392339632
+[23:15:46:234] InteractDebug:392339632
+[23:15:46:242] Interact Done:392339632
+[23:15:52:552] InteractDebug:392339632
+[23:15:52:562] Interact Done:392339632
+[23:15:58:878] InteractDebug:392339632
+[23:15:58:887] Interact Done:392339632
+[23:16:05:158] InteractDebug:392339632
+[23:16:05:161] Interact Done:392339632
+[23:16:11:521] InteractDebug:392339632
+[23:16:11:526] Interact Done:392339632
+[23:16:17:808] InteractDebug:392339632
+[23:16:17:813] Interact Done:392339632
+[23:16:24:156] InteractDebug:392339632
+[23:16:24:161] Interact Done:392339632
+[23:16:30:448] InteractDebug:392339632
+[23:16:30:455] Interact Done:392339632
+[23:16:36:731] InteractDebug:392339632
+[23:16:36:733] Interact Done:392339632
+[23:16:43:009] InteractDebug:392339632
+[23:16:43:012] Interact Done:392339632
+[23:16:49:312] InteractDebug:392339632
+[23:16:49:313] Interact Done:392339632
+[23:16:55:602] InteractDebug:392339632
+[23:16:55:607] Interact Done:392339632
+[23:17:01:911] InteractDebug:392339632
+[23:17:01:915] Interact Done:392339632
+[23:17:08:176] InteractDebug:392339632
+[23:17:08:178] Interact Done:392339632
+[23:17:14:521] InteractDebug:392339632
+[23:17:14:527] Interact Done:392339632
+[23:17:20:792] InteractDebug:392339632
+[23:17:20:796] Interact Done:392339632
+[23:17:27:118] InteractDebug:392339632
+[23:17:27:121] Interact Done:392339632
+[23:17:33:382] InteractDebug:392339632
+[23:17:33:413] Interact Done:392339632
+[23:17:38:846] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en c:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[23:17:39:708] InteractDebug:392339632
+[23:17:39:710] Interact Done:392339632
+[23:17:46:005] InteractDebug:392339632
+[23:17:46:013] Interact Done:392339632
+[23:17:52:323] InteractDebug:392339632
+[23:17:52:325] Interact Done:392339632
+[23:17:58:614] InteractDebug:392339632
+[23:17:58:619] Interact Done:392339632
+[23:18:04:913] InteractDebug:392339632
+[23:18:04:920] Interact Done:392339632
+[23:18:11:179] InteractDebug:392339632
+[23:18:11:182] Interact Done:392339632
+[23:18:17:500] InteractDebug:392339632
+[23:18:17:502] Interact Done:392339632
+[23:18:23:753] InteractDebug:392339632
+[23:18:23:757] Interact Done:392339632
+[23:18:30:084] InteractDebug:392339632
+[23:18:30:090] Interact Done:392339632
+[23:18:36:346] InteractDebug:392339632
+[23:18:36:357] Interact Done:392339632
+[23:18:42:655] InteractDebug:392339632
+[23:18:42:657] Interact Done:392339632
+[23:18:48:963] InteractDebug:392339632
+[23:18:48:966] Interact Done:392339632
+[23:18:55:269] InteractDebug:392339632
+[23:18:55:278] Interact Done:392339632
+[23:19:01:570] InteractDebug:392339632
+[23:19:01:577] Interact Done:392339632
+[23:19:07:895] InteractDebug:392339632
+[23:19:07:905] Interact Done:392339632
+[23:19:14:173] InteractDebug:392339632
+[23:19:14:177] Interact Done:392339632
+[23:19:20:492] InteractDebug:392339632
+[23:19:20:496] Interact Done:392339632
+[23:19:26:758] InteractDebug:392339632
+[23:19:26:762] Interact Done:392339632
+[23:19:33:095] InteractDebug:392339632
+[23:19:33:097] Interact Done:392339632
+[23:19:39:361] InteractDebug:392339632
+[23:19:39:368] Interact Done:392339632
+[23:19:45:658] InteractDebug:392339632
+[23:19:45:663] Interact Done:392339632
+[23:19:51:951] InteractDebug:392339632
+[23:19:51:952] Interact Done:392339632
+[23:19:58:236] InteractDebug:392339632
+[23:19:58:238] Interact Done:392339632
+[23:20:04:510] InteractDebug:392339632
+[23:20:04:512] Interact Done:392339632
+[23:20:10:807] InteractDebug:392339632
+[23:20:10:810] Interact Done:392339632
+[23:20:17:076] InteractDebug:392339632
+[23:20:17:107] Interact Done:392339632
+[23:20:23:416] InteractDebug:392339632
+[23:20:23:419] Interact Done:392339632
+[23:20:29:681] InteractDebug:392339632
+[23:20:29:714] Interact Done:392339632
+[23:20:36:031] InteractDebug:392339632
+[23:20:36:063] Interact Done:392339632
+[23:20:42:315] InteractDebug:392339632
+[23:20:42:318] Interact Done:392339632
+[23:20:48:531] InteractDebug:392339632
+[23:20:48:532] Interact Done:392339632
+[23:20:54:823] InteractDebug:392339632
+[23:20:54:855] Interact Done:392339632
+[23:21:01:135] InteractDebug:392339632
+[23:21:01:168] Interact Done:392339632
+[23:21:07:466] InteractDebug:392339632
+[23:21:07:471] Interact Done:392339632
+[23:21:13:790] InteractDebug:392339632
+[23:21:13:795] Interact Done:392339632
+[23:21:20:056] InteractDebug:392339632
+[23:21:20:090] Interact Done:392339632
+[23:21:26:419] InteractDebug:392339632
+[23:21:26:420] Interact Done:392339632
+[23:21:32:688] InteractDebug:392339632
+[23:21:32:688] Interact Done:392339632
+[23:21:39:029] InteractDebug:392339632
+[23:21:39:031] Interact Done:392339632
+[23:21:45:290] InteractDebug:392339632
+[23:21:45:320] Interact Done:392339632
+[23:21:51:617] InteractDebug:392339632
+[23:21:51:618] Interact Done:392339632
+[23:21:57:934] InteractDebug:392339632
+[23:21:57:964] Interact Done:392339632
+[23:22:04:312] InteractDebug:392339632
+[23:22:04:316] Interact Done:392339632
+[23:22:10:629] InteractDebug:392339632
+[23:22:10:664] Interact Done:392339632
+[23:22:16:973] InteractDebug:392339632
+[23:22:16:978] Interact Done:392339632
+[23:22:23:251] InteractDebug:392339632
+[23:22:23:253] Interact Done:392339632
+[23:22:29:609] InteractDebug:392339632
+[23:22:29:610] Interact Done:392339632
+[23:22:35:870] InteractDebug:392339632
+[23:22:35:870] Interact Done:392339632
+[23:22:42:207] InteractDebug:392339632
+[23:22:42:216] Interact Done:392339632
+[23:22:48:485] InteractDebug:392339632
+[23:22:48:489] Interact Done:392339632
+[23:22:54:799] InteractDebug:392339632
+[23:22:54:801] Interact Done:392339632
+[23:23:01:099] InteractDebug:392339632
+[23:23:01:161] Interact Done:392339632
+[23:23:07:180] InteractDebug:392339632
+[23:23:07:191] Interact Done:392339632
+[23:23:13:111] InteractDebug:392339632
+[23:23:13:123] Interact Done:392339632
+[23:23:16:190] Stop called!
+[23:23:17:051] Wow exited, Honorbuddy stopped!
+[23:23:26:174] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.Lua.GetReturnValues(String lua, String scriptName)
+   at Styx.WoWInternals.Lua.GetReturnVal[T](String lua, UInt32 retVal)
+   at Styx.Logic.Inventory.Frames.Frame.get_IsVisible()
+   at Bots.Grind.LevelBot.smethod_16()
+   at Bots.Grind.LevelBot.smethod_129(Object ret)
+   at TreeSharp.Wait.Class198.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Sequence.Class193.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[23:23:26:174] Cleared POI - Reason Exception in Root.Tick()
+[23:23:26:174] Cleared POI
+[23:23:26:188] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()

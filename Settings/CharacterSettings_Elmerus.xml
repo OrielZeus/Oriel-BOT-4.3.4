@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CharacterSettings>
+  <FoodAmount>0</FoodAmount>
+  <DrinkAmount>0</DrinkAmount>
+  <EnabledPlugins>
+    <Entry>AutoEquip2</Entry>
+    <Entry>Questhelper - ItemForAura</Entry>
+    <Entry>Questhelper - ItemForAura</Entry>
+    <Entry>Refreshment Detection</Entry>
+    <Entry>Talented</Entry>
+  </EnabledPlugins>
+  <FormLocationX>-8</FormLocationX>
+  <FormLocationY>-8</FormLocationY>
+  <FormWidth>396</FormWidth>
+  <FormHeight>302</FormHeight>
+  <!--The last selected index used by the Combobox in the form.-->
+  <SelectedBotIndex>13</SelectedBotIndex>
+  <!--Allow the bot to use flight paths. (Note: this will also allow the bot to interact with new flightmasters to learn new connections.-->
+  <UseFlightPaths>False</UseFlightPaths>
+  <FindMountAutomatically>False</FindMountAutomatically>
+  <UseRandomMount>False</UseRandomMount>
+  <MailRecipient></MailRecipient>
+  <FoodName>58268</FoodName>
+  <DrinkName>58257</DrinkName>
+  <MountName>61447</MountName>
+  <FlyingMountName>93326</FlyingMountName>
+  <LootMobs>True</LootMobs>
+  <SkinMobs>False</SkinMobs>
+  <NinjaSkin>False</NinjaSkin>
+  <LootChests>True</LootChests>
+  <HarvestMinerals>False</HarvestMinerals>
+  <HarvestHerbs>False</HarvestHerbs>
+  <UseMount>False</UseMount>
+  <PullDistance>25</PullDistance>
+  <LootRadius>45</LootRadius>
+  <FindVendorsAutomatically>True</FindVendorsAutomatically>
+  <TrainNewSkills>True</TrainNewSkills>
+  <LearnFlightPaths>True</LearnFlightPaths>
+  <LastUsedPath>D:\HB elmer\HB elmer 4.3.4\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Blood Elf [Kick].xml</LastUsedPath>
+  <MountDistance>75</MountDistance>
+  <RessAtSpiritHealers>False</RessAtSpiritHealers>
+</CharacterSettings>

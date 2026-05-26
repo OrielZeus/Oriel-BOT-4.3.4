@@ -1,0 +1,434 @@
+[12:40:39 PM:079] Logging in...
+[12:40:41 PM:111] Logged into CodeDeception local server
+[12:40:42 PM:272] Attached to WoW with ID 11720
+[12:40:42 PM:590] Honorbuddy v2.0.0.5883 started!
+[12:40:42 PM:591] Using WoW with process ID 11720
+[12:40:42 PM:591] Platform: Microsoft Windows NT 6.2.9200.0
+[12:40:42 PM:591] Executable Path: E:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[12:40:42 PM:593] Character is a level 85 BloodElf Priest
+[12:40:42 PM:594] Current zone is Monte Hyjal
+[12:40:42 PM:607] New bot added!: ArchaeologyBuddy
+[12:40:42 PM:780] [Instancebuddy]: ----------------------------------------------------------------------
+[12:40:42 PM:781] [Instancebuddy]: Currently supported tanking dungeons :
+[12:40:42 PM:782] [Instancebuddy]: (This list will update itself automatically)
+[12:40:42 PM:782] [Instancebuddy]: 
+[12:40:42 PM:782] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[12:40:42 PM:782] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[12:40:42 PM:782] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[12:40:42 PM:782] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[12:40:42 PM:782] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[12:40:42 PM:782] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[12:40:42 PM:782] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[12:40:42 PM:782] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[12:40:42 PM:782] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[12:40:42 PM:782] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[12:40:42 PM:782] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[12:40:42 PM:782] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[12:40:42 PM:782] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[12:40:42 PM:782] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[12:40:42 PM:782] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[12:40:42 PM:782] [Instancebuddy]: ----------------------------------------------------------------------
+[12:40:43 PM:035] New bot added!: Instancebuddy
+[12:40:43 PM:037] New bot added!: BGBuddy
+[12:40:43 PM:066] New bot added!: Gatherbuddy2
+[12:40:43 PM:068] New bot added!: Grind Bot
+[12:40:43 PM:070] New bot added!: Questing
+[12:40:43 PM:080] New bot added!: Mixed Mode
+[12:40:43 PM:083] New bot added!: PartyBot
+[12:40:46 PM:810] New bot added!: Combat Bot
+[12:40:46 PM:810] New bot added!: ProfessionBuddy
+[12:40:46 PM:822] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[12:40:46 PM:822] KillBetweenHotspots: True
+[12:40:46 PM:822] AdvancedSettingsMode: True
+[12:40:46 PM:822] LogoutForInactivity: True
+[12:40:46 PM:822] LogoutInactivityTimer: 10
+[12:40:46 PM:822] LogoutInactivityUseForceQuit: False
+[12:40:46 PM:822] ProfileDebuggingMode: False
+[12:40:46 PM:822] FoodAmount: 0
+[12:40:46 PM:822] DrinkAmount: 0
+[12:40:46 PM:822] FormLocationX: -32008
+[12:40:46 PM:822] FormLocationY: -32031
+[12:40:46 PM:822] FormWidth: 396
+[12:40:46 PM:822] FormHeight: 302
+[12:40:46 PM:822] SelectedBotIndex: 1
+[12:40:46 PM:822] UseFlightPaths: False
+[12:40:46 PM:822] FindMountAutomatically: True
+[12:40:46 PM:822] UseRandomMount: True
+[12:40:46 PM:822] FoodName: 58268
+[12:40:46 PM:822] DrinkName: 58257
+[12:40:46 PM:822] MountName: 93326
+[12:40:46 PM:822] FlyingMountName: 61230
+[12:40:46 PM:822] LootMobs: True
+[12:40:46 PM:822] SkinMobs: False
+[12:40:46 PM:822] NinjaSkin: False
+[12:40:46 PM:822] LootChests: True
+[12:40:46 PM:822] HarvestMinerals: False
+[12:40:46 PM:822] HarvestHerbs: False
+[12:40:46 PM:822] UseMount: True
+[12:40:46 PM:822] PullDistance: 45
+[12:40:46 PM:822] LootRadius: 45
+[12:40:46 PM:822] FindVendorsAutomatically: False
+[12:40:46 PM:822] TrainNewSkills: False
+[12:40:46 PM:822] LearnFlightPaths: True
+[12:40:46 PM:822] LastUsedPath has no value yet!
+[12:40:46 PM:822] MountDistance: 75
+[12:40:46 PM:822] RessAtSpiritHealers: False
+[12:40:46 PM:822] GroundMountFarmingMode: False
+[12:40:46 PM:822] FoodAmount: 0
+[12:40:46 PM:822] DrinkAmount: 0
+[12:40:46 PM:822] FormLocationX: -32008
+[12:40:46 PM:822] FormLocationY: -32031
+[12:40:46 PM:822] SelectedBotIndex: 1
+[12:40:46 PM:822] UseFlightPaths: False
+[12:40:46 PM:823] FindMountAutomatically: True
+[12:40:46 PM:823] UseRandomMount: True
+[12:40:46 PM:823] FoodName: 58268
+[12:40:46 PM:823] DrinkName: 58257
+[12:40:46 PM:823] MountName: 93326
+[12:40:46 PM:823] LootMobs: True
+[12:40:46 PM:823] SkinMobs: False
+[12:40:46 PM:823] NinjaSkin: False
+[12:40:46 PM:823] LootChests: True
+[12:40:46 PM:823] HarvestMinerals: False
+[12:40:46 PM:823] HarvestHerbs: False
+[12:40:46 PM:823] UseMount: True
+[12:40:46 PM:823] PullDistance: 45
+[12:40:46 PM:823] LootRadius: 45
+[12:40:46 PM:823] FindVendorsAutomatically: False
+[12:40:46 PM:823] TrainNewSkills: False
+[12:40:46 PM:823] LearnFlightPaths: True
+[12:40:46 PM:823] LastUsedPath has no value yet!
+[12:40:46 PM:823] MountDistance: 75
+[12:40:46 PM:823] RessAtSpiritHealers: False
+[12:40:46 PM:823] Please wait a few seconds while Honorbuddy initializes.
+[12:40:46 PM:823] Activity: Initializing.
+[12:40:46 PM:824] Activity: Loading memory management & tables
+[12:40:46 PM:838] Activity: Loading Spells
+[12:40:46 PM:877] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[12:40:46 PM:878] V: 2.0.0.5883
+[12:40:46 PM:884] Activity: Initializing Spell Manager
+[12:40:46 PM:897] Activity: Initializing Plugins
+[12:40:47 PM:021] 
+[12:40:48 PM:024] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[12:40:48 PM:024] Ignore this exception
+[12:40:49 PM:051] [WeigtSet] Selected weight set: Priest-Discipline
+[12:40:50 PM:185] ItemForAura: Loading config file: E:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[12:40:50 PM:188] Root element is missing.
+[12:40:50 PM:188] ItemForAura: Continuing with Default Config Values
+[12:40:50 PM:188] ItemForAura - Questhelper - Version 2.0 Loaded.
+[12:40:50 PM:188] Root element is missing.
+[12:40:50 PM:188] ItemForAura: Continuing with Default Config Values
+[12:40:50 PM:648] Activity: Initializing Navigator
+[12:40:50 PM:711] Activity: Initializing Blackspot Manager
+[12:40:50 PM:713] Activity: Initializing Battlegrounds
+[12:40:50 PM:714] Activity: Initializing Flight Paths
+[12:40:50 PM:760] Activity: Initializing Routines
+[12:40:50 PM:763] Building spell book
+[12:40:50 PM:766] Spell book built
+[12:40:50 PM:767] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[12:40:51 PM:942] Compiling E:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[12:40:53 PM:799] Activity: Initialization complete
+[12:40:53 PM:799] Initialization complete.
+[12:40:53 PM:800] Activity: Honorbuddy Startup Complete
+[12:40:53 PM:815] Starting the bot!
+[12:40:53 PM:940] Downloaded tilemap Kalimdor
+[12:40:53 PM:944] Changed tilemap to Kalimdor, Tiled: True
+[12:40:53 PM:959] Changing current profile to Empty Profile
+[12:40:53 PM:988] Chose Singular v2 $Revision: 605 $ as your combat class!
+[12:40:53 PM:989] [Singular] Starting Singular v2.0.0.0
+[12:40:53 PM:989] [Singular] Determining talent spec.
+[12:40:54 PM:160] [Singular-DEBUG] [Talents] Best Tree: 35
+[12:40:54 PM:160] [Singular] Current spec is  Discipline Priest
+[12:40:54 PM:162] [Singular-DEBUG] Creating Combat behavior.
+[12:40:54 PM:167] [Singular] Building method list
+[12:40:54 PM:170] [Singular] Added 377 methods
+[12:40:54 PM:174] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:40:54 PM:174] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Combat (Priority: 0)
+[12:40:54 PM:201] [Singular-DEBUG] Creating Pull behavior.
+[12:40:54 PM:203] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:40:54 PM:203] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Pull (Priority: 0)
+[12:40:54 PM:204] [Singular-DEBUG] Creating Rest behavior.
+[12:40:54 PM:207] [Singular-DEBUG] CreateDiscHealRest is a match!
+[12:40:54 PM:207] [Singular]  Using CreateDiscHealRest for Discipline Priest - Rest (Priority: 0)
+[12:40:54 PM:229] [Singular-DEBUG] Creating CombatBuffs behavior.
+[12:40:54 PM:233] [Singular-DEBUG] Creating Heal behavior.
+[12:40:54 PM:235] [Singular-DEBUG] CreateDiscHealComposite is a match!
+[12:40:54 PM:235] [Singular]  Using CreateDiscHealComposite for Discipline Priest - Heal (Priority: 0)
+[12:40:54 PM:239] [Singular-DEBUG] Creating PullBuffs behavior.
+[12:40:54 PM:245] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[12:40:54 PM:246] [Singular-DEBUG] CreatePriestPreCombatBuffs is a match!
+[12:40:54 PM:246] [Singular]  Using CreatePriestPreCombatBuffs for Discipline Priest - PreCombatBuffs (Priority: 0)
+[12:40:54 PM:251] [Singular] Behaviors created!
+[12:40:54 PM:314] [Singular-DEBUG] Attached combat log
+[12:40:54 PM:413] Cleared POI
+[12:40:54 PM:413] Cleared POI - Reason Starting up
+[12:40:54 PM:414] Cleared POI
+[12:40:54 PM:453] WoW cannot be minimized while running Honorbuddy!
+[12:40:54 PM:877] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:40:56 PM:618] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:40:56 PM:618] Cleared POI - Reason Exception in Root.Tick()
+[12:40:56 PM:618] Cleared POI
+[12:40:56 PM:707] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:40:56 PM:850] Activity: Downloading Mesh...
+[12:40:57 PM:213] Downloaded Kalimdor_38_21
+[12:40:57 PM:215] Activity: Honorbuddy Startup Complete
+[12:40:57 PM:216] Activity: Loading Tile/s
+[12:40:57 PM:216] Loading Kalimdor_38_21
+[12:40:57 PM:451] Updating repair cost for current equipped items. New value: [9g16s92c]
+[12:40:57 PM:458] Activity: Downloading Mesh...
+[12:40:57 PM:724] Downloaded Kalimdor_40_19
+[12:40:57 PM:725] Activity: Loading Tile/s
+[12:40:57 PM:726] Loading Kalimdor_40_19
+[12:40:57 PM:809] Activity: Downloading Mesh...
+[12:40:58 PM:005] Downloaded Kalimdor_39_21
+[12:40:58 PM:005] Activity: Loading Tile/s
+[12:40:58 PM:006] Loading Kalimdor_39_21
+[12:40:58 PM:061] Activity: Downloading Mesh...
+[12:40:58 PM:361] Downloaded Kalimdor_38_22
+[12:40:58 PM:362] Activity: Loading Tile/s
+[12:40:58 PM:363] Loading Kalimdor_38_22
+[12:40:58 PM:449] Activity: Downloading Mesh...
+[12:40:58 PM:569] Downloaded Kalimdor_39_22
+[12:40:58 PM:570] Activity: Loading Tile/s
+[12:40:58 PM:570] Loading Kalimdor_39_22
+[12:40:58 PM:621] Activity: Downloading Mesh...
+[12:40:58 PM:880] Downloaded Kalimdor_37_21
+[12:40:58 PM:881] Activity: Loading Tile/s
+[12:40:58 PM:881] Loading Kalimdor_37_21
+[12:40:58 PM:986] Activity: Downloading Mesh...
+[12:40:59 PM:200] Downloaded Kalimdor_37_22
+[12:40:59 PM:201] Activity: Loading Tile/s
+[12:40:59 PM:201] Loading Kalimdor_37_22
+[12:40:59 PM:292] Activity: Downloading Mesh...
+[12:40:59 PM:431] Downloaded Kalimdor_36_21
+[12:40:59 PM:432] Activity: Loading Tile/s
+[12:40:59 PM:432] Loading Kalimdor_36_21
+[12:40:59 PM:482] Activity: Downloading Mesh...
+[12:40:59 PM:681] Downloaded Kalimdor_36_22
+[12:40:59 PM:682] Activity: Loading Tile/s
+[12:40:59 PM:682] Loading Kalimdor_36_22
+[12:40:59 PM:781] Activity: Downloading Mesh...
+[12:40:59 PM:917] Downloaded Kalimdor_35_21
+[12:40:59 PM:918] Activity: Loading Tile/s
+[12:40:59 PM:919] Loading Kalimdor_35_21
+[12:40:59 PM:967] Activity: Downloading Mesh...
+[12:41:00 PM:199] Downloaded Kalimdor_35_22
+[12:41:00 PM:200] Activity: Loading Tile/s
+[12:41:00 PM:200] Loading Kalimdor_35_22
+[12:41:00 PM:298] Activity: Downloading Mesh...
+[12:41:00 PM:493] Downloaded Kalimdor_37_23
+[12:41:00 PM:494] Activity: Loading Tile/s
+[12:41:00 PM:494] Loading Kalimdor_37_23
+[12:41:00 PM:574] Activity: Downloading Mesh...
+[12:41:00 PM:719] Downloaded Kalimdor_35_23
+[12:41:00 PM:720] Activity: Loading Tile/s
+[12:41:00 PM:720] Loading Kalimdor_35_23
+[12:41:00 PM:780] Activity: Downloading Mesh...
+[12:41:00 PM:953] Downloaded Kalimdor_34_22
+[12:41:00 PM:954] Activity: Loading Tile/s
+[12:41:00 PM:954] Loading Kalimdor_34_22
+[12:41:01 PM:013] Activity: Downloading Mesh...
+[12:41:01 PM:137] Downloaded Kalimdor_34_23
+[12:41:01 PM:138] Activity: Loading Tile/s
+[12:41:01 PM:138] Loading Kalimdor_34_23
+[12:41:01 PM:185] Activity: Downloading Mesh...
+[12:41:01 PM:322] Downloaded Kalimdor_34_21
+[12:41:01 PM:323] Activity: Loading Tile/s
+[12:41:01 PM:323] Loading Kalimdor_34_21
+[12:41:01 PM:394] Activity: Downloading Mesh...
+[12:41:01 PM:627] Downloaded Kalimdor_36_23
+[12:41:01 PM:628] Activity: Loading Tile/s
+[12:41:01 PM:628] Loading Kalimdor_36_23
+[12:41:01 PM:727] Activity: Downloading Mesh...
+[12:41:01 PM:890] Downloaded Kalimdor_36_24
+[12:41:01 PM:891] Activity: Loading Tile/s
+[12:41:01 PM:891] Loading Kalimdor_36_24
+[12:41:01 PM:971] Activity: Downloading Mesh...
+[12:41:02 PM:286] Downloaded Kalimdor_38_23
+[12:41:02 PM:287] Activity: Loading Tile/s
+[12:41:02 PM:287] Loading Kalimdor_38_23
+[12:41:02 PM:420] Activity: Downloading Mesh...
+[12:41:02 PM:644] Downloaded Kalimdor_39_23
+[12:41:02 PM:645] Activity: Loading Tile/s
+[12:41:02 PM:645] Loading Kalimdor_39_23
+[12:41:02 PM:730] Activity: Downloading Mesh...
+[12:41:02 PM:902] Downloaded Kalimdor_40_23
+[12:41:02 PM:903] Activity: Loading Tile/s
+[12:41:02 PM:903] Loading Kalimdor_40_23
+[12:41:02 PM:990] Activity: Downloading Mesh...
+[12:41:03 PM:183] Downloaded Kalimdor_40_22
+[12:41:03 PM:184] Activity: Loading Tile/s
+[12:41:03 PM:184] Loading Kalimdor_40_22
+[12:41:03 PM:272] Activity: Downloading Mesh...
+[12:41:03 PM:433] Downloaded Kalimdor_39_24
+[12:41:03 PM:434] Activity: Loading Tile/s
+[12:41:03 PM:434] Loading Kalimdor_39_24
+[12:41:03 PM:498] Activity: Downloading Mesh...
+[12:41:03 PM:670] Downloaded Kalimdor_41_23
+[12:41:03 PM:671] Activity: Loading Tile/s
+[12:41:03 PM:671] Loading Kalimdor_41_23
+[12:41:03 PM:730] Activity: Downloading Mesh...
+[12:41:03 PM:882] Downloaded Kalimdor_41_22
+[12:41:03 PM:882] Activity: Loading Tile/s
+[12:41:03 PM:883] Loading Kalimdor_41_22
+[12:41:03 PM:978] Activity: Downloading Mesh...
+[12:41:04 PM:246] Downloaded Kalimdor_38_24
+[12:41:04 PM:247] Activity: Loading Tile/s
+[12:41:04 PM:247] Loading Kalimdor_38_24
+[12:41:04 PM:361] Activity: Downloading Mesh...
+[12:41:04 PM:558] Downloaded Kalimdor_40_21
+[12:41:04 PM:559] Activity: Loading Tile/s
+[12:41:04 PM:559] Loading Kalimdor_40_21
+[12:41:04 PM:646] Activity: Downloading Mesh...
+[12:41:04 PM:763] Downloaded Kalimdor_38_25
+[12:41:04 PM:764] Activity: Loading Tile/s
+[12:41:04 PM:764] Loading Kalimdor_38_25
+[12:41:04 PM:816] Activity: Downloading Mesh...
+[12:41:04 PM:956] Downloaded Kalimdor_37_25
+[12:41:04 PM:959] Activity: Loading Tile/s
+[12:41:04 PM:959] Loading Kalimdor_37_25
+[12:41:05 PM:015] Activity: Downloading Mesh...
+[12:41:05 PM:374] Downloaded Kalimdor_37_24
+[12:41:05 PM:375] Activity: Loading Tile/s
+[12:41:05 PM:375] Loading Kalimdor_37_24
+[12:41:05 PM:550] Activity: Downloading Mesh...
+[12:41:05 PM:821] Downloaded Kalimdor_39_18
+[12:41:05 PM:822] Activity: Loading Tile/s
+[12:41:05 PM:822] Loading Kalimdor_39_18
+[12:41:05 PM:998] Activity: Downloading Mesh...
+[12:41:06 PM:221] Downloaded Kalimdor_40_17
+[12:41:06 PM:222] Activity: Loading Tile/s
+[12:41:06 PM:223] Loading Kalimdor_40_17
+[12:41:06 PM:337] Activity: Downloading Mesh...
+[12:41:06 PM:558] Downloaded Kalimdor_34_19
+[12:41:06 PM:559] Activity: Loading Tile/s
+[12:41:06 PM:559] Loading Kalimdor_34_19
+[12:41:06 PM:703] Activity: Downloading Mesh...
+[12:41:07 PM:002] Downloaded Kalimdor_36_17
+[12:41:07 PM:003] Activity: Loading Tile/s
+[12:41:07 PM:004] Loading Kalimdor_36_17
+[12:41:07 PM:185] Activity: Downloading Mesh...
+[12:41:07 PM:412] Downloaded Kalimdor_33_20
+[12:41:07 PM:413] Activity: Loading Tile/s
+[12:41:07 PM:413] Loading Kalimdor_33_20
+[12:41:07 PM:538] Activity: Downloading Mesh...
+[12:41:07 PM:737] Downloaded Kalimdor_34_24
+[12:41:07 PM:738] Activity: Loading Tile/s
+[12:41:07 PM:739] Loading Kalimdor_34_24
+[12:41:07 PM:850] Activity: Downloading Mesh...
+[12:41:08 PM:086] Downloaded Kalimdor_33_23
+[12:41:08 PM:087] Activity: Loading Tile/s
+[12:41:08 PM:087] Loading Kalimdor_33_23
+[12:41:08 PM:212] Activity: Downloading Mesh...
+[12:41:08 PM:494] Downloaded Kalimdor_36_27
+[12:41:08 PM:495] Activity: Loading Tile/s
+[12:41:08 PM:495] Loading Kalimdor_36_27
+[12:41:08 PM:646] Activity: Downloading Mesh...
+[12:41:08 PM:913] Downloaded Kalimdor_44_25
+[12:41:08 PM:914] Activity: Loading Tile/s
+[12:41:08 PM:914] Loading Kalimdor_44_25
+[12:41:09 PM:113] Loading Kalimdor_39_28
+[12:41:09 PM:337] Loading Kalimdor_40_28
+[12:41:09 PM:859] [Singular] Casting Fear Ward on Myself
+[12:41:09 PM:866] Spell_C::CastSpell(6346, 0, 0x362B4A, 0) [1]
+[12:41:09 PM:999] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at Styx.WoWInternals.WoWObjects.WoWUnit.get_CanSkin()
+   at Styx.Logic.LootTargeting.DefaultRemoveTargetsFilter(List`1 objects)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:41:10 PM:186] [BGBuddy]: Queueing up for RandomBattleground
+[12:41:12 PM:187] [BGBuddy]: Accepting battleground join in 7 seconds.
+[12:41:29 PM:473] Downloaded tilemap PVPZone03
+[12:41:29 PM:476] Changed tilemap to PVPZone03, Tiled: True
+[12:41:29 PM:477] [Singular-DEBUG] Detached combat log
+[12:41:29 PM:489] [Singular] Context changed. New context: Battlegrounds. Rebuilding behaviors.
+[12:41:29 PM:489] [Singular-DEBUG] Creating Combat behavior.
+[12:41:29 PM:491] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:41:29 PM:491] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Combat (Priority: 0)
+[12:41:29 PM:493] [Singular-DEBUG] Creating Pull behavior.
+[12:41:29 PM:494] [Singular-DEBUG] CreateDiscCombatComposite is a match!
+[12:41:29 PM:494] [Singular]  Using CreateDiscCombatComposite for Discipline Priest - Pull (Priority: 0)
+[12:41:29 PM:496] [Singular-DEBUG] Creating Rest behavior.
+[12:41:29 PM:497] [Singular-DEBUG] CreateDiscHealRest is a match!
+[12:41:29 PM:497] [Singular]  Using CreateDiscHealRest for Discipline Priest - Rest (Priority: 0)
+[12:41:29 PM:499] [Singular-DEBUG] Creating CombatBuffs behavior.
+[12:41:29 PM:502] [Singular-DEBUG] Creating Heal behavior.
+[12:41:29 PM:504] [Singular-DEBUG] CreateDiscHealComposite is a match!
+[12:41:29 PM:504] [Singular]  Using CreateDiscHealComposite for Discipline Priest - Heal (Priority: 0)
+[12:41:29 PM:506] [Singular-DEBUG] Creating PullBuffs behavior.
+[12:41:29 PM:509] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[12:41:29 PM:510] [Singular-DEBUG] CreatePriestPreCombatBuffs is a match!
+[12:41:29 PM:510] [Singular]  Using CreatePriestPreCombatBuffs for Discipline Priest - PreCombatBuffs (Priority: 0)
+[12:41:29 PM:540] [BGBuddy]: Starting Warsong Gulch
+[12:41:29 PM:571] Loading PVPZone03_29_30
+[12:41:29 PM:674] [Talented] There has been some structure changes in talented. You need to (re)set a talent build from settings.
+[12:41:29 PM:679] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:41:29 PM:679] Cleared POI - Reason Exception in Root.Tick()
+[12:41:29 PM:679] Cleared POI
+[12:41:31 PM:849] Path randomized
+[12:41:49 PM:915] eAuction cycle started!
+[12:41:49 PM:919] Could not generate path from {944.1419, 1422.091, 345.4462} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:23 PM:980] Could not generate path from {944.1489, 1422.091, 345.4462} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:24 PM:184] Could not generate path from {945.5349, 1422.079, 345.4273} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:24 PM:390] Could not generate path from {946.9418, 1422.068, 345.4068} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:24 PM:597] Could not generate path from {947.7609, 1422.066, 345.3948} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:25 PM:416] Could not generate path from {949.0298, 1421.907, 345.3765} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:25 PM:623] Could not generate path from {950.4224, 1421.706, 345.373} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:25 PM:829] Could not generate path from {952.0356, 1421.474, 345.8345} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:26 PM:032] Could not generate path from {952.8393, 1421.465, 345.8345} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:26 PM:237] Could not generate path from {954.3583, 1421.47, 345.7584} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:26 PM:441] Could not generate path from {955.7653, 1421.475, 345.613} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:26 PM:647] Could not generate path from {957.1512, 1421.48, 345.3995} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:26 PM:854] Could not generate path from {958.6703, 1421.485, 345.2301} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:27 PM:059] Could not generate path from {960.0703, 1421.49, 345.2249} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:27 PM:264] Could not generate path from {961.4703, 1421.495, 345.5692} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:27 PM:468] Could not generate path from {962.8702, 1421.5, 345.452} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:27 PM:674] Could not generate path from {964.2842, 1421.505, 345.2247} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:27 PM:877] Could not generate path from {965.8522, 1421.51, 345.2247} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:32 PM:706] Stop called!
+[12:43:32 PM:712] Changed tilemap to PVPZone03, Tiled: True
+[12:43:32 PM:714] Activity: Honorbuddy Stopped
+[12:43:32 PM:782] Activity: Loading Tile/s
+[12:43:32 PM:782] Loading PVPZone03_29_30
+[12:43:32 PM:842] Could not generate path from {965.8522, 1421.51, 345.2247} to {1637.42, -4448.21, 18.53374} (time used: 0 milliseconds) @ FindEndPoly
+[12:43:33 PM:721] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   at System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   at ns28.Class172.smethod_0()
+   at ns28.Class183.Pulse()
+   at ns28.Class97.method_0()
+   at ns28.Class97.Pulse()
+   at Styx.Plugins.PluginWrapper.Pulse()
+   at Styx.Plugins.PluginManager.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[12:43:33 PM:721] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()

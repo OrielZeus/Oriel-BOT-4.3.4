@@ -1,0 +1,215 @@
+[20:21:46:481] Logging in...
+[20:21:47:351] Logged into CodeDeception local server
+[20:21:47:747] Attached to WoW with ID 13576
+[20:21:47:850] Honorbuddy v2.0.0.5883 started!
+[20:21:47:850] Using WoW with process ID 13576
+[20:21:47:850] Platform: Microsoft Windows NT 6.2.9200.0
+[20:21:47:850] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[20:21:47:853] Character is a level 1 Troll Mage
+[20:21:47:853] Current zone is Durotar
+[20:21:47:858] New bot added!: ArchaeologyBuddy
+[20:21:48:042] [Instancebuddy]: ----------------------------------------------------------------------
+[20:21:48:043] [Instancebuddy]: Currently supported tanking dungeons :
+[20:21:48:043] [Instancebuddy]: (This list will update itself automatically)
+[20:21:48:043] [Instancebuddy]: 
+[20:21:48:043] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[20:21:48:043] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[20:21:48:043] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[20:21:48:043] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[20:21:48:043] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[20:21:48:043] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[20:21:48:043] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[20:21:48:043] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[20:21:48:043] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[20:21:48:043] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[20:21:48:043] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[20:21:48:043] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[20:21:48:043] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[20:21:48:043] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[20:21:48:043] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[20:21:48:043] [Instancebuddy]: ----------------------------------------------------------------------
+[20:21:48:523] New bot added!: Instancebuddy
+[20:21:48:527] New bot added!: BGBuddy
+[20:21:48:561] New bot added!: Gatherbuddy2
+[20:21:48:563] New bot added!: Grind Bot
+[20:21:48:565] New bot added!: Questing
+[20:21:48:567] New bot added!: Mixed Mode
+[20:21:48:569] New bot added!: PartyBot
+[20:21:49:769] New bot added!: Combat Bot
+[20:21:49:769] New bot added!: ProfessionBuddy
+[20:21:49:781] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[20:21:49:781] KillBetweenHotspots: True
+[20:21:49:781] AdvancedSettingsMode: False
+[20:21:49:781] LogoutForInactivity: True
+[20:21:49:781] LogoutInactivityTimer: 10
+[20:21:49:781] LogoutInactivityUseForceQuit: False
+[20:21:49:781] ProfileDebuggingMode: False
+[20:21:49:781] FoodAmount: 0
+[20:21:49:781] DrinkAmount: 0
+[20:21:49:781] FormLocationX: -32008
+[20:21:49:781] FormLocationY: -32031
+[20:21:49:781] FormWidth: 396
+[20:21:49:781] FormHeight: 302
+[20:21:49:781] SelectedBotIndex: 9
+[20:21:49:781] UseFlightPaths: False
+[20:21:49:781] FindMountAutomatically: True
+[20:21:49:781] UseRandomMount: True
+[20:21:49:781] FoodName has no value yet!
+[20:21:49:781] DrinkName has no value yet!
+[20:21:49:781] MountName has no value yet!
+[20:21:49:781] FlyingMountName has no value yet!
+[20:21:49:781] LootMobs: True
+[20:21:49:781] SkinMobs: False
+[20:21:49:781] NinjaSkin: False
+[20:21:49:781] LootChests: True
+[20:21:49:781] HarvestMinerals: False
+[20:21:49:781] HarvestHerbs: False
+[20:21:49:781] UseMount: True
+[20:21:49:781] PullDistance: 45
+[20:21:49:781] LootRadius: 45
+[20:21:49:781] FindVendorsAutomatically: False
+[20:21:49:781] TrainNewSkills: False
+[20:21:49:781] LearnFlightPaths: True
+[20:21:49:781] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Troll [Kick].xml
+[20:21:49:781] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Troll [Kick].xml
+[20:21:49:781] MountDistance: 75
+[20:21:49:781] RessAtSpiritHealers: False
+[20:21:49:781] GroundMountFarmingMode: False
+[20:21:49:781] FoodAmount: 0
+[20:21:49:781] DrinkAmount: 0
+[20:21:49:781] FormLocationX: -32008
+[20:21:49:781] FormLocationY: -32031
+[20:21:49:781] SelectedBotIndex: 9
+[20:21:49:781] UseFlightPaths: False
+[20:21:49:781] FindMountAutomatically: True
+[20:21:49:781] UseRandomMount: True
+[20:21:49:781] FoodName has no value yet!
+[20:21:49:781] DrinkName has no value yet!
+[20:21:49:781] MountName has no value yet!
+[20:21:49:781] LootMobs: True
+[20:21:49:781] SkinMobs: False
+[20:21:49:781] NinjaSkin: False
+[20:21:49:781] LootChests: True
+[20:21:49:781] HarvestMinerals: False
+[20:21:49:781] HarvestHerbs: False
+[20:21:49:781] UseMount: True
+[20:21:49:781] PullDistance: 45
+[20:21:49:781] LootRadius: 45
+[20:21:49:781] FindVendorsAutomatically: False
+[20:21:49:781] TrainNewSkills: False
+[20:21:49:781] LearnFlightPaths: True
+[20:21:49:781] LastUsedPath: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Default Profiles\1-85 Questing Profile Pack\Classic\[H - Quest] 1-58 [Kick]\[H - Quest] 1-12 [Kick]\[H - Quest] 1-5 Troll [Kick].xml
+[20:21:49:781] MountDistance: 75
+[20:21:49:781] RessAtSpiritHealers: False
+[20:21:49:782] Please wait a few seconds while Honorbuddy initializes.
+[20:21:49:783] Activity: Initializing.
+[20:21:49:783] Activity: Loading memory management & tables
+[20:21:49:795] Activity: Loading Spells
+[20:21:49:824] Activity: Initializing Spell Manager
+[20:21:49:825] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[20:21:49:825] V: 2.0.0.5883
+[20:21:49:837] Activity: Initializing Plugins
+[20:21:49:842] 
+[20:21:50:806] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[20:21:50:806] Ignore this exception
+[20:21:51:611] [WeigtSet] Selected weight set: Mage-Arcane
+[20:21:52:422] ItemForAura: Loading config file: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[20:21:52:427] Falta el elemento raíz.
+[20:21:52:427] ItemForAura: Continuing with Default Config Values
+[20:21:52:427] ItemForAura - Questhelper - Version 2.0 Loaded.
+[20:21:52:428] Falta el elemento raíz.
+[20:21:52:428] ItemForAura: Continuing with Default Config Values
+[20:21:52:782] Activity: Initializing Navigator
+[20:21:52:838] Activity: Initializing Blackspot Manager
+[20:21:52:840] Activity: Initializing Battlegrounds
+[20:21:52:842] Activity: Initializing Flight Paths
+[20:21:52:862] Activity: Initializing Routines
+[20:21:52:864] Building spell book
+[20:21:52:866] Spell book built
+[20:21:52:866] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[20:21:53:478] Compiling C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[20:21:54:354] Activity: Initialization complete
+[20:21:54:354] Initialization complete.
+[20:21:54:355] Activity: Honorbuddy Startup Complete
+[20:21:54:374] Downloaded tilemap Kalimdor
+[20:21:54:378] Changed tilemap to Kalimdor, Tiled: True
+[20:21:54:464] Changing current profile to VoT 1-3
+[20:21:54:478] Starting the bot!
+[20:21:54:512] Changing current profile to VoT 1-3
+[20:21:54:540] Chose Singular v2 $Revision: 605 $ as your combat class!
+[20:21:54:541] [Singular] Starting Singular v2.0.0.0
+[20:21:54:541] [Singular] Determining talent spec.
+[20:21:54:565] [Singular] Current spec is  Lowbie
+[20:21:54:570] [Singular-DEBUG] Creating Combat behavior.
+[20:21:54:573] [Singular] Building method list
+[20:21:54:581] [Singular] Added 377 methods
+[20:21:54:585] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:21:54:585] [Singular]  Using CreateLowbieMageCombat for Lowbie - Combat (Priority: 0)
+[20:21:54:599] [Singular-DEBUG] Creating Pull behavior.
+[20:21:54:601] [Singular-DEBUG] CreateLowbieMageCombat is a match!
+[20:21:54:601] [Singular]  Using CreateLowbieMageCombat for Lowbie - Pull (Priority: 0)
+[20:21:54:602] [Singular-DEBUG] Creating Rest behavior.
+[20:21:54:605] [Singular] Using default rest behavior.
+[20:21:54:606] [Singular-DEBUG] Creating CombatBuffs behavior.
+[20:21:54:609] [Singular-DEBUG] Creating Heal behavior.
+[20:21:54:612] [Singular-DEBUG] Creating PullBuffs behavior.
+[20:21:54:614] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[20:21:54:616] [Singular-DEBUG] CreateMageBuffs is a match!
+[20:21:54:616] [Singular]  Using CreateMageBuffs for Lowbie - PreCombatBuffs (Priority: 0)
+[20:21:54:619] [Singular] Behaviors created!
+[20:21:54:648] [Singular-DEBUG] Attached combat log
+[20:21:54:731] Cleared POI
+[20:21:54:731] Cleared POI - Reason Starting up
+[20:21:54:731] Cleared POI
+[20:21:55:248] [Singular-DEBUG] Switched targets!
+[20:21:55:248] [Singular-DEBUG] Melee Distance: 5
+[20:21:55:249] [Singular-DEBUG] Health: 656
+[20:21:55:249] [Singular-DEBUG] Level: 15
+[20:21:55:317] Activity: Loading Tile/s
+[20:21:55:317] Loading Kalimdor_41_33
+[20:21:55:400] Loading Kalimdor_41_34
+[20:21:55:440] Updating repair cost for current equipped items. New value: [0g0s13c]
+[20:21:55:498] Activity: Moving to hotspot
+[20:21:55:501] Activity: Loading Tile/s
+[20:21:55:501] Loading Kalimdor_39_33
+[20:21:55:564] Loading Kalimdor_40_33
+[20:21:55:641] Loading Kalimdor_40_34
+[20:21:55:660] Loading Kalimdor_40_32
+[20:21:55:748] Loading Kalimdor_41_32
+[20:21:55:840] Loading Kalimdor_39_34
+[20:21:55:883] Loading Kalimdor_42_33
+[20:21:55:943] Successfully generated path from {-940.7729, -4977.362, 8.066598} to {-708.8718, -4219.865, 40.15913} in 379 milliseconds
+[20:21:56:081] Activity: Moving to hotspot
+[20:22:04:577] [Singular] Current target is not the best target. Switching to Escórpido castañeteante!
+[20:22:05:007] [Singular-DEBUG] Switched targets!
+[20:22:05:007] [Singular-DEBUG] Melee Distance: 5
+[20:22:05:008] [Singular-DEBUG] Health: 120
+[20:22:05:008] [Singular-DEBUG] Level: 6
+[20:22:05:285] Stop called!
+[20:22:05:411] Activity: Honorbuddy Stopped
+[20:22:06:421] System.Threading.ThreadAbortException: Thread was being aborted.
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[20:22:06:422] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+   at Styx.Logic.Targeting.Pulse()
+[20:22:06:423] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.Targeting.Pulse()
+   at Styx.WoWPulsator.Pulse(PulseFlags flags)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[20:22:06:424] System.Threading.ThreadAbortException: Thread was being aborted.
+   at Styx.Logic.BehaviorTree.TreeRoot.Run()
+[20:22:06:898] System.NullReferenceException: Referencia a objeto no establecida como instancia de un objeto.
+   en System.Windows.Window.CloseWindowFromWmClose()
+   en System.Windows.Window.WmClose()
+   en System.Windows.Window.WindowFilterMessage(IntPtr hwnd, Int32 msg, IntPtr wParam, IntPtr lParam, Boolean& handled)
+   en System.Windows.Interop.HwndSource.PublicHooksFilterMessage(IntPtr hwnd, Int32 msg, IntPtr wParam, IntPtr lParam, Boolean& handled)
+   en MS.Win32.HwndWrapper.WndProc(IntPtr hwnd, Int32 msg, IntPtr wParam, IntPtr lParam, Boolean& handled)
+   en MS.Win32.HwndSubclass.DispatcherCallbackOperation(Object o)
+   en System.Windows.Threading.ExceptionWrapper.InternalRealCall(Delegate callback, Object args, Boolean isSingleParameter)
+   en System.Windows.Threading.ExceptionWrapper.TryCatchWhen(Object source, Delegate callback, Object args, Boolean isSingleParameter, Delegate catchHandler)

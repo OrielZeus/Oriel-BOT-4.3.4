@@ -1,0 +1,9 @@
+HB elmer 4.3.4
+Base runtime: HonorBuddy 2.0.0.5999, because local evidence shows this package includes the full 4.3.4 mesh/profile set.
+Merged without overwriting newer base files:
+- Featured Profiles from D:\World of Warcraft\HonorBuddy
+- Bots\Profiles gathering profiles from the used install
+- Auction and Quest Helpers plugins from the used install
+- ShamWOW custom class from the used install
+- Auth\Mesh entries only where missing
+Preserved old runtime/user state under _preserved_from_HB_5883 instead of activating it directly.

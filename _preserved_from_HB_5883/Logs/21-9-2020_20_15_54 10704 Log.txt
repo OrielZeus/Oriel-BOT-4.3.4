@@ -1,0 +1,93 @@
+[20:16:06:682] Logging in...
+[20:16:23:988] Authentication failed!
+[20:16:23:988] Logging in...
+[20:16:31:951] Logged into CodeDeception local server
+[20:16:34:177] Attached to WoW with ID 8976
+[20:16:34:541] Mesh folder path does not exist, creating folder at path: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[20:16:34:582] Honorbuddy v2.0.0.5883 started!
+[20:16:34:583] Using WoW with process ID 8976
+[20:16:34:583] Platform: Microsoft Windows NT 6.2.9200.0
+[20:16:34:583] Executable Path: C:\Users\Oriel\Downloads\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[20:16:34:632] Character is a level 1 Troll Mage
+[20:16:34:633] Current zone is Durotar
+[20:16:34:648] New bot added!: ArchaeologyBuddy
+[20:16:35:391] New bot added!: Instancebuddy
+[20:16:35:424] New bot added!: BGBuddy
+[20:16:35:453] New bot added!: Gatherbuddy2
+[20:16:35:455] New bot added!: Grind Bot
+[20:16:35:458] New bot added!: Questing
+[20:16:35:461] New bot added!: Mixed Mode
+[20:16:35:463] New bot added!: PartyBot
+[20:16:41:278] New bot added!: Combat Bot
+[20:16:41:278] New bot added!: ProfessionBuddy
+[20:16:41:628] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[20:16:41:628] KillBetweenHotspots: True
+[20:16:41:628] AdvancedSettingsMode: False
+[20:16:41:628] LogoutForInactivity: True
+[20:16:41:628] LogoutInactivityTimer: 10
+[20:16:41:628] LogoutInactivityUseForceQuit: False
+[20:16:41:628] ProfileDebuggingMode: False
+[20:16:41:628] FoodAmount: 0
+[20:16:41:628] DrinkAmount: 0
+[20:16:41:628] FormLocationX: 571
+[20:16:41:628] FormLocationY: 215
+[20:16:41:628] FormWidth: 396
+[20:16:41:628] FormHeight: 302
+[20:16:41:628] SelectedBotIndex: 2
+[20:16:41:628] UseFlightPaths: False
+[20:16:41:628] FindMountAutomatically: True
+[20:16:41:628] UseRandomMount: True
+[20:16:41:628] FoodName has no value yet!
+[20:16:41:628] DrinkName has no value yet!
+[20:16:41:628] MountName has no value yet!
+[20:16:41:628] FlyingMountName has no value yet!
+[20:16:41:628] LootMobs: True
+[20:16:41:628] SkinMobs: False
+[20:16:41:628] NinjaSkin: False
+[20:16:41:628] LootChests: True
+[20:16:41:628] HarvestMinerals: False
+[20:16:41:628] HarvestHerbs: False
+[20:16:41:628] UseMount: True
+[20:16:41:628] PullDistance: 45
+[20:16:41:628] LootRadius: 45
+[20:16:41:628] FindVendorsAutomatically: False
+[20:16:41:628] TrainNewSkills: False
+[20:16:41:628] LearnFlightPaths: True
+[20:16:41:628] LastUsedPath has no value yet!
+[20:16:41:628] MountDistance: 75
+[20:16:41:628] RessAtSpiritHealers: False
+[20:16:41:628] GroundMountFarmingMode: False
+[20:16:41:628] FoodAmount: 0
+[20:16:41:628] DrinkAmount: 0
+[20:16:41:628] FormLocationX: 571
+[20:16:41:628] FormLocationY: 215
+[20:16:41:628] SelectedBotIndex: 2
+[20:16:41:628] UseFlightPaths: False
+[20:16:41:628] FindMountAutomatically: True
+[20:16:41:628] UseRandomMount: True
+[20:16:41:628] FoodName has no value yet!
+[20:16:41:628] DrinkName has no value yet!
+[20:16:41:628] MountName has no value yet!
+[20:16:41:628] LootMobs: True
+[20:16:41:628] SkinMobs: False
+[20:16:41:628] NinjaSkin: False
+[20:16:41:628] LootChests: True
+[20:16:41:628] HarvestMinerals: False
+[20:16:41:628] HarvestHerbs: False
+[20:16:41:628] UseMount: True
+[20:16:41:628] PullDistance: 45
+[20:16:41:628] LootRadius: 45
+[20:16:41:628] FindVendorsAutomatically: False
+[20:16:41:628] TrainNewSkills: False
+[20:16:41:628] LearnFlightPaths: True
+[20:16:41:628] LastUsedPath has no value yet!
+[20:16:41:628] MountDistance: 75
+[20:16:41:628] RessAtSpiritHealers: False
+[20:16:41:647] Please wait a few seconds while Honorbuddy initializes.
+[20:16:41:647] Activity: Initializing.
+[20:16:41:648] Activity: Loading memory management & tables
+[20:16:41:673] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[20:16:41:673] V: 2.0.0.5883
+[20:16:41:682] Activity: Loading Spells
+[20:16:41:902] Activity: Initializing Spell Manager
+[20:16:41:944] Activity: Initializing Plugins

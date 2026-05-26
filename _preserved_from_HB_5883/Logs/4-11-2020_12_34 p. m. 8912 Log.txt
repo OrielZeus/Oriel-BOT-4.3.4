@@ -1,0 +1,246 @@
+[12:34:48:588] Logging in...
+[12:34:50:367] Logged into CodeDeception local server
+[12:34:51:391] Attached to WoW with ID 5628
+[12:34:51:543] Honorbuddy v2.0.0.5883 started!
+[12:34:51:544] Using WoW with process ID 5628
+[12:34:51:544] Platform: Microsoft Windows NT 6.2.9200.0
+[12:34:51:544] Executable Path: D:\World of Warcraft\HonorBuddy\Honorbuddy.exe
+[12:34:51:550] Character is a level 80 BloodElf Hunter
+[12:34:51:551] Current zone is Bosque Kelp'thar
+[12:34:51:558] New bot added!: ArchaeologyBuddy
+[12:34:51:811] [Instancebuddy]: ----------------------------------------------------------------------
+[12:34:51:814] [Instancebuddy]: Currently supported tanking dungeons :
+[12:34:51:814] [Instancebuddy]: (This list will update itself automatically)
+[12:34:51:814] [Instancebuddy]: 
+[12:34:51:814] [Instancebuddy]:  (Level 15 - 21) Deadmines
+[12:34:51:814] [Instancebuddy]:  (Level 15 - 21) Ragefire Chasm
+[12:34:51:814] [Instancebuddy]:  (Level 16 - 26) Shadowfang Keep
+[12:34:51:814] [Instancebuddy]:  (Level 20 - 30) The Stockade
+[12:34:51:814] [Instancebuddy]:  (Level 26 - 36) Scarlet Monastery - Graveyard
+[12:34:51:814] [Instancebuddy]:  (Level 29 - 39) Scarlet Monastery - Library
+[12:34:51:814] [Instancebuddy]:  (Level 32 - 42) Scarlet Monastery - Armory
+[12:34:51:814] [Instancebuddy]:  (Level 35 - 45) Scarlet Monastery - Cathedral
+[12:34:51:814] [Instancebuddy]:  (Level 38 - 48) Scholomance
+[12:34:51:814] [Instancebuddy]:  (Level 42 - 52) Stratholme - Main Gate
+[12:34:51:814] [Instancebuddy]:  (Level 46 - 56) Stratholme - Service Entrance
+[12:34:51:814] [Instancebuddy]:  (Level 57 - 67) Hellfire Ramparts
+[12:34:51:814] [Instancebuddy]:  (Level 59 - 68) The Blood Furnace
+[12:34:51:814] [Instancebuddy]:  (Level 62 - 71) Mana Tombs
+[12:34:51:814] [Instancebuddy]:  (Level 65 - 73) Sethekk Halls
+[12:34:51:814] [Instancebuddy]: ----------------------------------------------------------------------
+[12:34:52:093] New bot added!: Instancebuddy
+[12:34:52:098] New bot added!: BGBuddy
+[12:34:52:190] New bot added!: Gatherbuddy2
+[12:34:52:194] New bot added!: Grind Bot
+[12:34:52:200] New bot added!: Questing
+[12:34:52:209] New bot added!: Mixed Mode
+[12:34:52:215] New bot added!: PartyBot
+[12:34:55:129] New bot added!: Combat Bot
+[12:34:55:129] New bot added!: ProfessionBuddy
+[12:34:55:153] MeshesFolderPath: C:\Users\Deathburn\AppData\Local\HonorbuddyMeshes
+[12:34:55:153] KillBetweenHotspots: True
+[12:34:55:153] AdvancedSettingsMode: True
+[12:34:55:153] LogoutForInactivity: False
+[12:34:55:153] LogoutInactivityTimer: 10
+[12:34:55:153] LogoutInactivityUseForceQuit: False
+[12:34:55:153] ProfileDebuggingMode: False
+[12:34:55:153] FoodAmount: 0
+[12:34:55:153] DrinkAmount: 0
+[12:34:55:153] FormLocationX: -32008
+[12:34:55:153] FormLocationY: -32031
+[12:34:55:153] FormWidth: 396
+[12:34:55:153] FormHeight: 302
+[12:34:55:153] SelectedBotIndex: 2
+[12:34:55:153] UseFlightPaths: False
+[12:34:55:153] FindMountAutomatically: True
+[12:34:55:153] UseRandomMount: True
+[12:34:55:153] FoodName has no value yet!
+[12:34:55:153] DrinkName has no value yet!
+[12:34:55:153] MountName has no value yet!
+[12:34:55:153] FlyingMountName has no value yet!
+[12:34:55:153] LootMobs: True
+[12:34:55:153] SkinMobs: False
+[12:34:55:153] NinjaSkin: False
+[12:34:55:153] LootChests: True
+[12:34:55:153] HarvestMinerals: False
+[12:34:55:153] HarvestHerbs: False
+[12:34:55:153] UseMount: True
+[12:34:55:153] PullDistance: 45
+[12:34:55:153] LootRadius: 45
+[12:34:55:153] FindVendorsAutomatically: False
+[12:34:55:153] TrainNewSkills: False
+[12:34:55:153] LearnFlightPaths: True
+[12:34:55:153] LastUsedPath has no value yet!
+[12:34:55:153] MountDistance: 75
+[12:34:55:153] RessAtSpiritHealers: False
+[12:34:55:153] GroundMountFarmingMode: False
+[12:34:55:153] FoodAmount: 0
+[12:34:55:153] DrinkAmount: 0
+[12:34:55:153] FormLocationX: -32008
+[12:34:55:153] FormLocationY: -32031
+[12:34:55:153] SelectedBotIndex: 2
+[12:34:55:153] UseFlightPaths: False
+[12:34:55:153] FindMountAutomatically: True
+[12:34:55:153] UseRandomMount: True
+[12:34:55:153] FoodName has no value yet!
+[12:34:55:153] DrinkName has no value yet!
+[12:34:55:153] MountName has no value yet!
+[12:34:55:153] LootMobs: True
+[12:34:55:153] SkinMobs: False
+[12:34:55:153] NinjaSkin: False
+[12:34:55:153] LootChests: True
+[12:34:55:153] HarvestMinerals: False
+[12:34:55:153] HarvestHerbs: False
+[12:34:55:153] UseMount: True
+[12:34:55:153] PullDistance: 45
+[12:34:55:153] LootRadius: 45
+[12:34:55:153] FindVendorsAutomatically: False
+[12:34:55:153] TrainNewSkills: False
+[12:34:55:153] LearnFlightPaths: True
+[12:34:55:153] LastUsedPath has no value yet!
+[12:34:55:153] MountDistance: 75
+[12:34:55:153] RessAtSpiritHealers: False
+[12:34:55:154] Please wait a few seconds while Honorbuddy initializes.
+[12:34:55:155] Activity: Initializing.
+[12:34:55:156] Activity: Loading memory management & tables
+[12:34:55:177] Activity: Loading Spells
+[12:34:55:288] H: 7D-A2-9C-8C-85-23-D6-66-4E-16-1D-E8-A3-67-E1-55-26-6D-04-ED
+[12:34:55:288] V: 2.0.0.5883
+[12:34:55:345] Activity: Initializing Spell Manager
+[12:34:55:363] Activity: Initializing Plugins
+[12:34:55:596] 
+[12:34:57:601] Could not construct instance of HBRelogHelper! Exception was thrown. Exception:
+[12:34:57:601] Ignore this exception
+[12:34:59:240] [WeigtSet] Selected weight set: Hunter-Marksmanship
+[12:35:00:707] ItemForAura: Loading config file: D:\World of Warcraft\HonorBuddy\Plugins\ItemForAuraQuesthelper\ItemForAura.config
+[12:35:00:772] Falta el elemento raíz.
+[12:35:00:772] ItemForAura: Continuing with Default Config Values
+[12:35:00:772] ItemForAura - Questhelper - Version 2.0 Loaded.
+[12:35:00:773] Falta el elemento raíz.
+[12:35:00:773] ItemForAura: Continuing with Default Config Values
+[12:35:01:420] Activity: Initializing Navigator
+[12:35:01:521] Activity: Initializing Blackspot Manager
+[12:35:01:524] Activity: Initializing Battlegrounds
+[12:35:01:524] Activity: Initializing Flight Paths
+[12:35:01:553] Activity: Initializing Routines
+[12:35:01:559] Building spell book
+[12:35:01:566] Spell book built
+[12:35:01:566] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\ShamWOW
+[12:35:02:717] Compiling D:\World of Warcraft\HonorBuddy\CustomClasses\Singular
+[12:35:04:582] Activity: Initialization complete
+[12:35:04:583] Initialization complete.
+[12:35:04:585] Activity: Honorbuddy Startup Complete
+[12:35:04:665] Starting the bot!
+[12:35:04:705] This profile does not contain any profiles fitting the character!
+[12:35:04:705] Stop called!
+[12:35:05:903] Downloaded tilemap Azeroth
+[12:35:05:911] Changed tilemap to Azeroth, Tiled: True
+[12:35:05:933] Changing current profile to Empty Profile
+[12:35:05:943] Chose Singular v2 $Revision: 605 $ as your combat class!
+[12:35:05:945] [Singular] Starting Singular v2.0.0.0
+[12:35:05:945] [Singular] Determining talent spec.
+[12:35:06:055] [Singular-DEBUG] [Talents] Best Tree: 32
+[12:35:06:056] [Singular] Current spec is  Marksmanship Hunter
+[12:35:06:062] [Singular-DEBUG] Creating Combat behavior.
+[12:35:06:068] [Singular] Building method list
+[12:35:06:071] [Singular] Added 377 methods
+[12:35:06:080] [Singular-DEBUG] CreateMarksmanHunterNormalPullAndCombat is a match!
+[12:35:06:080] [Singular]  Using CreateMarksmanHunterNormalPullAndCombat for Marksmanship Hunter - Combat (Priority: 0)
+[12:35:06:119] [Singular-DEBUG] Creating Pull behavior.
+[12:35:06:121] [Singular-DEBUG] CreateMarksmanHunterNormalPullAndCombat is a match!
+[12:35:06:121] [Singular]  Using CreateMarksmanHunterNormalPullAndCombat for Marksmanship Hunter - Pull (Priority: 0)
+[12:35:06:128] [Singular-DEBUG] Creating Rest behavior.
+[12:35:06:135] [Singular] Using default rest behavior.
+[12:35:06:136] [Singular-DEBUG] Creating CombatBuffs behavior.
+[12:35:06:144] [Singular-DEBUG] Creating Heal behavior.
+[12:35:06:151] [Singular-DEBUG] Creating PullBuffs behavior.
+[12:35:06:153] [Singular-DEBUG] Creating PreCombatBuffs behavior.
+[12:35:06:156] [Singular-DEBUG] CreateHunterBuffs is a match!
+[12:35:06:156] [Singular]  Using CreateHunterBuffs for Marksmanship Hunter - PreCombatBuffs (Priority: 0)
+[12:35:06:159] [Singular] Behaviors created!
+[12:35:06:184] [Singular-DEBUG] Attached combat log
+[12:35:06:253] Cleared POI
+[12:35:06:253] Cleared POI - Reason Starting up
+[12:35:06:254] Cleared POI
+[12:35:08:293] System.ApplicationException: Cannot run Tick before running Start first!
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:35:08:293] Cleared POI - Reason Exception in Root.Tick()
+[12:35:08:293] Cleared POI
+[12:37:37:557] Styx.InvalidObjectPointerException: Cannot read a descriptor on an invalid object.
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_2[T](UInt32 field)
+   en Styx.WoWInternals.WoWObjects.WoWObject.method_1[T](Int32 offsetIndex)
+   en Styx.WoWInternals.WoWObjects.WoWUnit.get_Level()
+   en HighVoltz.HBRelogHelper.HBRelogHelper.UpdateTooltip() en d:\World of Warcraft\HonorBuddy\Plugins\HBRelogHelper.cs:línea 161
+[12:45:27:406] Stop called!
+[12:45:28:828] Wow exited, Honorbuddy stopped!
+[12:45:37:397] System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   at BlueMagic.ExecutorRand.Execute()
+   at Styx.WoWInternals.World.GameWorld.MassTraceLine(WorldLine[] lines, CGWorldFrameHitFlags[] flags, Boolean[]& hitResults, WoWPoint[]& hitPoints)
+   at Styx.WoWInternals.World.GameWorld.MassTraceLine(WorldLine[] lines, CGWorldFrameHitFlags[] flags, Boolean[]& hitResults)
+   at Styx.WoWInternals.World.GameWorld.MassTraceLine(WorldLine[] lines, CGWorldFrameHitFlags flag, Boolean[]& hitResults)
+   at Styx.Logic.Targeting.DefaultTargetWeight(List`1 units)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle._InvokeMethodFast(Object target, Object[] arguments, SignatureStruct& sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.RuntimeMethodHandle.InvokeMethodFast(Object target, Object[] arguments, Signature sig, MethodAttributes methodAttributes, RuntimeTypeHandle typeOwner)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture, Boolean skipVisibilityChecks)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at System.Delegate.DynamicInvoke(Object[] args)
+   at Styx.Logic.Targeting.method_0(Delegate e, Object[] args)
+[12:45:37:400] Cleared POI - Reason Player Died
+[12:45:37:400] Cleared POI
+[12:45:37:400] Plugin Refreshment Detection threw an exception in 'Pulse'! Exception:
+[12:45:37:402] System.NullReferenceException: Object reference not set to an instance of an object.
+   at BlueMagic.Memory.ReadStruct[T](UInt32 dwAddress)
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_Inventory()
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_BagItemGuids()
+   at Styx.WoWInternals.WoWObjects.LocalPlayer.get_BagItems()
+   at Styx.Logic.Inventory.Consumable.GetDrinks()
+   at Styx.Logic.Inventory.Consumable.GetBestDrink(Boolean includeSpecialtyItems)
+   at QuickPlugins.RefreshmentDetector.Pulse() in d:\World of Warcraft\HonorBuddy\Plugins\Apoc Refreshment.cs:line 17
+   at Styx.Plugins.PluginWrapper.Pulse()
+[12:45:37:406] System.Exception: Process must have frozen or gotten out of sync; InjectionFinishedEvent was never fired.
+   en BlueMagic.ExecutorRand.GrabFrame()
+   en Styx.Logic.BehaviorTree.TreeRoot.Stop()
+[12:45:37:408] System.Exception: Could not write the specified bytes! 00000000 [5]
+   at BlueMagic.Memory.WriteBytes(UInt32 address, Byte[] val)
+   at Styx.Helpers.AllocatedMemory.WriteBytes(Int32 offsetInBytes, Byte[] bytes)
+   at Styx.WoWInternals.Lua.GetReturnValues(String lua, String scriptName)
+   at Styx.Logic.Combat.WoWSpell.method_1()
+   at Styx.Logic.Combat.WoWSpell.get_CastTime()
+   at Styx.Logic.Combat.SpellManager.CanCast(WoWSpell spell, WoWUnit target, Boolean checkRange, Boolean checkMoving, Boolean accountForLagTolerance)
+   at Styx.Logic.Combat.SpellManager.CanCast(WoWSpell spell, WoWUnit target, Boolean checkRange, Boolean checkMoving)
+   at Styx.Logic.Combat.SpellManager.CanCast(String spellName, WoWUnit target, Boolean checkRange, Boolean checkMoving)
+   at Singular.Helpers.Spell.<>c__DisplayClass1d.<Cast>b__1b(Object ret) in d:\World of Warcraft\HonorBuddy\CustomClasses\Singular\Helpers\Spell.cs:line 254
+   at TreeSharp.Decorator.CanRun(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Sequence.Class193.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.Decorator.Class89.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at TreeSharp.PrioritySelector.Class192.MoveNext()
+   at TreeSharp.Composite.Tick(Object context)
+   at Styx.Logic.BehaviorTree.TreeRoot.Tick()
+[12:45:37:408] Cleared POI - Reason Exception in Root.Tick()
+[12:45:37:408] Cleared POI
