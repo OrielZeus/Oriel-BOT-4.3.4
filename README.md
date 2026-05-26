@@ -1,4 +1,4 @@
-# HB elmer 4.3.4
+# HB Oriel 4.3.4
 
 Guia simple para levantar HonorBuddy en World of Warcraft Cataclysm 4.3.4.
 
